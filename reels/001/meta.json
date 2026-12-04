@@ -15,6 +15,10 @@
   "couverture_ms": 9000,
   "cree_le": "2026-12-04",
   "generation": {
-    "idempotency_key": "0ada3a7e-1b03-4586-b5ed-455e1e2b016f"
+    "idempotency_key": null,
+    "cout_estime_usd": null,
+    "request_id": null,
+    "modele": "bytedance/seedance-2.5/text-to-video",
+    "statut": "failed"
   }
 }
