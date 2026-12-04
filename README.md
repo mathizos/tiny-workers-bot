@@ -3,7 +3,7 @@
 Publication automatique de Reels Instagram « tiny workers » (mini-ouvriers qui réparent, nettoient, construisent, sauvent ou transforment un objet du quotidien).
 
 ## Les 3 maillons
-1. **Claude remplit la file** : `reels/NNN/` (légende, couverture, prompt vidéo) + la vidéo `video.mp4`.
+1. **La file** : `reels/NNN/` (légende, couverture, prompt vidéo). La vidéo est générée par **Higgsfield (Seedance 2.5)** juste avant l'envoi à Buffer — ou déposée à la main en `video.mp4`.
 2. **GitHub Actions** (`.github/workflows/publier.yml`), chaque jour : envoie les Reels suivants à Buffer.
 3. **Buffer** publie sur Instagram à l'heure prévue (en Reel, partagé dans le fil).
 
@@ -37,6 +37,18 @@ Légende (format du Reel de référence) :
 Un statut par Reel : `attente_video` → `en_file` (vidéo présente) → `programme` → `publie` (avec `lien_instagram`) ou `erreur` (avec le message).
 Pour relancer un Reel en erreur après correction : remets son statut à `en_file`.
 
+## Vidéos (Higgsfield)
+- Modèle `bytedance/seedance-2.5/text-to-video` : 9:16, 10 s, 1080p, son généré (`config.json` → `video`).
+- `video.actif: false` tant que la vidéo test n'est pas validée. Ensuite `true` : chaque place libre dans Buffer déclenche une génération.
+- Les vidéos **ne sont pas enregistrées dans le dépôt** (≈10 Mo chacune) : elles vont directement chez Buffer. Tu les vois dans la file Buffer jusqu'à 3 jours avant publication et peux en supprimer une.
+- Le `request_id` est noté dans `meta.json` : une génération coupée reprend sans être payée deux fois.
+- Secret : `HIGGSFIELD_KEY` (la clé complète copiée dans Higgsfield).
+
+## Lancer à la main (Actions → « Publier les Reels » → Run workflow)
+- `essai` : lit Buffer, n'envoie rien.
+- `test-video` : génère 1 vidéo, téléchargeable en bas de la page de l'exécution (« Artifacts »). Rien vers Buffer.
+- `reel` : fonctionnement normal (c'est ce que fait la tâche quotidienne).
+
 ## Commandes
 ```bash
 python scripts/preparer.py --nombre 10     # ajoute 10 Reels à la file (idées de data/ideas.json)
@@ -50,6 +62,7 @@ Aucune dépendance : Python 3.10+ seul.
 3. Secrets GitHub (Settings → Secrets and variables → Actions) :
    - `BUFFER_TOKEN` : la clé d'API (obligatoire)
    - `BUFFER_CHANNEL_ID` : seulement si plusieurs comptes Instagram dans Buffer (sinon détecté automatiquement)
+   - `HIGGSFIELD_KEY` : clé API Higgsfield (console.higgsfield.ai → API Keys)
 4. Actions → « Publier les Reels » → *Run workflow* avec `essai = 1`, puis `essai = 0` avec un seul Reel prêt.
 
 En cas d'échec, le workflow échoue (e-mail de GitHub) et ouvre une issue avec le détail.

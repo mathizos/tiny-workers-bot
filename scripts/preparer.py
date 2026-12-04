@@ -89,8 +89,17 @@ def build_prompt(idea):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--nombre", type=int, default=10)
+    ap.add_argument("--si-moins-de", type=int, default=None,
+                    help="ne prépare que s'il reste moins de N Reels pas encore programmés")
     args = ap.parse_args()
     cfg, ideas = load(CONFIG), load(IDEAS)
+    if args.si_moins_de is not None:
+        planning = load(ROOT / "planning.json") if (ROOT / "planning.json").exists() else {"reels": []}
+        done = {r["numero"] for r in planning["reels"] if r["statut"] in ("programme", "publie")}
+        left = [p for p in REELS.glob("[0-9][0-9][0-9]*") if p.name not in done] if REELS.exists() else []
+        if len(left) >= args.si_moins_de:
+            print(f"File suffisante ({len(left)} Reels en attente), rien à préparer.")
+            return
     rng = random.Random()
     available = [i for i in ideas["ideas"] if not i.get("used")]
     if len(available) < args.nombre:

@@ -31,6 +31,9 @@ import urllib.request
 from pathlib import Path
 from zoneinfo import ZoneInfo
 
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import generer_videos  # noqa: E402
+
 ROOT = Path(__file__).resolve().parent.parent
 CONFIG = ROOT / "config.json"
 PLANNING = ROOT / "planning.json"
@@ -200,8 +203,8 @@ def run():
         r = by_num.setdefault(d.name, {"numero": d.name, "statut": "attente_video"})
         if r not in planning["reels"]:
             planning["reels"].append(r)
-        if r["statut"] == "attente_video" and (d / "video.mp4").exists():
-            r["statut"] = "en_file"
+        if r["statut"] == "attente_video" and ((d / "video.mp4").exists() or cfg["video"]["actif"]):
+            r["statut"] = "en_file"  # vidéo déposée, ou générée juste avant l'envoi à Buffer
     planning["reels"].sort(key=lambda r: r["numero"])
 
     if not token:
@@ -260,12 +263,25 @@ def run():
 
         slot = next_slot(last, cfg)
         due_utc = slot.astimezone(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%S.000Z")
+        video = folder / "video.mp4"
         if essai:
+            if not video.exists():
+                print(f"[ESSAI] {r['numero']} : la vidéo serait générée par Higgsfield")
             print(f"[ESSAI] {r['numero']} '{caption.splitlines()[0]}' -> {slot.isoformat()} "
                   f"(vidéo {folder / 'video.mp4'}, couverture à {meta.get('couverture_ms', 0)} ms)")
         else:
             try:
-                asset_id = upload_video(token, org_id, folder / "video.mp4")
+                if not video.exists():
+                    print(f"Génération de la vidéo {r['numero']} (Higgsfield)…")
+                    try:
+                        generer_videos.generate(folder, cfg, generer_videos.credentials(),
+                                                cfg["video"]["attente_max_s"])
+                    except (RuntimeError, TimeoutError) as e:
+                        r["erreur"] = f"Génération vidéo : {e}"  # reste en file : nouvel essai demain
+                        errors.append(f"{r['numero']} : génération vidéo — {e}")
+                        print(f"✘ {r['numero']} : {e}", file=sys.stderr)
+                        break
+                asset_id = upload_video(token, org_id, video)
                 post = create_reel(token, channel["id"], caption, asset_id, due_utc, meta, cfg)
                 r.update(statut="programme", buffer_id=post["id"], date=slot.isoformat())
                 r.pop("erreur", None)

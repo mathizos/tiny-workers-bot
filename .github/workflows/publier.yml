@@ -7,9 +7,11 @@ on:
     - cron: "17 5 * * *"
   workflow_dispatch:
     inputs:
-      essai:
-        description: "Mode essai : 1 = ne rien envoyer à Buffer"
-        default: "1"
+      mode:
+        description: "essai = lit Buffer sans rien envoyer · test-video = génère 1 vidéo à regarder (rien vers Buffer) · reel = fonctionnement normal"
+        type: choice
+        options: [essai, test-video, reel]
+        default: essai
 
 permissions:
   contents: write
@@ -20,6 +22,16 @@ concurrency: publier   # jamais deux exécutions en même temps (évite les doub
 jobs:
   publier:
     runs-on: ubuntu-latest
+    timeout-minutes: 300
+    env:
+      BUFFER_TOKEN: ${{ secrets.BUFFER_TOKEN }}
+      BUFFER_CHANNEL_ID: ${{ secrets.BUFFER_CHANNEL_ID }}
+      BUFFER_ORGANIZATION_ID: ${{ secrets.BUFFER_ORGANIZATION_ID }}
+      HIGGSFIELD_KEY: ${{ secrets.HIGGSFIELD_KEY }}
+      HIGGSFIELD_KEY_ID: ${{ secrets.HIGGSFIELD_KEY_ID }}
+      HIGGSFIELD_KEY_SECRET: ${{ secrets.HIGGSFIELD_KEY_SECRET }}
+      MODE: ${{ github.event.inputs.mode || 'reel' }}
+      RAPPORT_ERREURS: ${{ github.workspace }}/../erreurs.txt
     steps:
       - uses: actions/checkout@v5
 
@@ -27,21 +39,36 @@ jobs:
         with:
           python-version: "3.12"
 
+      - name: Compléter la file de Reels si besoin
+        if: env.MODE == 'reel'
+        run: python scripts/preparer.py --si-moins-de "$(python -c "import json;print(json.load(open('config.json'))['file_min'])")" --nombre 10
+
+      - name: Vidéo test (Higgsfield)
+        if: env.MODE == 'test-video'
+        run: python scripts/generer_videos.py --max 1
+
+      - name: Vidéo test à télécharger
+        if: env.MODE == 'test-video' && always()
+        uses: actions/upload-artifact@v5
+        with:
+          name: video-test
+          path: reels/*/video.mp4
+          if-no-files-found: ignore
+          retention-days: 14
+
       - name: Remplir la file Buffer (règle des 10 places)
+        if: env.MODE != 'test-video'
         env:
-          BUFFER_TOKEN: ${{ secrets.BUFFER_TOKEN }}
-          BUFFER_CHANNEL_ID: ${{ secrets.BUFFER_CHANNEL_ID }}
-          BUFFER_ORGANIZATION_ID: ${{ secrets.BUFFER_ORGANIZATION_ID }}
-          ESSAI: ${{ github.event.inputs.essai || '0' }}
-          RAPPORT_ERREURS: ${{ runner.temp }}/erreurs.txt
+          ESSAI: ${{ env.MODE == 'essai' && '1' || '0' }}
         run: python scripts/publier.py
 
+      # Les vidéos ne sont PAS enregistrées dans le dépôt (trop lourdes) : seulement le planning et les métadonnées.
       - name: Enregistrer le planning
         if: always()
         run: |
           git config user.name "tiny-workers-bot"
           git config user.email "tiny-workers-bot@users.noreply.github.com"
-          git add planning.json
+          git add planning.json data reels/*/meta.json reels/*/prompt_video.txt 2>/dev/null || true
           git commit -m "Planning mis à jour" || echo "Planning inchangé"
           git push
 
@@ -51,10 +78,10 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           {
-            echo "La publication automatique a échoué le $(date -u '+%Y-%m-%d %H:%M UTC')."
+            echo "La publication automatique a échoué le $(date -u '+%Y-%m-%d %H:%M UTC') (mode $MODE)."
             echo
             echo '```'
-            cat "${{ runner.temp }}/erreurs.txt" 2>/dev/null || echo "Voir le journal de l'exécution."
+            cat "$RAPPORT_ERREURS" 2>/dev/null || echo "Voir le journal de l'exécution."
             echo '```'
             echo
             echo "Journal : ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}"

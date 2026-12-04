@@ -28,5 +28,17 @@
   "tail_hashtags": [
     "MiniatureRepair",
     "TinyRepairShop"
-  ]
+  ],
+  "video": {
+    "actif": false,
+    "_actif": "Passe à true quand la vidéo test te convient : les vidéos seront alors générées automatiquement.",
+    "modele": "bytedance/seedance-2.5/text-to-video",
+    "duree_s": 10,
+    "resolution": "1080p",
+    "son": true,
+    "attente_max_s": 1200,
+    "par_execution": 1
+  },
+  "file_min": 5,
+  "_file_min": "Si moins de 5 Reels préparés restent en file, preparer.py en ajoute 10."
 }
