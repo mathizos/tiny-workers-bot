@@ -15,10 +15,11 @@
   "couverture_ms": 9000,
   "cree_le": "2026-12-04",
   "generation": {
-    "idempotency_key": null,
+    "idempotency_key": "9d94795e-e0c4-4e0f-b32f-3875655fefae",
     "cout_estime_usd": null,
-    "request_id": null,
+    "request_id": "01a2432b-865a-7b40-9c74-fbacfd8d95c1",
     "modele": "kling-video/v3.0/pro/text-to-video",
-    "statut": "failed"
+    "statut": "completed",
+    "genere_le": "2026-12-04 22:29 UTC"
   }
 }
