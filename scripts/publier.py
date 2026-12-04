@@ -77,6 +77,9 @@ def find_target(token):
                    {"org": org_id})["channels"]
     wanted = os.getenv("BUFFER_CHANNEL_ID")
     insta = [c for c in channels if c["service"] == "instagram" and (not wanted or c["id"] == wanted)]
+    if not channels:
+        raise BufferError("Aucun compte n'est connecté dans Buffer : connecte le compte Instagram "
+                          "(professionnel) sur publish.buffer.com > Connect channel.")
     if len(insta) != 1:
         raise BufferError("Compte Instagram introuvable ou ambigu dans Buffer. Comptes : "
                           + ", ".join(f"{c['service']}:{c['name']}={c['id']}" for c in channels)
@@ -174,6 +177,15 @@ def next_slot(after_local, cfg):
 
 
 def main():
+    try:
+        run()
+    except BufferError as e:
+        Path(os.getenv("RAPPORT_ERREURS", "/dev/null")).write_text(str(e) + "\n", encoding="utf-8")
+        print(f"\n✘ {e}", file=sys.stderr)
+        sys.exit(1)
+
+
+def run():
     essai = os.getenv("ESSAI") == "1" or "--essai" in sys.argv
     cfg = load_json(CONFIG, {})
     tz = ZoneInfo(cfg["fuseau"])
