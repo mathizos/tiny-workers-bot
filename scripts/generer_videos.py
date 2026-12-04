@@ -72,7 +72,7 @@ def generate(folder, cfg, key, max_wait):
         try:
             est = call("POST", f"{API}/estimate/{model}", key, body)
             gen["cout_estime_usd"] = est.get("usd")
-            print(f"  prix estimé par Higgsfield : {est.get('usd')} $")
+            print(f"  prix estimé par Higgsfield : {est.get('usd', json.dumps(est)[:200])} $")
         except RuntimeError as e:
             print(f"  (estimation du prix indisponible : {e})")
         res = call("POST", f"{API}/{model}", key, body, {"Idempotency-Key": gen["idempotency_key"]})
@@ -90,7 +90,8 @@ def generate(folder, cfg, key, max_wait):
         if st in TERMINAL_FAIL:
             gen.update(statut=st, request_id=None, idempotency_key=None)  # le prochain essai repart de zéro
             save(meta_path, meta)
-            raise RuntimeError(f"génération {st}" + (" (contenu refusé par le filtre)" if st == "nsfw" else ""))
+            detail = res.get("error") or res.get("detail") or json.dumps(res)[:400]
+            raise RuntimeError(f"génération {st} : {detail}" + (" (contenu refusé par le filtre)" if st == "nsfw" else ""))
         if time.time() - start > max_wait:
             gen["statut"] = st
             save(meta_path, meta)
