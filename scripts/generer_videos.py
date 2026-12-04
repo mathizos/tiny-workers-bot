@@ -69,6 +69,12 @@ def generate(folder, cfg, key, max_wait):
         body = {"prompt": (folder / "prompt_video.txt").read_text(encoding="utf-8").strip(),
                 "duration": cfg["video"]["duree_s"], "resolution": cfg["video"]["resolution"],
                 "aspect_ratio": "9:16", "generate_audio": cfg["video"]["son"], "output_format": "mp4"}
+        try:
+            est = call("POST", f"{API}/estimate/{model}", key, body)
+            gen["cout_estime_usd"] = est.get("usd")
+            print(f"  prix estimé par Higgsfield : {est.get('usd')} $")
+        except RuntimeError as e:
+            print(f"  (estimation du prix indisponible : {e})")
         res = call("POST", f"{API}/{model}", key, body, {"Idempotency-Key": gen["idempotency_key"]})
         gen.update(request_id=res["request_id"], modele=model, statut=res.get("status"))
         save(meta_path, meta)
