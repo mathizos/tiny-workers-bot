@@ -1,0 +1,648 @@
+{
+  "_note": "Banque d'idées. 'used' passe à true quand l'idée est publiée. Pas d'armes (risque de modération).",
+  "modes": {
+    "repair": {
+      "state": "BROKEN",
+      "hook": "TINY WORKERS TO THE RESCUE! 🔧"
+    },
+    "cleaning": {
+      "state": "FILTHY",
+      "hook": "TINY WORKERS DEEP CLEAN IT! 🧽"
+    },
+    "build": {
+      "state": "",
+      "hook": "TINY WORKERS BUILD IT FROM SCRATCH! 🏗️"
+    },
+    "rescue": {
+      "state": "STUCK",
+      "hook": "TINY WORKERS SAVE THE DAY! 🚨"
+    },
+    "transformation": {
+      "state": "OLD",
+      "hook": "TINY WORKERS GIVE IT A MAKEOVER! ✨"
+    }
+  },
+  "ideas": [
+    {
+      "object": "Coffee Maker",
+      "category": "kitchen",
+      "mode": "repair",
+      "tags": [
+        "CoffeeMaker",
+        "Coffee"
+      ]
+    },
+    {
+      "object": "Toaster",
+      "category": "kitchen",
+      "mode": "repair",
+      "tags": [
+        "Toaster",
+        "Kitchen"
+      ]
+    },
+    {
+      "object": "Cracked Mug",
+      "category": "kitchen",
+      "mode": "repair",
+      "tags": [
+        "Mug",
+        "Ceramics"
+      ]
+    },
+    {
+      "object": "Rusty Cast Iron Pan",
+      "category": "kitchen",
+      "mode": "cleaning",
+      "tags": [
+        "CastIron",
+        "Cooking"
+      ]
+    },
+    {
+      "object": "Blender",
+      "category": "kitchen",
+      "mode": "repair",
+      "tags": [
+        "Blender",
+        "Kitchen"
+      ]
+    },
+    {
+      "object": "Kettle",
+      "category": "kitchen",
+      "mode": "cleaning",
+      "tags": [
+        "Kettle",
+        "Limescale"
+      ]
+    },
+    {
+      "object": "Gingerbread House",
+      "category": "seasonal",
+      "mode": "build",
+      "tags": [
+        "Gingerbread",
+        "Christmas"
+      ]
+    },
+    {
+      "object": "Pizza Oven",
+      "category": "kitchen",
+      "mode": "build",
+      "tags": [
+        "Pizza",
+        "PizzaOven"
+      ]
+    },
+    {
+      "object": "Tennis Racket",
+      "category": "sport",
+      "mode": "repair",
+      "tags": [
+        "Tennis",
+        "Racket"
+      ]
+    },
+    {
+      "object": "Boxing Glove",
+      "category": "sport",
+      "mode": "repair",
+      "tags": [
+        "Boxing",
+        "BoxingGloves"
+      ]
+    },
+    {
+      "object": "Surfboard",
+      "category": "sport",
+      "mode": "repair",
+      "tags": [
+        "Surfboard",
+        "Surfing"
+      ]
+    },
+    {
+      "object": "Running Shoe",
+      "category": "sport",
+      "mode": "cleaning",
+      "tags": [
+        "RunningShoes",
+        "Sneakers"
+      ]
+    },
+    {
+      "object": "Basketball Hoop",
+      "category": "sport",
+      "mode": "build",
+      "tags": [
+        "Basketball",
+        "Hoop"
+      ]
+    },
+    {
+      "object": "Ski Boot",
+      "category": "sport",
+      "mode": "repair",
+      "tags": [
+        "Ski",
+        "SkiBoots"
+      ]
+    },
+    {
+      "object": "Golf Club",
+      "category": "sport",
+      "mode": "repair",
+      "tags": [
+        "Golf",
+        "GolfClub"
+      ]
+    },
+    {
+      "object": "Ice Skate",
+      "category": "sport",
+      "mode": "transformation",
+      "tags": [
+        "IceSkating",
+        "Skates"
+      ]
+    },
+    {
+      "object": "Acoustic Guitar",
+      "category": "music",
+      "mode": "repair",
+      "tags": [
+        "Guitar",
+        "Luthier"
+      ]
+    },
+    {
+      "object": "Scratched Vinyl",
+      "category": "music",
+      "mode": "repair",
+      "tags": [
+        "Vinyl",
+        "RecordPlayer"
+      ]
+    },
+    {
+      "object": "Drum Kit",
+      "category": "music",
+      "mode": "build",
+      "tags": [
+        "Drums",
+        "Drummer"
+      ]
+    },
+    {
+      "object": "Piano",
+      "category": "music",
+      "mode": "repair",
+      "tags": [
+        "Piano",
+        "PianoTuning"
+      ]
+    },
+    {
+      "object": "Trumpet",
+      "category": "music",
+      "mode": "cleaning",
+      "tags": [
+        "Trumpet",
+        "Brass"
+      ]
+    },
+    {
+      "object": "Headphones",
+      "category": "music",
+      "mode": "repair",
+      "tags": [
+        "Headphones",
+        "Audio"
+      ]
+    },
+    {
+      "object": "Game Boy",
+      "category": "retro",
+      "mode": "repair",
+      "tags": [
+        "GameBoy",
+        "RetroGaming"
+      ]
+    },
+    {
+      "object": "Cassette Tape",
+      "category": "retro",
+      "mode": "rescue",
+      "tags": [
+        "Cassette",
+        "Retro"
+      ]
+    },
+    {
+      "object": "Polaroid Camera",
+      "category": "retro",
+      "mode": "repair",
+      "tags": [
+        "Polaroid",
+        "FilmCamera"
+      ]
+    },
+    {
+      "object": "Typewriter",
+      "category": "retro",
+      "mode": "cleaning",
+      "tags": [
+        "Typewriter",
+        "Vintage"
+      ]
+    },
+    {
+      "object": "Rotary Phone",
+      "category": "retro",
+      "mode": "repair",
+      "tags": [
+        "RotaryPhone",
+        "Vintage"
+      ]
+    },
+    {
+      "object": "Arcade Joystick",
+      "category": "retro",
+      "mode": "repair",
+      "tags": [
+        "Arcade",
+        "RetroGaming"
+      ]
+    },
+    {
+      "object": "Old TV",
+      "category": "retro",
+      "mode": "transformation",
+      "tags": [
+        "CRT",
+        "RetroTech"
+      ]
+    },
+    {
+      "object": "Walkman",
+      "category": "retro",
+      "mode": "repair",
+      "tags": [
+        "Walkman",
+        "80s"
+      ]
+    },
+    {
+      "object": "Smartphone Screen",
+      "category": "tech",
+      "mode": "repair",
+      "tags": [
+        "Smartphone",
+        "ScreenRepair"
+      ]
+    },
+    {
+      "object": "Keyboard",
+      "category": "tech",
+      "mode": "cleaning",
+      "tags": [
+        "MechanicalKeyboard",
+        "Setup"
+      ]
+    },
+    {
+      "object": "Game Controller",
+      "category": "tech",
+      "mode": "repair",
+      "tags": [
+        "Controller",
+        "Gaming"
+      ]
+    },
+    {
+      "object": "Drone",
+      "category": "tech",
+      "mode": "repair",
+      "tags": [
+        "Drone",
+        "Tech"
+      ]
+    },
+    {
+      "object": "Smartwatch",
+      "category": "tech",
+      "mode": "repair",
+      "tags": [
+        "Smartwatch",
+        "Wearables"
+      ]
+    },
+    {
+      "object": "Computer Mouse",
+      "category": "tech",
+      "mode": "cleaning",
+      "tags": [
+        "Mouse",
+        "PCSetup"
+      ]
+    },
+    {
+      "object": "Gaming PC",
+      "category": "tech",
+      "mode": "build",
+      "tags": [
+        "PCBuild",
+        "GamingPC"
+      ]
+    },
+    {
+      "object": "Watering Can",
+      "category": "garden",
+      "mode": "repair",
+      "tags": [
+        "Garden",
+        "WateringCan"
+      ]
+    },
+    {
+      "object": "Lawn Mower",
+      "category": "garden",
+      "mode": "repair",
+      "tags": [
+        "LawnMower",
+        "Garden"
+      ]
+    },
+    {
+      "object": "Bird House",
+      "category": "garden",
+      "mode": "build",
+      "tags": [
+        "BirdHouse",
+        "DIY"
+      ]
+    },
+    {
+      "object": "Flower Pot",
+      "category": "garden",
+      "mode": "repair",
+      "tags": [
+        "FlowerPot",
+        "Plants"
+      ]
+    },
+    {
+      "object": "Greenhouse",
+      "category": "garden",
+      "mode": "build",
+      "tags": [
+        "Greenhouse",
+        "Gardening"
+      ]
+    },
+    {
+      "object": "Wheelbarrow",
+      "category": "garden",
+      "mode": "transformation",
+      "tags": [
+        "Wheelbarrow",
+        "Garden"
+      ]
+    },
+    {
+      "object": "Christmas Tree",
+      "category": "seasonal",
+      "mode": "build",
+      "tags": [
+        "ChristmasTree",
+        "Christmas"
+      ]
+    },
+    {
+      "object": "Snow Globe",
+      "category": "seasonal",
+      "mode": "repair",
+      "tags": [
+        "SnowGlobe",
+        "Christmas"
+      ]
+    },
+    {
+      "object": "Fairy Lights",
+      "category": "seasonal",
+      "mode": "rescue",
+      "tags": [
+        "FairyLights",
+        "Christmas"
+      ]
+    },
+    {
+      "object": "Snowman",
+      "category": "seasonal",
+      "mode": "build",
+      "tags": [
+        "Snowman",
+        "Winter"
+      ]
+    },
+    {
+      "object": "Easter Egg",
+      "category": "seasonal",
+      "mode": "repair",
+      "tags": [
+        "Easter",
+        "EasterEgg"
+      ]
+    },
+    {
+      "object": "Jack-o'-Lantern",
+      "category": "seasonal",
+      "mode": "build",
+      "tags": [
+        "Halloween",
+        "Pumpkin"
+      ]
+    },
+    {
+      "object": "Sandcastle",
+      "category": "seasonal",
+      "mode": "build",
+      "tags": [
+        "Sandcastle",
+        "Beach"
+      ]
+    },
+    {
+      "object": "Teddy Bear",
+      "category": "home",
+      "mode": "repair",
+      "tags": [
+        "TeddyBear",
+        "Toys"
+      ]
+    },
+    {
+      "object": "Alarm Clock",
+      "category": "home",
+      "mode": "repair",
+      "tags": [
+        "AlarmClock",
+        "Clock"
+      ]
+    },
+    {
+      "object": "Desk Lamp",
+      "category": "home",
+      "mode": "repair",
+      "tags": [
+        "DeskLamp",
+        "Lighting"
+      ]
+    },
+    {
+      "object": "Sofa",
+      "category": "home",
+      "mode": "cleaning",
+      "tags": [
+        "Sofa",
+        "Upholstery"
+      ]
+    },
+    {
+      "object": "Bathtub",
+      "category": "home",
+      "mode": "cleaning",
+      "tags": [
+        "Bathroom",
+        "CleanTok"
+      ]
+    },
+    {
+      "object": "Aquarium",
+      "category": "home",
+      "mode": "cleaning",
+      "tags": [
+        "Aquarium",
+        "FishTank"
+      ]
+    },
+    {
+      "object": "Wardrobe",
+      "category": "home",
+      "mode": "build",
+      "tags": [
+        "Furniture",
+        "Wardrobe"
+      ]
+    },
+    {
+      "object": "Wooden Chair",
+      "category": "home",
+      "mode": "repair",
+      "tags": [
+        "Woodworking",
+        "Chair"
+      ]
+    },
+    {
+      "object": "Suitcase",
+      "category": "travel",
+      "mode": "repair",
+      "tags": [
+        "Suitcase",
+        "Travel"
+      ]
+    },
+    {
+      "object": "Hot Air Balloon",
+      "category": "travel",
+      "mode": "repair",
+      "tags": [
+        "HotAirBalloon",
+        "Adventure"
+      ]
+    },
+    {
+      "object": "Sailboat",
+      "category": "travel",
+      "mode": "repair",
+      "tags": [
+        "Sailboat",
+        "Sailing"
+      ]
+    },
+    {
+      "object": "Tent",
+      "category": "travel",
+      "mode": "build",
+      "tags": [
+        "Camping",
+        "Tent"
+      ]
+    },
+    {
+      "object": "Toy Train",
+      "category": "toys",
+      "mode": "repair",
+      "tags": [
+        "ToyTrain",
+        "ModelTrain"
+      ]
+    },
+    {
+      "object": "Lego Castle",
+      "category": "toys",
+      "mode": "build",
+      "tags": [
+        "BrickBuilding",
+        "Castle"
+      ]
+    },
+    {
+      "object": "Kite",
+      "category": "toys",
+      "mode": "rescue",
+      "tags": [
+        "Kite",
+        "Outdoor"
+      ]
+    },
+    {
+      "object": "Piggy Bank",
+      "category": "toys",
+      "mode": "repair",
+      "tags": [
+        "PiggyBank",
+        "Savings"
+      ]
+    },
+    {
+      "object": "Sneaker",
+      "category": "fashion",
+      "mode": "transformation",
+      "tags": [
+        "SneakerRestoration",
+        "Sneakers"
+      ]
+    },
+    {
+      "object": "Leather Bag",
+      "category": "fashion",
+      "mode": "repair",
+      "tags": [
+        "Leather",
+        "Handbag"
+      ]
+    },
+    {
+      "object": "Pocket Watch",
+      "category": "fashion",
+      "mode": "repair",
+      "tags": [
+        "Watchmaker",
+        "PocketWatch"
+      ]
+    }
+  ]
+}
