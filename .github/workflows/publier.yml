@@ -51,6 +51,14 @@ jobs:
         if: env.MODE == 'test-video'
         run: python scripts/generer_videos.py --max 1
 
+      - name: Planche d'aperçu de la vidéo test
+        if: env.MODE == 'test-video'
+        run: |
+          sudo apt-get install -y -qq ffmpeg > /dev/null
+          for v in reels/*/video.mp4; do
+            ffmpeg -v error -y -i "$v" -vf "fps=0.8,scale=270:-1,tile=4x2" -frames:v 1 "$(dirname "$v")/apercu.jpg"
+          done
+
       - name: Vidéo test à télécharger
         if: env.MODE == 'test-video' && always()
         uses: actions/upload-artifact@v5
@@ -72,7 +80,7 @@ jobs:
         run: |
           git config user.name "tiny-workers-bot"
           git config user.email "tiny-workers-bot@users.noreply.github.com"
-          git add planning.json data reels/*/meta.json reels/*/prompt_video.txt 2>/dev/null || true
+          git add planning.json data reels/*/meta.json reels/*/prompt_video.txt reels/*/apercu.jpg 2>/dev/null || true
           git commit -m "Planning mis à jour" || echo "Planning inchangé"
           git push
 
