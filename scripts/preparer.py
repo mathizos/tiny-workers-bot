@@ -82,7 +82,7 @@ def build_prompt(idea):
     lines = [f"SUBJECT: {idea['object']} — mode: {idea['mode']}", f"STYLE: {STYLE}", ""]
     for i, s in enumerate(SCENE_BEATS[idea["mode"]], 1):
         lines.append(f"SHOT {i}: {s.format(obj=idea['object'].lower())}")
-    lines += ["", AUDIO, "NEGATIVE: no text overlays, no logos, no watermark, no weapons, no gore, no deformed figures, object must keep realistic proportions."]
+    lines += ["", AUDIO, "NEGATIVE: no human hands or full-size people in frame, no text overlays, no logos, no watermark, no weapons, no gore, no deformed figures, object must keep realistic proportions."]
     return "\n".join(lines)
 
 

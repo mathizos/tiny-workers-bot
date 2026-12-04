@@ -54,7 +54,7 @@ def call(method, url, key, body=None, extra=None):
 
 
 SHOT_STYLE = ("Photorealistic tilt-shift macro, vertical 9:16. Tiny 2 cm miniature workers in orange coveralls "
-              "and white hard hats on a grey metal workbench. ")
+              "and white hard hats on a grey metal workbench. No human hands or full-size people. ")
 
 
 def shots_from_prompt(text, total):
