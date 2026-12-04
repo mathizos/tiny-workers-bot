@@ -18,7 +18,7 @@
     "idempotency_key": null,
     "cout_estime_usd": null,
     "request_id": null,
-    "modele": "bytedance/seedance-2.5/text-to-video",
+    "modele": "kling-video/v3.0/pro/text-to-video",
     "statut": "failed"
   }
 }
