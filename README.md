@@ -33,6 +33,11 @@ Légende (format du Reel de référence) :
 ```
 ⚠️ La musique de la bibliothèque Instagram n'est pas disponible via Buffer : le son doit être **dans la vidéo** (libre de droits) ou absent.
 
+## Vidéo fournie par lien
+Une vidéo générée à la main (site Higgsfield, Muse…) peut être donnée par son **lien direct** au lieu d'être déposée :
+`python scripts/ajouter_video.py 002 "https://…/video.mp4"` (ou ajouter `"video_url"` dans `reels/002/meta.json`).
+Le workflow la télécharge juste avant de l'envoyer à Buffer. Le lien doit rester valable jusque-là.
+
 ## planning.json
 Un statut par Reel : `attente_video` → `en_file` (vidéo présente) → `programme` → `publie` (avec `lien_instagram`) ou `erreur` (avec le message).
 Pour relancer un Reel en erreur après correction : remets son statut à `en_file`.

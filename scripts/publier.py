@@ -156,6 +156,20 @@ def create_reel(token, channel_id, caption, asset_id, due_utc, meta, cfg):
     return data["post"]
 
 
+def download(url, dest):
+    """Vidéo fournie par lien (générée à la main / par un assistant) -> fichier local."""
+    part = dest.with_suffix(".part")
+    req = urllib.request.Request(url, headers={"User-Agent": "tiny-workers-bot"})
+    try:
+        with urllib.request.urlopen(req, timeout=300) as r, open(part, "wb") as f:
+            f.write(r.read())
+    except urllib.error.URLError as e:
+        raise BufferError(f"Lien vidéo inaccessible ({url[:80]}…) : {e}. Le lien a peut-être expiré.") from None
+    if part.stat().st_size < 100_000:
+        raise BufferError("Le lien vidéo ne renvoie pas une vidéo (fichier trop petit) : vérifie le lien.")
+    part.rename(dest)
+
+
 # ------------------------------------------------------------------ planning
 def load_json(p, default):
     return json.loads(p.read_text(encoding="utf-8")) if p.exists() else default
@@ -203,7 +217,8 @@ def run():
         r = by_num.setdefault(d.name, {"numero": d.name, "statut": "attente_video"})
         if r not in planning["reels"]:
             planning["reels"].append(r)
-        if r["statut"] == "attente_video" and ((d / "video.mp4").exists() or cfg["video"]["actif"]):
+        has_url = bool(load_json(d / "meta.json", {}).get("video_url"))
+        if r["statut"] == "attente_video" and ((d / "video.mp4").exists() or has_url or cfg["video"]["actif"]):
             r["statut"] = "en_file"  # vidéo déposée, ou générée juste avant l'envoi à Buffer
     planning["reels"].sort(key=lambda r: r["numero"])
 
@@ -266,11 +281,15 @@ def run():
         video = folder / "video.mp4"
         if essai:
             if not video.exists():
-                print(f"[ESSAI] {r['numero']} : la vidéo serait générée par Higgsfield")
+                print(f"[ESSAI] {r['numero']} : la vidéo serait " + ("téléchargée depuis video_url"
+                      if meta.get("video_url") else "générée par Higgsfield"))
             print(f"[ESSAI] {r['numero']} '{caption.splitlines()[0]}' -> {slot.isoformat()} "
                   f"(vidéo {folder / 'video.mp4'}, couverture à {meta.get('couverture_ms', 0)} ms)")
         else:
             try:
+                if not video.exists() and meta.get("video_url"):
+                    print(f"Téléchargement de la vidéo {r['numero']} depuis son lien…")
+                    download(meta["video_url"], video)
                 if not video.exists():
                     print(f"Génération de la vidéo {r['numero']} (Higgsfield)…")
                     try:
