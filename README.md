@@ -2,6 +2,13 @@
 
 Génère et planifie automatiquement des posts Instagram « tiny workers » (mini-ouvriers qui réparent, nettoient, construisent, sauvent ou transforment un objet du quotidien), via **Metricool**, avec **ce repo GitHub comme base de données**.
 
+## Format (calqué sur le Reel de référence « Broken Pencil »)
+```
+✏️ BROKEN PENCIL… TINY WORKERS TO THE RESCUE! 🔧
+#TinyWorkers #BrokenPencil #PencilRepair #MiniatureRepair #AIminiWorld
+```
+Vidéo : 10 s, 9:16, 24 fps, son original continu. Mini-ouvriers en combinaison orange et casque blanc sur un établi en métal gris : objet cassé → installation du chantier (grue, projecteurs) → meuleuses/étincelles → ponçage → remontage → objet restauré. Voir `assets/example-video-prompt.txt`.
+
 ## Fonctionnement
 
 ```

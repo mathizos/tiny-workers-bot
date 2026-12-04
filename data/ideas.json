@@ -3,23 +3,28 @@
   "modes": {
     "repair": {
       "state": "BROKEN",
-      "hook": "TINY WORKERS TO THE RESCUE! 🔧"
+      "hook": "TINY WORKERS TO THE RESCUE! 🔧",
+      "tag_verb": "Repair"
     },
     "cleaning": {
       "state": "FILTHY",
-      "hook": "TINY WORKERS DEEP CLEAN IT! 🧽"
+      "hook": "TINY WORKERS DEEP CLEAN IT! 🧽",
+      "tag_verb": "Cleaning"
     },
     "build": {
-      "state": "",
-      "hook": "TINY WORKERS BUILD IT FROM SCRATCH! 🏗️"
+      "state": "GIANT",
+      "hook": "TINY WORKERS BUILD IT FROM SCRATCH! 🏗️",
+      "tag_verb": "Build"
     },
     "rescue": {
       "state": "STUCK",
-      "hook": "TINY WORKERS SAVE THE DAY! 🚨"
+      "hook": "TINY WORKERS SAVE THE DAY! 🚨",
+      "tag_verb": "Rescue"
     },
     "transformation": {
       "state": "OLD",
-      "hook": "TINY WORKERS GIVE IT A MAKEOVER! ✨"
+      "hook": "TINY WORKERS GIVE IT A MAKEOVER! ✨",
+      "tag_verb": "Makeover"
     }
   },
   "ideas": [
@@ -30,7 +35,8 @@
       "tags": [
         "CoffeeMaker",
         "Coffee"
-      ]
+      ],
+      "emoji": "☕"
     },
     {
       "object": "Toaster",
@@ -39,7 +45,8 @@
       "tags": [
         "Toaster",
         "Kitchen"
-      ]
+      ],
+      "emoji": "🍞"
     },
     {
       "object": "Cracked Mug",
@@ -48,7 +55,8 @@
       "tags": [
         "Mug",
         "Ceramics"
-      ]
+      ],
+      "emoji": "☕"
     },
     {
       "object": "Rusty Cast Iron Pan",
@@ -57,7 +65,8 @@
       "tags": [
         "CastIron",
         "Cooking"
-      ]
+      ],
+      "emoji": "🍳"
     },
     {
       "object": "Blender",
@@ -66,7 +75,8 @@
       "tags": [
         "Blender",
         "Kitchen"
-      ]
+      ],
+      "emoji": "🥤"
     },
     {
       "object": "Kettle",
@@ -75,7 +85,8 @@
       "tags": [
         "Kettle",
         "Limescale"
-      ]
+      ],
+      "emoji": "🫖"
     },
     {
       "object": "Gingerbread House",
@@ -84,7 +95,8 @@
       "tags": [
         "Gingerbread",
         "Christmas"
-      ]
+      ],
+      "emoji": "🏠"
     },
     {
       "object": "Pizza Oven",
@@ -93,7 +105,8 @@
       "tags": [
         "Pizza",
         "PizzaOven"
-      ]
+      ],
+      "emoji": "🍕"
     },
     {
       "object": "Tennis Racket",
@@ -102,7 +115,8 @@
       "tags": [
         "Tennis",
         "Racket"
-      ]
+      ],
+      "emoji": "🎾"
     },
     {
       "object": "Boxing Glove",
@@ -111,7 +125,8 @@
       "tags": [
         "Boxing",
         "BoxingGloves"
-      ]
+      ],
+      "emoji": "🥊"
     },
     {
       "object": "Surfboard",
@@ -120,7 +135,8 @@
       "tags": [
         "Surfboard",
         "Surfing"
-      ]
+      ],
+      "emoji": "🏄"
     },
     {
       "object": "Running Shoe",
@@ -129,7 +145,8 @@
       "tags": [
         "RunningShoes",
         "Sneakers"
-      ]
+      ],
+      "emoji": "👟"
     },
     {
       "object": "Basketball Hoop",
@@ -138,7 +155,8 @@
       "tags": [
         "Basketball",
         "Hoop"
-      ]
+      ],
+      "emoji": "🏀"
     },
     {
       "object": "Ski Boot",
@@ -147,7 +165,8 @@
       "tags": [
         "Ski",
         "SkiBoots"
-      ]
+      ],
+      "emoji": "⛷️"
     },
     {
       "object": "Golf Club",
@@ -156,7 +175,8 @@
       "tags": [
         "Golf",
         "GolfClub"
-      ]
+      ],
+      "emoji": "⛳"
     },
     {
       "object": "Ice Skate",
@@ -165,7 +185,8 @@
       "tags": [
         "IceSkating",
         "Skates"
-      ]
+      ],
+      "emoji": "⛸️"
     },
     {
       "object": "Acoustic Guitar",
@@ -174,7 +195,8 @@
       "tags": [
         "Guitar",
         "Luthier"
-      ]
+      ],
+      "emoji": "🎸"
     },
     {
       "object": "Scratched Vinyl",
@@ -183,7 +205,8 @@
       "tags": [
         "Vinyl",
         "RecordPlayer"
-      ]
+      ],
+      "emoji": "💿"
     },
     {
       "object": "Drum Kit",
@@ -192,7 +215,8 @@
       "tags": [
         "Drums",
         "Drummer"
-      ]
+      ],
+      "emoji": "🥁"
     },
     {
       "object": "Piano",
@@ -201,7 +225,8 @@
       "tags": [
         "Piano",
         "PianoTuning"
-      ]
+      ],
+      "emoji": "🎹"
     },
     {
       "object": "Trumpet",
@@ -210,7 +235,8 @@
       "tags": [
         "Trumpet",
         "Brass"
-      ]
+      ],
+      "emoji": "🎺"
     },
     {
       "object": "Headphones",
@@ -219,7 +245,8 @@
       "tags": [
         "Headphones",
         "Audio"
-      ]
+      ],
+      "emoji": "🎧"
     },
     {
       "object": "Game Boy",
@@ -228,7 +255,8 @@
       "tags": [
         "GameBoy",
         "RetroGaming"
-      ]
+      ],
+      "emoji": "🎮"
     },
     {
       "object": "Cassette Tape",
@@ -237,7 +265,8 @@
       "tags": [
         "Cassette",
         "Retro"
-      ]
+      ],
+      "emoji": "📼"
     },
     {
       "object": "Polaroid Camera",
@@ -246,7 +275,8 @@
       "tags": [
         "Polaroid",
         "FilmCamera"
-      ]
+      ],
+      "emoji": "📷"
     },
     {
       "object": "Typewriter",
@@ -255,7 +285,8 @@
       "tags": [
         "Typewriter",
         "Vintage"
-      ]
+      ],
+      "emoji": "⌨️"
     },
     {
       "object": "Rotary Phone",
@@ -264,7 +295,8 @@
       "tags": [
         "RotaryPhone",
         "Vintage"
-      ]
+      ],
+      "emoji": "☎️"
     },
     {
       "object": "Arcade Joystick",
@@ -273,7 +305,8 @@
       "tags": [
         "Arcade",
         "RetroGaming"
-      ]
+      ],
+      "emoji": "🕹️"
     },
     {
       "object": "Old TV",
@@ -282,7 +315,8 @@
       "tags": [
         "CRT",
         "RetroTech"
-      ]
+      ],
+      "emoji": "📺"
     },
     {
       "object": "Walkman",
@@ -291,7 +325,8 @@
       "tags": [
         "Walkman",
         "80s"
-      ]
+      ],
+      "emoji": "📻"
     },
     {
       "object": "Smartphone Screen",
@@ -300,7 +335,8 @@
       "tags": [
         "Smartphone",
         "ScreenRepair"
-      ]
+      ],
+      "emoji": "📱"
     },
     {
       "object": "Keyboard",
@@ -309,7 +345,8 @@
       "tags": [
         "MechanicalKeyboard",
         "Setup"
-      ]
+      ],
+      "emoji": "⌨️"
     },
     {
       "object": "Game Controller",
@@ -318,7 +355,8 @@
       "tags": [
         "Controller",
         "Gaming"
-      ]
+      ],
+      "emoji": "🎮"
     },
     {
       "object": "Drone",
@@ -327,7 +365,8 @@
       "tags": [
         "Drone",
         "Tech"
-      ]
+      ],
+      "emoji": "🚁"
     },
     {
       "object": "Smartwatch",
@@ -336,7 +375,8 @@
       "tags": [
         "Smartwatch",
         "Wearables"
-      ]
+      ],
+      "emoji": "⌚"
     },
     {
       "object": "Computer Mouse",
@@ -345,7 +385,8 @@
       "tags": [
         "Mouse",
         "PCSetup"
-      ]
+      ],
+      "emoji": "🖱️"
     },
     {
       "object": "Gaming PC",
@@ -354,7 +395,8 @@
       "tags": [
         "PCBuild",
         "GamingPC"
-      ]
+      ],
+      "emoji": "🖥️"
     },
     {
       "object": "Watering Can",
@@ -363,7 +405,8 @@
       "tags": [
         "Garden",
         "WateringCan"
-      ]
+      ],
+      "emoji": "🪴"
     },
     {
       "object": "Lawn Mower",
@@ -372,7 +415,8 @@
       "tags": [
         "LawnMower",
         "Garden"
-      ]
+      ],
+      "emoji": "🌱"
     },
     {
       "object": "Bird House",
@@ -381,7 +425,8 @@
       "tags": [
         "BirdHouse",
         "DIY"
-      ]
+      ],
+      "emoji": "🐦"
     },
     {
       "object": "Flower Pot",
@@ -390,7 +435,8 @@
       "tags": [
         "FlowerPot",
         "Plants"
-      ]
+      ],
+      "emoji": "🪴"
     },
     {
       "object": "Greenhouse",
@@ -399,7 +445,8 @@
       "tags": [
         "Greenhouse",
         "Gardening"
-      ]
+      ],
+      "emoji": "🌿"
     },
     {
       "object": "Wheelbarrow",
@@ -408,7 +455,8 @@
       "tags": [
         "Wheelbarrow",
         "Garden"
-      ]
+      ],
+      "emoji": "🛒"
     },
     {
       "object": "Christmas Tree",
@@ -417,7 +465,8 @@
       "tags": [
         "ChristmasTree",
         "Christmas"
-      ]
+      ],
+      "emoji": "🎄"
     },
     {
       "object": "Snow Globe",
@@ -426,7 +475,8 @@
       "tags": [
         "SnowGlobe",
         "Christmas"
-      ]
+      ],
+      "emoji": "❄️"
     },
     {
       "object": "Fairy Lights",
@@ -435,7 +485,8 @@
       "tags": [
         "FairyLights",
         "Christmas"
-      ]
+      ],
+      "emoji": "💡"
     },
     {
       "object": "Snowman",
@@ -444,7 +495,8 @@
       "tags": [
         "Snowman",
         "Winter"
-      ]
+      ],
+      "emoji": "☃️"
     },
     {
       "object": "Easter Egg",
@@ -453,7 +505,8 @@
       "tags": [
         "Easter",
         "EasterEgg"
-      ]
+      ],
+      "emoji": "🥚"
     },
     {
       "object": "Jack-o'-Lantern",
@@ -462,7 +515,8 @@
       "tags": [
         "Halloween",
         "Pumpkin"
-      ]
+      ],
+      "emoji": "🎃"
     },
     {
       "object": "Sandcastle",
@@ -471,7 +525,8 @@
       "tags": [
         "Sandcastle",
         "Beach"
-      ]
+      ],
+      "emoji": "🏖️"
     },
     {
       "object": "Teddy Bear",
@@ -480,7 +535,8 @@
       "tags": [
         "TeddyBear",
         "Toys"
-      ]
+      ],
+      "emoji": "🧸"
     },
     {
       "object": "Alarm Clock",
@@ -489,7 +545,8 @@
       "tags": [
         "AlarmClock",
         "Clock"
-      ]
+      ],
+      "emoji": "⏰"
     },
     {
       "object": "Desk Lamp",
@@ -498,7 +555,8 @@
       "tags": [
         "DeskLamp",
         "Lighting"
-      ]
+      ],
+      "emoji": "💡"
     },
     {
       "object": "Sofa",
@@ -507,7 +565,8 @@
       "tags": [
         "Sofa",
         "Upholstery"
-      ]
+      ],
+      "emoji": "🛋️"
     },
     {
       "object": "Bathtub",
@@ -516,7 +575,8 @@
       "tags": [
         "Bathroom",
         "CleanTok"
-      ]
+      ],
+      "emoji": "🛁"
     },
     {
       "object": "Aquarium",
@@ -525,7 +585,8 @@
       "tags": [
         "Aquarium",
         "FishTank"
-      ]
+      ],
+      "emoji": "🐠"
     },
     {
       "object": "Wardrobe",
@@ -534,7 +595,8 @@
       "tags": [
         "Furniture",
         "Wardrobe"
-      ]
+      ],
+      "emoji": "🚪"
     },
     {
       "object": "Wooden Chair",
@@ -543,7 +605,8 @@
       "tags": [
         "Woodworking",
         "Chair"
-      ]
+      ],
+      "emoji": "🪑"
     },
     {
       "object": "Suitcase",
@@ -552,7 +615,8 @@
       "tags": [
         "Suitcase",
         "Travel"
-      ]
+      ],
+      "emoji": "🧳"
     },
     {
       "object": "Hot Air Balloon",
@@ -561,7 +625,8 @@
       "tags": [
         "HotAirBalloon",
         "Adventure"
-      ]
+      ],
+      "emoji": "🎈"
     },
     {
       "object": "Sailboat",
@@ -570,7 +635,8 @@
       "tags": [
         "Sailboat",
         "Sailing"
-      ]
+      ],
+      "emoji": "⛵"
     },
     {
       "object": "Tent",
@@ -579,7 +645,8 @@
       "tags": [
         "Camping",
         "Tent"
-      ]
+      ],
+      "emoji": "⛺"
     },
     {
       "object": "Toy Train",
@@ -588,7 +655,8 @@
       "tags": [
         "ToyTrain",
         "ModelTrain"
-      ]
+      ],
+      "emoji": "🚂"
     },
     {
       "object": "Lego Castle",
@@ -597,7 +665,8 @@
       "tags": [
         "BrickBuilding",
         "Castle"
-      ]
+      ],
+      "emoji": "🏰"
     },
     {
       "object": "Kite",
@@ -606,7 +675,8 @@
       "tags": [
         "Kite",
         "Outdoor"
-      ]
+      ],
+      "emoji": "🪁"
     },
     {
       "object": "Piggy Bank",
@@ -615,7 +685,8 @@
       "tags": [
         "PiggyBank",
         "Savings"
-      ]
+      ],
+      "emoji": "🐷"
     },
     {
       "object": "Sneaker",
@@ -624,7 +695,8 @@
       "tags": [
         "SneakerRestoration",
         "Sneakers"
-      ]
+      ],
+      "emoji": "👟"
     },
     {
       "object": "Leather Bag",
@@ -633,7 +705,8 @@
       "tags": [
         "Leather",
         "Handbag"
-      ]
+      ],
+      "emoji": "👜"
     },
     {
       "object": "Pocket Watch",
@@ -642,7 +715,8 @@
       "tags": [
         "Watchmaker",
         "PocketWatch"
-      ]
+      ],
+      "emoji": "⏱️"
     }
   ]
 }

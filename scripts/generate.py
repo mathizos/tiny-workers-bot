@@ -37,49 +37,6 @@ PALETTES = {  # (fond haut, fond bas, accent)
     "fashion": ((144, 164, 174), (38, 50, 56), (255, 202, 40)),
 }
 
-TITLE_TEMPLATES = [
-    "{state} {OBJ}… {HOOK}",
-    "10 Tiny Workers vs. One {state_cap} {Obj}!",
-    "Can Tiny Workers Fix This {state_cap} {Obj}? 🤔",
-    "Tiny Workers Take On A {state_cap} {Obj}! 👷",
-]
-BUILD_TITLES = [
-    "TINY WORKERS BUILD A {OBJ}! 🏗️",
-    "100 Tiny Workers Build One Giant {Obj}!",
-    "Watch Tiny Workers Build A {Obj} From Scratch! 👷",
-]
-CTA = [
-    "Which object should they fix next? 👇",
-    "Comment the next object for the tiny crew! 👇",
-    "Follow for daily tiny rescues 🔧",
-    "Would you hire this crew? 😄",
-]
-SCENES = {
-    "repair": ["Extreme close-up of the broken {obj}: cracks, loose parts, sparks or dust.",
-               "A line of tiny construction workers (hard hats, hi-vis vests) arrives with mini trucks, ladders and cranes.",
-               "Step-by-step repair: welding sparks, scaffolding, tiny workers hammering, gluing and tightening screws.",
-               "Final reveal: the {obj} fully restored and shiny, workers cheering and waving on top of it."],
-    "cleaning": ["Extreme close-up of the filthy {obj}: grime, rust, stains.",
-                 "Tiny workers arrive with mini pressure washers, buckets and scrub brushes.",
-                 "Satisfying cleaning sequence: foam, scrubbing, pressure-washing stripes revealing the clean surface.",
-                 "Final reveal: the {obj} spotless and gleaming, workers posing proudly."],
-    "build": ["Empty workbench with raw materials scattered around, blueprint of a {obj} unrolled.",
-              "Tiny workers arrive in a convoy with cranes, forklifts and scaffolding.",
-              "Time-lapse construction: workers assembling pieces layer by layer, sparks and sawdust.",
-              "Final reveal: the finished {obj}, workers celebrating with a tiny ribbon-cutting."],
-    "rescue": ["Close-up of the stuck/tangled {obj} in a hopeless situation.",
-               "Tiny rescue team arrives with sirens, ropes, mini helicopters and a tow truck.",
-               "Coordinated rescue: pulling ropes, untangling, lifting with a mini crane.",
-               "Final reveal: the {obj} free and working, rescue team high-fiving."],
-    "transformation": ["Close-up of the old, worn-out {obj}, faded and boring.",
-                       "Tiny workers arrive with paint cans, sanders and spray guns.",
-                       "Makeover sequence: sanding, masking, painting, adding custom details.",
-                       "Final reveal: the {obj} transformed into a stunning custom piece, workers admiring it."],
-}
-STYLE = ("Photorealistic macro shot, shallow depth of field, warm workshop lighting, "
-         "tiny realistic miniature workers (about 2 cm tall) at scale with the real object, "
-         "vertical 9:16, smooth cinematic camera moves, 15-20 seconds total, satisfying ASMR vibe.")
-
 
 def load(p):
     return json.loads(p.read_text(encoding="utf-8"))
@@ -177,27 +134,58 @@ def render_cover(path, idea, mode_cfg, size, handle):
 
 
 def build_caption(idea, mode_cfg, cfg, rng):
-    obj = idea["object"]
-    state = mode_cfg["state"]
-    fmt = dict(OBJ=obj.upper(), Obj=obj, HOOK=mode_cfg["hook"], state=state,
-               state_cap=state.capitalize() if state else "")
-    templates = BUILD_TITLES if idea["mode"] == "build" else TITLE_TEMPLATES
-    title = rng.choice(templates).format(**fmt)
+    """Format calqué sur le Reel de référence :
+    ✏️ BROKEN PENCIL… TINY WORKERS TO THE RESCUE! 🔧
+    #TinyWorkers #BrokenPencil #PencilRepair #MiniatureRepair #AIminiWorld"""
+    obj, state = idea["object"], mode_cfg["state"]
+    camel = re.sub(r"[^A-Za-z0-9]", "", obj.title())
+    title = f"{idea.get('emoji', '🔧')} {state + ' ' if state else ''}{obj.upper()}… {mode_cfg['hook']}"
     tags = []
-    for t in cfg["core_hashtags"][:2] + idea["tags"] + cfg["core_hashtags"][2:]:
+    for t in (cfg["core_hashtags"] + [f"{state.capitalize()}{camel}" if state else camel,
+              f"{camel}{mode_cfg['tag_verb']}"] + cfg.get("tail_hashtags", [])):
         if t not in tags:
             tags.append(t)
-    tags = tags[: cfg["max_hashtags"]]
-    caption = f"{title}\n\n{rng.choice(CTA)}\n\n" + " ".join("#" + t for t in tags)
-    return title, caption, tags
+    return title, title + "\n" + " ".join("#" + t for t in tags), tags
+
+
+SCENE_BEATS = {
+    "repair": ["Wide establishing shot: the broken {obj} lies on a grey metal workbench, damage clearly visible (cracks, splinters, loose parts). A crowd of tiny workers walks in and surrounds it, pointing at the damage.",
+               "Tiny workers set up a jobsite around it: yellow mini crane lifting a part with chains, portable work lights on tripods, cable reels, a small equipment cart.",
+               "Repair in progress, close-up: angle grinders throwing sparks, power drills, workers clearing debris, filling the damaged area with matching material.",
+               "Finishing: workers sanding the repaired area with orbital sanders, fine dust in the light, painting/polishing to match the original finish.",
+               "Reassembly: a team fits the last component back in place with wrenches and hammers.",
+               "Final reveal: the {obj} fully restored and pristine, workers standing proudly around it with their equipment, camera slowly pushing in."],
+    "cleaning": ["Wide establishing shot: the filthy {obj} on a grey metal workbench, covered in grime, rust and stains. Tiny workers walk in and inspect it.",
+                 "Workers set up: mini pressure washers, buckets, foam cannons, work lights on tripods, hoses unrolled.",
+                 "Satisfying cleaning close-ups: foam spraying, pressure-washer stripes revealing clean surface, workers scrubbing with brushes.",
+                 "Detail work: workers polishing with tiny cloths, rinsing, drying with blowers.",
+                 "Final reveal: the {obj} spotless and gleaming, workers lined up proudly, camera slowly pushing in."],
+    "build": ["Wide establishing shot: raw materials scattered on a grey metal workbench, tiny workers unroll a blueprint of a {obj}.",
+              "Jobsite setup: yellow mini crane, forklifts, scaffolding, work lights on tripods.",
+              "Construction close-ups: welding sparks, saws, workers assembling pieces layer by layer.",
+              "Finishing: workers painting and tightening the final bolts.",
+              "Final reveal: the finished {obj}, workers celebrating around it, camera slowly pushing in."],
+    "rescue": ["Wide establishing shot: the stuck/tangled {obj} on a grey metal workbench in a hopeless situation. Tiny workers rush in.",
+               "Rescue setup: mini crane, tow truck, ropes, flashing lights, work lights on tripods.",
+               "Coordinated rescue close-ups: teams pulling ropes, crane lifting, untangling.",
+               "Final reveal: the {obj} free and working, workers cheering, camera slowly pushing in."],
+    "transformation": ["Wide establishing shot: the old, faded {obj} on a grey metal workbench. Tiny workers walk in and inspect it.",
+                       "Setup: sanders, spray guns, paint cans, masking tape rolls, work lights on tripods.",
+                       "Makeover close-ups: sanding off old finish, masking, spray painting, adding custom details.",
+                       "Final reveal: the {obj} transformed into a stunning custom piece, workers admiring it, camera slowly pushing in."],
+}
+STYLE = ("Photorealistic tilt-shift macro, shallow depth of field, soft cool workshop light. "
+         "Dozens of tiny realistic miniature figurines (about 2 cm tall) wearing ORANGE coveralls with reflective stripes "
+         "and WHITE hard hats, at true scale next to the real-size object, on a grey brushed-metal workbench with screw holes. "
+         "Vertical 9:16 (720x1280 or 1080x1920), 24 fps, 10 seconds, quick cuts between shots (~1.5 s each), smooth slow camera moves.")
+AUDIO = "AUDIO: continuous workshop ASMR — grinders, drills, hammer taps, sanding, light upbeat background track, medium volume (~-20 dB). Original sound, no copyrighted music."
 
 
 def build_prompt(idea):
-    scenes = SCENES[idea["mode"]]
     lines = [f"SUBJECT: {idea['object']} — mode: {idea['mode']}", f"STYLE: {STYLE}", ""]
-    for i, s in enumerate(scenes, 1):
-        lines.append(f"SCENE {i}: {s.format(obj=idea['object'].lower())}")
-    lines += ["", "NEGATIVE: no text overlays, no logos, no weapons, no gore, no distorted hands."]
+    for i, s in enumerate(SCENE_BEATS[idea["mode"]], 1):
+        lines.append(f"SHOT {i}: {s.format(obj=idea['object'].lower())}")
+    lines += ["", AUDIO, "NEGATIVE: no text overlays, no logos, no watermark, no weapons, no gore, no deformed figures, object must keep realistic proportions."]
     return "\n".join(lines)
 
 

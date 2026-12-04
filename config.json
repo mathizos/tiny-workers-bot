@@ -2,10 +2,19 @@
   "account_handle": "@ton_compte",
   "timezone": "Europe/Paris",
   "publish_hour": "09:30",
-  "publish_weekdays": [0, 2, 4],
-  "core_hashtags": ["TinyWorkers", "MiniatureRepair", "MiniWorld", "AIart", "Satisfying"],
+  "publish_weekdays": [
+    0,
+    2,
+    4
+  ],
+  "core_hashtags": [
+    "TinyWorkers"
+  ],
   "max_hashtags": 12,
-  "cover_size": [1080, 1350],
+  "cover_size": [
+    1080,
+    1350
+  ],
   "github_repo": "OWNER/tiny-workers-bot",
   "github_branch": "main",
   "metricool": {
@@ -13,5 +22,9 @@
     "network": "instagram",
     "auto_publish": true,
     "draft": false
-  }
+  },
+  "tail_hashtags": [
+    "MiniatureRepair",
+    "AIminiWorld"
+  ]
 }
