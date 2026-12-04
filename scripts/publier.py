@@ -1,0 +1,285 @@
+#!/usr/bin/env python3
+"""Remplit la file Buffer à partir de la file de Reels du dépôt (règle des 10 places).
+
+Chaque exécution :
+  1. demande à Buffer combien de publications sont programmées sur le compte Instagram ;
+  2. note dans planning.json celles qui sont publiées (avec leur lien) ou en erreur ;
+  3. tant qu'il reste une place, programme le Reel suivant de la file, au créneau
+     qui suit le dernier programmé (jamais de doublon : vérifié dans planning.json ET dans Buffer).
+
+La vidéo est envoyée directement à Buffer (service d'upload tus) : aucun hébergeur
+externe, le dépôt peut rester privé.
+
+Secrets (GitHub > Settings > Secrets and variables > Actions) :
+  BUFFER_TOKEN          clé d'API Buffer (obligatoire)
+  BUFFER_CHANNEL_ID     id du compte Instagram dans Buffer (facultatif si un seul Instagram)
+  BUFFER_ORGANIZATION_ID  (facultatif si une seule organisation)
+
+Mode essai : ESSAI=1 (ou --essai) -> lit Buffer si la clé est là, mais n'envoie rien
+et ne modifie pas planning.json.
+
+Doc : https://developers.buffer.com (createPost, posts, channels, Hosting Media).
+"""
+import base64
+import datetime as dt
+import json
+import os
+import sys
+import time
+import urllib.error
+import urllib.request
+from pathlib import Path
+from zoneinfo import ZoneInfo
+
+ROOT = Path(__file__).resolve().parent.parent
+CONFIG = ROOT / "config.json"
+PLANNING = ROOT / "planning.json"
+REELS = ROOT / "reels"
+API = "https://api.buffer.com"
+UPLOADS = "https://uploads.buffer.com/uploads"
+
+
+class BufferError(Exception):
+    pass
+
+
+# ---------------------------------------------------------------- API Buffer
+def _request(url, data, headers):
+    req = urllib.request.Request(url, data=data, method="POST", headers=headers)
+    try:
+        with urllib.request.urlopen(req, timeout=180) as r:
+            raw = r.read().decode()
+            return r.status, (json.loads(raw) if raw.strip().startswith("{") else raw)
+    except urllib.error.HTTPError as e:
+        raise BufferError(f"HTTP {e.code} sur {url} : {e.read().decode()[:400]}") from None
+
+
+def gql(token, query, variables=None):
+    body = json.dumps({"query": query, "variables": variables or {}}).encode()
+    _, res = _request(API, body, {"Authorization": f"Bearer {token}",
+                                  "Content-Type": "application/json"})
+    if res.get("errors"):
+        raise BufferError("GraphQL : " + "; ".join(e.get("message", "?") for e in res["errors"]))
+    return res["data"]
+
+
+def find_target(token):
+    """Organisation + compte Instagram (auto si un seul, sinon via les secrets)."""
+    org_id = os.getenv("BUFFER_ORGANIZATION_ID")
+    if not org_id:
+        orgs = gql(token, "query { account { organizations { id name } } }")["account"]["organizations"]
+        if len(orgs) != 1:
+            raise BufferError("Plusieurs organisations Buffer : ajoute le secret BUFFER_ORGANIZATION_ID parmi "
+                              + ", ".join(f"{o['name']}={o['id']}" for o in orgs))
+        org_id = orgs[0]["id"]
+    channels = gql(token, """query($org: OrganizationId!) {
+        channels(input: {organizationId: $org}) { id name service type isDisconnected isQueuePaused } }""",
+                   {"org": org_id})["channels"]
+    wanted = os.getenv("BUFFER_CHANNEL_ID")
+    insta = [c for c in channels if c["service"] == "instagram" and (not wanted or c["id"] == wanted)]
+    if len(insta) != 1:
+        raise BufferError("Compte Instagram introuvable ou ambigu dans Buffer. Comptes : "
+                          + ", ".join(f"{c['service']}:{c['name']}={c['id']}" for c in channels)
+                          + " (ajoute le secret BUFFER_CHANNEL_ID)")
+    ch = insta[0]
+    if ch["type"] == "profile":
+        raise BufferError(f"@{ch['name']} est un profil Instagram personnel : Buffer ne peut pas publier "
+                          "automatiquement. Passe le compte en professionnel (ou créateur) et reconnecte-le.")
+    if ch["isDisconnected"]:
+        raise BufferError(f"@{ch['name']} est déconnecté de Buffer : reconnecte-le dans Buffer.")
+    if ch["isQueuePaused"]:
+        print(f"⚠ La file Buffer de @{ch['name']} est en pause : rien ne sera publié tant qu'elle l'est.")
+    return org_id, ch
+
+
+POSTS_Q = """query($input: PostsInput!) {
+  posts(first: 100, input: $input) {
+    edges { node { id text dueAt sentAt status externalLink error { message } } } } }"""
+
+
+def list_posts(token, org_id, channel_id, statuses, since=None):
+    flt = {"channelIds": [channel_id], "status": statuses}
+    if since:
+        flt["dueAt"] = {"start": since}
+    data = gql(token, POSTS_Q, {"input": {"organizationId": org_id, "filter": flt,
+                                          "sort": [{"field": "dueAt", "direction": "asc"}]}})
+    return [e["node"] for e in (data["posts"]["edges"] or [])]
+
+
+def upload_video(token, org_id, path):
+    size = path.stat().st_size
+    if size > 100 * 1024 * 1024:
+        raise BufferError(f"{path} dépasse 100 Mo (limite d'un envoi en une requête).")
+    b64 = lambda s: base64.b64encode(s.encode()).decode()
+    status, asset = _request(UPLOADS, path.read_bytes(), {
+        "Authorization": f"Bearer {token}", "Tus-Resumable": "1.0.0",
+        "Content-Type": "application/offset+octet-stream", "Upload-Length": str(size),
+        "Upload-Metadata": f"filename {b64(path.parent.name + '.mp4')},organizationId {b64(org_id)}"})
+    if not isinstance(asset, dict) or "id" not in asset:
+        raise BufferError(f"Réponse d'upload inattendue ({status}) : {str(asset)[:200]}")
+    wait = 5
+    while asset.get("status") == "processing":  # normalement "ready" directement
+        time.sleep(wait)
+        wait = min(wait * 2, 60)
+        nodes = gql(token, """query($org: OrganizationId!, $ids: [AssetId!]!) {
+            assets(input: {organizationId: $org, ids: $ids}) { edges { node { id status } } } }""",
+                    {"org": org_id, "ids": [asset["id"]]})["assets"]["edges"]
+        asset = nodes[0]["node"] if nodes else {"id": asset["id"], "status": "failed"}
+    if asset.get("status") != "ready":
+        raise BufferError(f"Buffer n'a pas pu traiter la vidéo {path} (statut {asset.get('status')}).")
+    return asset["id"]
+
+
+def create_reel(token, channel_id, caption, asset_id, due_utc, meta, cfg):
+    data = gql(token, """mutation($input: CreatePostInput!) {
+      createPost(input: $input) {
+        ... on PostActionSuccess { post { id dueAt status } }
+        ... on MutationError { message } } }""", {"input": {
+        "channelId": channel_id,
+        "text": caption,
+        "schedulingType": "automatic",
+        "mode": "customScheduled",
+        "dueAt": due_utc,
+        "assets": [{"video": {"id": asset_id,
+                              "metadata": {"thumbnailOffset": int(meta.get("couverture_ms", 0))}}}],
+        "metadata": {"instagram": {"type": "reel", "shouldShareToFeed": True,
+                                   "isAiGenerated": cfg.get("contenu_ia", True)}},
+    }})["createPost"]
+    if data.get("message"):
+        raise BufferError(data["message"])
+    return data["post"]
+
+
+# ------------------------------------------------------------------ planning
+def load_json(p, default):
+    return json.loads(p.read_text(encoding="utf-8")) if p.exists() else default
+
+
+def norm(text):
+    return " ".join((text or "").split())
+
+
+def next_slot(after_local, cfg):
+    """Premier créneau de config.publish_times strictement après after_local (heure locale)."""
+    day = after_local.date()
+    for _ in range(400):
+        if day.weekday() in cfg["jours"]:
+            for hm in sorted(cfg["heures"]):
+                h, m = map(int, hm.split(":"))
+                slot = dt.datetime(day.year, day.month, day.day, h, m, tzinfo=after_local.tzinfo)
+                if slot > after_local:
+                    return slot
+        day += dt.timedelta(days=1)
+    raise RuntimeError("Aucun créneau trouvé : vérifie 'heures' et 'jours' dans config.json")
+
+
+def main():
+    essai = os.getenv("ESSAI") == "1" or "--essai" in sys.argv
+    cfg = load_json(CONFIG, {})
+    tz = ZoneInfo(cfg["fuseau"])
+    now = dt.datetime.now(tz)
+    planning = load_json(PLANNING, {"reels": []})
+    by_num = {r["numero"]: r for r in planning["reels"]}
+    token = os.getenv("BUFFER_TOKEN") or os.getenv("BUFFER_API_KEY")
+    errors = []
+
+    # Reels de la file : un dossier reels/NNN avec meta.json ; "en_file" dès que video.mp4 est là
+    for d in sorted(p for p in REELS.glob("[0-9][0-9][0-9]*") if (p / "meta.json").exists()):
+        r = by_num.setdefault(d.name, {"numero": d.name, "statut": "attente_video"})
+        if r not in planning["reels"]:
+            planning["reels"].append(r)
+        if r["statut"] == "attente_video" and (d / "video.mp4").exists():
+            r["statut"] = "en_file"
+    planning["reels"].sort(key=lambda r: r["numero"])
+
+    if not token:
+        if not essai:
+            sys.exit("Secret BUFFER_TOKEN manquant (GitHub > Settings > Secrets and variables > Actions).")
+        print("ESSAI sans clé Buffer : on suppose une file Buffer vide.")
+        org_id, channel, scheduled = "ORG", {"id": "CHANNEL", "name": "?"}, []
+    else:
+        org_id, channel = find_target(token)
+        print(f"Compte Instagram : @{channel['name']} ({channel['id']})")
+        # 1. combien de publications programmées ?
+        scheduled = list_posts(token, org_id, channel["id"], ["scheduled", "sending", "needs_approval"])
+
+        # 2. publiés / erreurs
+        sched_ids = {p["id"] for p in scheduled}
+        watching = [r for r in planning["reels"] if r["statut"] == "programme" and r.get("buffer_id")
+                    and r["buffer_id"] not in sched_ids]
+        if watching:
+            since = (min(dt.datetime.fromisoformat(r["date"]) for r in watching)
+                     - dt.timedelta(days=1)).astimezone(dt.timezone.utc).isoformat()
+            done = {p["id"]: p for p in list_posts(token, org_id, channel["id"], ["sent", "error"], since)}
+            for r in watching:
+                p = done.get(r["buffer_id"])
+                if p and p["status"] == "sent":
+                    r.update(statut="publie", lien_instagram=p.get("externalLink"), publie_le=p.get("sentAt"))
+                    print(f"✔ {r['numero']} publié : {p.get('externalLink')}")
+                elif p and p["status"] == "error":
+                    r.update(statut="erreur", erreur=(p.get("error") or {}).get("message", "erreur Buffer"))
+                    errors.append(f"{r['numero']} : publication échouée — {r['erreur']}")
+                else:
+                    r.update(statut="erreur", erreur="Introuvable dans Buffer (supprimé à la main ?)")
+                    errors.append(f"{r['numero']} : {r['erreur']}")
+
+    # 3. places libres -> Reels suivants
+    places = cfg["places_buffer"] - len(scheduled)
+    print(f"Buffer : {len(scheduled)} programmé(s), {max(places, 0)} place(s) libre(s).")
+    last = max([dt.datetime.fromisoformat(p["dueAt"].replace("Z", "+00:00")).astimezone(tz) for p in scheduled]
+               + [dt.datetime.fromisoformat(r["date"]) for r in planning["reels"] if r["statut"] == "programme"]
+               + [now + dt.timedelta(minutes=cfg["marge_minutes"])])
+    buffer_texts = {norm(p["text"]): p for p in scheduled}
+
+    for r in [r for r in planning["reels"] if r["statut"] == "en_file"]:
+        if places <= 0:
+            break
+        folder = REELS / r["numero"]
+        meta = load_json(folder / "meta.json", {})
+        caption = meta["legende"].strip()
+
+        # 4. jamais de doublon
+        twin = buffer_texts.get(norm(caption))
+        if twin:
+            r.update(statut="programme", buffer_id=twin["id"],
+                     date=dt.datetime.fromisoformat(twin["dueAt"].replace("Z", "+00:00")).astimezone(tz).isoformat())
+            print(f"= {r['numero']} déjà dans Buffer, rattaché ({twin['id']}).")
+            continue
+
+        slot = next_slot(last, cfg)
+        due_utc = slot.astimezone(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%S.000Z")
+        if essai:
+            print(f"[ESSAI] {r['numero']} '{caption.splitlines()[0]}' -> {slot.isoformat()} "
+                  f"(vidéo {folder / 'video.mp4'}, couverture à {meta.get('couverture_ms', 0)} ms)")
+        else:
+            try:
+                asset_id = upload_video(token, org_id, folder / "video.mp4")
+                post = create_reel(token, channel["id"], caption, asset_id, due_utc, meta, cfg)
+                r.update(statut="programme", buffer_id=post["id"], date=slot.isoformat())
+                r.pop("erreur", None)
+                print(f"→ {r['numero']} programmé pour {slot.isoformat()} ({post['id']})")
+            except BufferError as e:
+                r.update(statut="erreur", erreur=str(e)[:500])
+                errors.append(f"{r['numero']} : {e}")
+                print(f"✘ {r['numero']} : {e}", file=sys.stderr)
+                break  # on s'arrête : inutile d'enchaîner les échecs
+        last = slot
+        places -= 1
+
+    waiting = [r["numero"] for r in planning["reels"] if r["statut"] == "attente_video"]
+    queued = sum(r["statut"] == "en_file" for r in planning["reels"])
+    print(f"File du dépôt : {queued} Reel(s) prêts" + (f", {len(waiting)} sans vidéo ({', '.join(waiting)})"
+                                                    if waiting else "") + ".")
+    if queued == 0 and places > 0:
+        print("La file est vide : ajoute des Reels dans reels/ (python scripts/preparer.py).")
+
+    if not essai:
+        PLANNING.write_text(json.dumps(planning, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    if errors:
+        Path(os.getenv("RAPPORT_ERREURS", "/dev/null")).write_text("\n".join(errors) + "\n", encoding="utf-8")
+        print("\nErreurs :\n- " + "\n- ".join(errors), file=sys.stderr)
+        sys.exit(1)
+
+
+if __name__ == "__main__":
+    main()

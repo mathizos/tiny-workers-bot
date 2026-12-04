@@ -1,0 +1,62 @@
+name: Publier les Reels
+
+on:
+  schedule:
+    # Tous les jours à 05:17 UTC (06:17 à Paris l'hiver, 07:17 l'été).
+    # GitHub peut avoir du retard : ce n'est pas grave, c'est Buffer qui publie à l'heure exacte.
+    - cron: "17 5 * * *"
+  workflow_dispatch:
+    inputs:
+      essai:
+        description: "Mode essai : 1 = ne rien envoyer à Buffer"
+        default: "1"
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency: publier   # jamais deux exécutions en même temps (évite les doublons)
+
+jobs:
+  publier:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Remplir la file Buffer (règle des 10 places)
+        env:
+          BUFFER_TOKEN: ${{ secrets.BUFFER_TOKEN }}
+          BUFFER_CHANNEL_ID: ${{ secrets.BUFFER_CHANNEL_ID }}
+          BUFFER_ORGANIZATION_ID: ${{ secrets.BUFFER_ORGANIZATION_ID }}
+          ESSAI: ${{ github.event.inputs.essai || '0' }}
+          RAPPORT_ERREURS: ${{ runner.temp }}/erreurs.txt
+        run: python scripts/publier.py
+
+      - name: Enregistrer le planning
+        if: always()
+        run: |
+          git config user.name "tiny-workers-bot"
+          git config user.email "tiny-workers-bot@users.noreply.github.com"
+          git add planning.json
+          git commit -m "Planning mis à jour" || echo "Planning inchangé"
+          git push
+
+      - name: Ouvrir une issue en cas d'erreur
+        if: failure()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          {
+            echo "La publication automatique a échoué le $(date -u '+%Y-%m-%d %H:%M UTC')."
+            echo
+            echo '```'
+            cat "${{ runner.temp }}/erreurs.txt" 2>/dev/null || echo "Voir le journal de l'exécution."
+            echo '```'
+            echo
+            echo "Journal : ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}"
+          } > corps.md
+          gh issue create --title "Échec de publication ($(date -u +%F))" --body-file corps.md

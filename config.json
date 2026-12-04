@@ -1,26 +1,12 @@
 {
-  "account_handle": "@ton_compte",
-  "timezone": "Europe/Paris",
-  "core_hashtags": [
-    "TinyWorkers"
-  ],
-  "max_hashtags": 12,
-  "cover_size": [
-    1080,
-    1350
-  ],
-  "github_repo": "mathizos/tiny-workers-bot",
-  "github_branch": "main",
-  "tail_hashtags": [
-    "MiniatureRepair",
-    "AIminiWorld"
-  ],
-  "publish_times": [
+  "compte": "@ton_compte",
+  "fuseau": "Europe/Paris",
+  "heures": [
     "09:30",
     "13:00",
     "18:30"
   ],
-  "publish_weekdays": [
+  "jours": [
     0,
     1,
     2,
@@ -29,10 +15,18 @@
     5,
     6
   ],
-  "max_queue": 9,
-  "_max_queue_note": "Buffer gratuit = 10 posts max en file par canal ; on garde 1 de marge.",
-  "buffer": {
-    "api_url": "https://api.buffer.com",
-    "auto_share_reel_to_feed": true
-  }
+  "_jours": "0 = lundi ... 6 = dimanche",
+  "places_buffer": 10,
+  "_places_buffer": "Offre gratuite de Buffer : 10 publications programmées à la fois par compte.",
+  "marge_minutes": 30,
+  "couverture_ms": 9000,
+  "contenu_ia": true,
+  "_contenu_ia": "Coche la mention 'contenu généré par IA' sur Instagram.",
+  "core_hashtags": [
+    "TinyWorkers"
+  ],
+  "tail_hashtags": [
+    "MiniatureRepair",
+    "AIminiWorld"
+  ]
 }

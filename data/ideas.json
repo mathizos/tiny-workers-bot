@@ -86,7 +86,8 @@
         "Kettle",
         "Limescale"
       ],
-      "emoji": "🫖"
+      "emoji": "🫖",
+      "used": true
     },
     {
       "object": "Gingerbread House",
@@ -96,7 +97,8 @@
         "Gingerbread",
         "Christmas"
       ],
-      "emoji": "🏠"
+      "emoji": "🏠",
+      "used": true
     },
     {
       "object": "Pizza Oven",
@@ -186,7 +188,8 @@
         "IceSkating",
         "Skates"
       ],
-      "emoji": "⛸️"
+      "emoji": "⛸️",
+      "used": true
     },
     {
       "object": "Acoustic Guitar",
@@ -226,7 +229,8 @@
         "Piano",
         "PianoTuning"
       ],
-      "emoji": "🎹"
+      "emoji": "🎹",
+      "used": true
     },
     {
       "object": "Trumpet",
@@ -336,7 +340,8 @@
         "Smartphone",
         "ScreenRepair"
       ],
-      "emoji": "📱"
+      "emoji": "📱",
+      "used": true
     },
     {
       "object": "Keyboard",
@@ -346,7 +351,8 @@
         "MechanicalKeyboard",
         "Setup"
       ],
-      "emoji": "⌨️"
+      "emoji": "⌨️",
+      "used": true
     },
     {
       "object": "Game Controller",
@@ -466,7 +472,8 @@
         "ChristmasTree",
         "Christmas"
       ],
-      "emoji": "🎄"
+      "emoji": "🎄",
+      "used": true
     },
     {
       "object": "Snow Globe",
@@ -566,7 +573,8 @@
         "Sofa",
         "Upholstery"
       ],
-      "emoji": "🛋️"
+      "emoji": "🛋️",
+      "used": true
     },
     {
       "object": "Bathtub",
@@ -606,7 +614,8 @@
         "Woodworking",
         "Chair"
       ],
-      "emoji": "🪑"
+      "emoji": "🪑",
+      "used": true
     },
     {
       "object": "Suitcase",
@@ -616,7 +625,8 @@
         "Suitcase",
         "Travel"
       ],
-      "emoji": "🧳"
+      "emoji": "🧳",
+      "used": true
     },
     {
       "object": "Hot Air Balloon",

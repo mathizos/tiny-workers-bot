@@ -1,57 +1,58 @@
 # Tiny Workers Bot 👷🔧
 
-Génère et planifie automatiquement des posts Instagram « tiny workers » (mini-ouvriers qui réparent, nettoient, construisent, sauvent ou transforment un objet du quotidien), via **Buffer** (offre gratuite), avec **ce repo GitHub comme base de données**.
+Publication automatique de Reels Instagram « tiny workers » (mini-ouvriers qui réparent, nettoient, construisent, sauvent ou transforment un objet du quotidien).
 
-## Format (calqué sur le Reel de référence « Broken Pencil »)
+## Les 3 maillons
+1. **Claude remplit la file** : `reels/NNN/` (légende, couverture, prompt vidéo) + la vidéo `video.mp4`.
+2. **GitHub Actions** (`.github/workflows/publier.yml`), chaque jour : envoie les Reels suivants à Buffer.
+3. **Buffer** publie sur Instagram à l'heure prévue (en Reel, partagé dans le fil).
+
+## La règle des 10 places (offre gratuite Buffer)
+Chaque jour, `scripts/publier.py` :
+1. demande à Buffer combien de publications sont programmées ;
+2. note dans `planning.json` celles publiées (avec le lien Instagram) ou en erreur ;
+3. s'il reste des places, programme les Reels suivants de la file, au créneau qui suit le dernier programmé ;
+4. vérifie d'abord qu'un Reel n'est pas déjà dans Buffer (aucun doublon).
+
+Rythme : **3 Reels/jour à 09:30, 13:00 et 18:30 (Europe/Paris)** → Buffer a toujours ~3 jours d'avance.
+Quand la file est vide, rien ne se passe : il suffit d'ajouter des Reels.
+
+La vidéo est **envoyée directement à Buffer** (son service d'upload) : pas d'hébergeur externe, le dépôt peut être **privé**.
+
+## Format d'un Reel
+```
+reels/001/
+  meta.json         légende, hashtags, objet, couverture_ms (instant de la couverture), ordre
+  prompt_video.txt  prompt plan par plan pour le générateur vidéo IA
+  video.mp4         à déposer : 1080×1920 (9:16), ~10 s, son intégré
+```
+Légende (format du Reel de référence) :
 ```
 ✏️ BROKEN PENCIL… TINY WORKERS TO THE RESCUE! 🔧
 #TinyWorkers #BrokenPencil #PencilRepair #MiniatureRepair #AIminiWorld
 ```
-Vidéo : 10 s, 9:16, 24 fps, son original continu. Mini-ouvriers en combinaison orange et casque blanc sur un établi en métal gris : objet cassé → installation du chantier (grue, projecteurs) → meuleuses/étincelles → ponçage → remontage → objet restauré. Voir `assets/example-video-prompt.txt`.
+⚠️ La musique de la bibliothèque Instagram n'est pas disponible via Buffer : le son doit être **dans la vidéo** (libre de droits) ou absent.
 
-## Fonctionnement
+## planning.json
+Un statut par Reel : `attente_video` → `en_file` (vidéo présente) → `programme` → `publie` (avec `lien_instagram`) ou `erreur` (avec le message).
+Pour relancer un Reel en erreur après correction : remets son statut à `en_file`.
 
-```
-data/ideas.json ──► scripts/generate.py ──► posts/<date-objet>/ ──► scripts/schedule.py ──► Buffer ──► Instagram
-   (69 idées)        légende + hashtags       cover.jpg               API GraphQL
-                     prompt vidéo IA          caption.txt
-                     visuel template          video_prompt.txt
-                                              [video.mp4 optionnel]
-data/posts.json  ◄── historique + statut (pending → scheduled)
-```
-
-- **Fréquence** : 3 posts/jour (09:30, 13:00, 18:30 Europe/Paris) — `publish_times` dans `config.json`.
-- **GitHub Action** (`.github/workflows/autopost.yml`) : chaque matin, complète la base pour avoir 9 posts à venir, les commit, puis recharge la file Buffer.
-- **File glissante** : jamais plus de `max_queue` (9) posts en attente côté planificateur → compatible Buffer gratuit (10 posts max en file par canal).
-- **Rotation** : une idée n'est jamais réutilisée (`"used": true`), et deux posts consécutifs ne sont jamais de la même catégorie.
-- **Pas d'armes** dans la banque d'idées (risque de modération Instagram).
-
-### Visuels : image template ou Reel
-Par défaut, chaque post utilise `cover.jpg` (visuel généré automatiquement) → publié en **POST**.
-Pour publier un **Reel** : génère la vidéo avec ton outil IA (Kling, Veo, Runway, Sora…) à partir de `video_prompt.txt`, dépose-la sous `posts/<id>/video.mp4` avant la planification → publié en **REEL** automatiquement.
-
-## Installation
-
-1. Crée un repo GitHub **public** (nécessaire pour que Buffer puisse lire les images via l'URL raw) et pousse ce dossier.
-2. Dans `config.json`, renseigne `account_handle` et `github_repo` (`proprietaire/nom-du-repo`).
-3. **Buffer** : relie le compte Instagram (professionnel) à Buffer, crée une clé API (publish.buffer.com → Settings → API), récupère l'id du canal Instagram. Secrets GitHub : `BUFFER_TOKEN`, `BUFFER_CHANNEL_ID`.
-4. Ajoute les secrets dans GitHub → Settings → Secrets and variables → Actions.
-5. Onglet **Actions** → « Tiny Workers autopost » → *Run workflow* avec `dry_run = 1` pour un premier test sans envoi.
-
-## En local
-
+## Commandes
 ```bash
-pip install -r requirements.txt
-python scripts/generate.py --count 3              # génère 3 posts
-DRY_RUN=1 python scripts/schedule.py              # aperçu des requêtes Buffer
+python scripts/preparer.py --nombre 10     # ajoute 10 Reels à la file (idées de data/ideas.json)
+ESSAI=1 python scripts/publier.py          # mode essai : n'envoie rien
 ```
+Aucune dépendance : Python 3.10+ seul.
 
-## Ajouter des idées
-Ajoute des entrées dans `data/ideas.json` :
-```json
-{"object": "Espresso Machine", "category": "kitchen", "mode": "repair", "tags": ["Espresso", "Barista"]}
-```
-Modes : `repair`, `cleaning`, `build`, `rescue`, `transformation`.
+## Installation (une seule fois)
+1. Compte Instagram **professionnel ou créateur**, connecté dans Buffer.
+2. Clé d'API Buffer (publish.buffer.com → Settings → API) avec `account:read`, `posts:read`, `posts:write`, `assets:read`, `assets:write`.
+3. Secrets GitHub (Settings → Secrets and variables → Actions) :
+   - `BUFFER_TOKEN` : la clé d'API (obligatoire)
+   - `BUFFER_CHANNEL_ID` : seulement si plusieurs comptes Instagram dans Buffer (sinon détecté automatiquement)
+4. Actions → « Publier les Reels » → *Run workflow* avec `essai = 1`, puis `essai = 0` avec un seul Reel prêt.
 
-## ⚠️ À vérifier
-Le format d'appel Buffer (GraphQL `createPost`, mode `customScheduled`) a été écrit sans accès à la doc : teste en `dry_run`, puis avec un seul post réel avant de laisser tourner.
+En cas d'échec, le workflow échoue (e-mail de GitHub) et ouvre une issue avec le détail.
+
+## Réglages (`config.json`)
+`heures`, `jours`, `fuseau`, `places_buffer` (10), `couverture_ms`, `contenu_ia` (mention « généré par IA »), hashtags.
