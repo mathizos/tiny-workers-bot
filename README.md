@@ -29,7 +29,7 @@ reels/001/
 Légende (format du Reel de référence) :
 ```
 ✏️ BROKEN PENCIL… TINY WORKERS TO THE RESCUE! 🔧
-#TinyWorkers #BrokenPencil #PencilRepair #MiniatureRepair #AIminiWorld
+#TinyWorkers #BrokenPencil #PencilRepair #MiniatureRepair #TinyRepairShop
 ```
 ⚠️ La musique de la bibliothèque Instagram n'est pas disponible via Buffer : le son doit être **dans la vidéo** (libre de droits) ou absent.
 

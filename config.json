@@ -1,5 +1,5 @@
 {
-  "compte": "@ton_compte",
+  "compte": "@tinyrepairshop",
   "fuseau": "Europe/Paris",
   "heures": [
     "09:30",
@@ -27,6 +27,6 @@
   ],
   "tail_hashtags": [
     "MiniatureRepair",
-    "AIminiWorld"
+    "TinyRepairShop"
   ]
 }
