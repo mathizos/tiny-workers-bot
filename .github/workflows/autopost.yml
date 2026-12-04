@@ -2,7 +2,7 @@ name: Tiny Workers autopost
 
 on:
   schedule:
-    # Chaque jour 05:17 UTC : complète la base et recharge la file du planificateur
+    # Chaque jour 05:17 UTC : complète la base et recharge la file Buffer
     - cron: "17 5 * * *"
   workflow_dispatch:
     inputs:
@@ -10,7 +10,7 @@ on:
         description: "Nombre de posts à venir à garder dans la base"
         default: "9"
       dry_run:
-        description: "1 = ne rien envoyer à Metricool"
+        description: "1 = ne rien envoyer à Buffer"
         default: "0"
 
 permissions:
@@ -38,13 +38,10 @@ jobs:
           git commit -m "Nouveaux posts générés" || echo "rien à commiter"
           git push
 
-      - name: Planifier (Buffer ou Metricool selon config.json)
+      - name: Planifier sur Buffer
         env:
           BUFFER_TOKEN: ${{ secrets.BUFFER_TOKEN }}
           BUFFER_CHANNEL_ID: ${{ secrets.BUFFER_CHANNEL_ID }}
-          METRICOOL_TOKEN: ${{ secrets.METRICOOL_TOKEN }}
-          METRICOOL_USER_ID: ${{ secrets.METRICOOL_USER_ID }}
-          METRICOOL_BLOG_ID: ${{ secrets.METRICOOL_BLOG_ID }}
           DRY_RUN: ${{ github.event.inputs.dry_run || '0' }}
         run: python scripts/schedule.py
 

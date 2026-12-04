@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Envoie les posts "pending" de data/posts.json au planificateur (Buffer ou Metricool).
+"""Envoie les posts "pending" de data/posts.json à Buffer (API GraphQL).
 
 File d'attente glissante : on n'envoie jamais plus de `max_queue` posts à venir
 (Buffer gratuit = 10 posts max en file par canal). Le workflow tourne chaque jour,
@@ -8,13 +8,10 @@ donc la file se recharge au fur et à mesure des publications.
 Média : posts/<id>/video.mp4 s'il existe (REEL), sinon posts/<id>/cover.jpg (POST),
 servi via l'URL raw GitHub du repo public (ou MEDIA_BASE_URL).
 
-Secrets :
-  Buffer    : BUFFER_TOKEN, BUFFER_CHANNEL_ID
-  Metricool : METRICOOL_TOKEN, METRICOOL_USER_ID, METRICOOL_BLOG_ID
-  DRY_RUN=1 : affiche les requêtes sans rien envoyer
-  SCHEDULER : force "buffer" ou "metricool" (sinon config.json)
+Secrets : BUFFER_TOKEN, BUFFER_CHANNEL_ID
+DRY_RUN=1 : affiche les requêtes sans rien envoyer
 
-⚠️ Formats d'API reconstitués sans accès à la doc officielle : tester en DRY_RUN
+⚠️ Format d'API reconstitué sans accès à la doc officielle : tester en DRY_RUN
 puis avec UN seul post réel avant de laisser tourner.
 """
 import datetime as dt
@@ -22,7 +19,6 @@ import json
 import os
 import sys
 import urllib.error
-import urllib.parse
 import urllib.request
 from pathlib import Path
 from zoneinfo import ZoneInfo
@@ -77,49 +73,20 @@ def buffer_send(cfg, body):
     return (out.get("post") or {}).get("id")
 
 
-# ---------- Metricool (API REST v2) ----------
-def metricool_body(cfg, p, caption, media_url, is_reel):
-    return {
-        "publicationDate": {"dateTime": p["publish_at"], "timezone": p["timezone"]},
-        "text": caption,
-        "providers": [{"network": "instagram"}],
-        "media": [media_url],
-        "autoPublish": True,
-        "draft": False,
-        "instagramData": {"type": "REEL" if is_reel else "POST", "showReelOnFeed": True},
-    }
-
-
-def metricool_send(cfg, body):
-    q = urllib.parse.urlencode({"userId": os.environ["METRICOOL_USER_ID"],
-                                "blogId": os.environ["METRICOOL_BLOG_ID"]})
-    res = http("POST", f"{cfg['metricool']['base_url']}/v2/scheduler/posts?{q}",
-               {"X-Mc-Auth": os.environ["METRICOOL_TOKEN"]}, body)
-    return (res.get("data") or {}).get("id") or res.get("id")
-
-
-BACKENDS = {
-    "buffer": (buffer_body, buffer_send, ["BUFFER_TOKEN", "BUFFER_CHANNEL_ID"]),
-    "metricool": (metricool_body, metricool_send, ["METRICOOL_TOKEN", "METRICOOL_USER_ID", "METRICOOL_BLOG_ID"]),
-}
-
-
 def main():
     cfg = json.loads(CONFIG.read_text(encoding="utf-8"))
     posts = json.loads(POSTS.read_text(encoding="utf-8"))
-    name = os.getenv("SCHEDULER") or cfg["scheduler"]
-    make_body, send, required = BACKENDS[name]
     dry = os.getenv("DRY_RUN") == "1"
-    missing = [v for v in required if not os.getenv(v)]
+    missing = [v for v in ("BUFFER_TOKEN", "BUFFER_CHANNEL_ID") if not os.getenv(v)]
     if not dry and missing:
-        sys.exit(f"Secrets manquants pour {name} : {', '.join(missing)} (ou DRY_RUN=1).")
+        sys.exit(f"Secrets manquants : {', '.join(missing)} (ou DRY_RUN=1).")
 
     now = dt.datetime.now(ZoneInfo(cfg["timezone"])).replace(tzinfo=None).isoformat(timespec="seconds")
     future = sorted((p for p in posts["posts"] if p["publish_at"] > now), key=lambda p: p["publish_at"])
     in_queue = sum(p["status"] == "scheduled" for p in future)
     room = max(0, cfg["max_queue"] - in_queue)
     todo = [p for p in future if p["status"] == "pending"][:room]
-    print(f"{name} : {in_queue} en file, place pour {room}, {len(todo)} à envoyer.")
+    print(f"Buffer : {in_queue} en file, place pour {room}, {len(todo)} à envoyer.")
 
     repo = os.getenv("GITHUB_REPOSITORY", cfg["github_repo"])
     media_base = os.getenv("MEDIA_BASE_URL") or \
@@ -131,13 +98,13 @@ def main():
         is_reel = (folder / "video.mp4").exists()
         media_url = f"{media_base}/{p['id']}/{'video.mp4' if is_reel else 'cover.jpg'}"
         caption = (folder / "caption.txt").read_text(encoding="utf-8").strip()
-        body = make_body(cfg, p, caption, media_url, is_reel)
+        body = buffer_body(cfg, p, caption, media_url, is_reel)
         if dry:
             print(f"[DRY_RUN] {p['id']}\n{json.dumps(body, ensure_ascii=False, indent=2)}\n")
             continue
         try:
-            p["scheduler_id"] = send(cfg, body)
-            p.update(status="scheduled", scheduler=name, media_type="REEL" if is_reel else "POST")
+            p["buffer_id"] = buffer_send(cfg, body)
+            p.update(status="scheduled", media_type="REEL" if is_reel else "POST")
             p.pop("last_error", None)
             print(f"✔ planifié : {p['id']} ({p['publish_at']})")
         except (urllib.error.HTTPError, RuntimeError, KeyError) as e:
@@ -146,7 +113,7 @@ def main():
             p["last_error"] = detail
             print(f"✘ {p['id']} : {detail}", file=sys.stderr)
 
-    # posts dont la date est passée → publiés (côté planificateur)
+    # posts dont la date est passée → publiés par Buffer
     for p in posts["posts"]:
         if p["status"] == "scheduled" and p["publish_at"] <= now:
             p["status"] = "published"

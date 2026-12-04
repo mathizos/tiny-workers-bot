@@ -257,7 +257,7 @@ def main():
         posts["posts"].append({
             "id": post_id, "object": idea["object"], "category": idea["category"], "mode": idea["mode"],
             "title": title, "hashtags": tags, "publish_at": slot, "timezone": cfg["timezone"],
-            "status": "pending", "metricool_id": None,
+            "status": "pending", "buffer_id": None,
             "created_at": dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds"),
         })
         last_cat = idea["category"]
