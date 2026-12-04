@@ -1,6 +1,10 @@
 name: Publier les Reels
 
 on:
+  # Un lien de vidéo ajouté dans reels/NNN/meta.json -> la vidéo est rangée tout de suite dans GitHub
+  push:
+    branches: [main]
+    paths: ["reels/*/meta.json"]
   schedule:
     # Tous les jours à 05:17 UTC (06:17 à Paris l'hiver, 07:17 l'été).
     # GitHub peut avoir du retard : ce n'est pas grave, c'est Buffer qui publie à l'heure exacte.
@@ -30,7 +34,8 @@ jobs:
       HIGGSFIELD_KEY: ${{ secrets.HIGGSFIELD_KEY }}
       HIGGSFIELD_KEY_ID: ${{ secrets.HIGGSFIELD_KEY_ID }}
       HIGGSFIELD_KEY_SECRET: ${{ secrets.HIGGSFIELD_KEY_SECRET }}
-      MODE: ${{ github.event.inputs.mode || 'reel' }}
+      MODE: ${{ github.event_name == 'push' && 'archiver' || github.event.inputs.mode || 'reel' }}
+      GH_TOKEN: ${{ github.token }}
       RAPPORT_ERREURS: ${{ github.workspace }}/../erreurs.txt
     steps:
       - uses: actions/checkout@v5
@@ -68,11 +73,19 @@ jobs:
           if-no-files-found: ignore
           retention-days: 14
 
+      - name: Ranger les vidéos dans GitHub (Release « videos »)
+        if: env.MODE != 'essai' && env.MODE != 'prix'
+        run: python scripts/archiver.py
+
       - name: Remplir la file Buffer (règle des 10 places)
         if: env.MODE == 'essai' || env.MODE == 'reel'
         env:
           ESSAI: ${{ env.MODE == 'essai' && '1' || '0' }}
         run: python scripts/publier.py
+
+      - name: Ranger les nouvelles vidéos (générées pendant ce passage)
+        if: always() && (env.MODE == 'reel' || env.MODE == 'test-video')
+        run: python scripts/archiver.py
 
       # Les vidéos ne sont PAS enregistrées dans le dépôt (trop lourdes) : seulement le planning et les métadonnées.
       - name: Enregistrer le planning
@@ -86,8 +99,6 @@ jobs:
 
       - name: Ouvrir une issue en cas d'erreur
         if: failure()
-        env:
-          GH_TOKEN: ${{ github.token }}
         run: |
           {
             echo "La publication automatique a échoué le $(date -u '+%Y-%m-%d %H:%M UTC') (mode $MODE)."

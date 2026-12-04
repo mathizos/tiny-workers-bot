@@ -161,8 +161,8 @@ def main():
             errors.append(f"{d.name} : {e}")
             print(f"  ✘ {e}", file=sys.stderr)
     if errors:
-        Path(os.getenv("RAPPORT_ERREURS", "/dev/null")).write_text(
-            "Génération vidéo (Higgsfield) :\n" + "\n".join(errors) + "\n", encoding="utf-8")
+        with open(os.getenv("RAPPORT_ERREURS", "/dev/null"), "a", encoding="utf-8") as f:
+            f.write("Génération vidéo (Higgsfield) :\n" + "\n".join(errors) + "\n")
         sys.exit(1)
 
 

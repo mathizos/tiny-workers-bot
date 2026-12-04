@@ -197,7 +197,8 @@ def main():
     try:
         run()
     except BufferError as e:
-        Path(os.getenv("RAPPORT_ERREURS", "/dev/null")).write_text(str(e) + "\n", encoding="utf-8")
+        with open(os.getenv("RAPPORT_ERREURS", "/dev/null"), "a", encoding="utf-8") as f:
+            f.write(str(e) + "\n")
         print(f"\n✘ {e}", file=sys.stderr)
         sys.exit(1)
 
@@ -217,7 +218,8 @@ def run():
         r = by_num.setdefault(d.name, {"numero": d.name, "statut": "attente_video"})
         if r not in planning["reels"]:
             planning["reels"].append(r)
-        has_url = bool(load_json(d / "meta.json", {}).get("video_url"))
+        m = load_json(d / "meta.json", {})
+        has_url = bool(m.get("video_url") or m.get("video_github"))
         if r["statut"] == "attente_video" and ((d / "video.mp4").exists() or has_url or cfg["video"]["actif"]):
             r["statut"] = "en_file"  # vidéo déposée, ou générée juste avant l'envoi à Buffer
     planning["reels"].sort(key=lambda r: r["numero"])
@@ -287,6 +289,11 @@ def run():
                   f"(vidéo {folder / 'video.mp4'}, couverture à {meta.get('couverture_ms', 0)} ms)")
         else:
             try:
+                if not video.exists() and meta.get("video_github"):
+                    print(f"Récupération de la vidéo {r['numero']} depuis GitHub…")
+                    import subprocess
+                    subprocess.run(["gh", "release", "download", "videos", "-p", f"reel-{r['numero']}.mp4",
+                                    "-O", str(video), "--clobber"], check=False, capture_output=True)
                 if not video.exists() and meta.get("video_url"):
                     print(f"Téléchargement de la vidéo {r['numero']} depuis son lien…")
                     download(meta["video_url"], video)
@@ -323,7 +330,8 @@ def run():
     if not essai:
         PLANNING.write_text(json.dumps(planning, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     if errors:
-        Path(os.getenv("RAPPORT_ERREURS", "/dev/null")).write_text("\n".join(errors) + "\n", encoding="utf-8")
+        with open(os.getenv("RAPPORT_ERREURS", "/dev/null"), "a", encoding="utf-8") as f:
+            f.write("\n".join(errors) + "\n")
         print("\nErreurs :\n- " + "\n- ".join(errors), file=sys.stderr)
         sys.exit(1)
 

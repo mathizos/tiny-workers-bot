@@ -36,7 +36,12 @@ Légende (format du Reel de référence) :
 ## Vidéo fournie par lien
 Une vidéo générée à la main (site Higgsfield, Muse…) peut être donnée par son **lien direct** au lieu d'être déposée :
 `python scripts/ajouter_video.py 002 "https://…/video.mp4"` (ou ajouter `"video_url"` dans `reels/002/meta.json`).
-Le workflow la télécharge juste avant de l'envoyer à Buffer. Le lien doit rester valable jusque-là.
+Dès que le lien est ajouté, le workflow télécharge la vidéo et la **range dans GitHub**.
+
+## Où sont les vidéos ?
+Dans la **Release GitHub « videos »** du dépôt (onglet Releases), une par Reel : `reel-NNN.mp4`.
+Elles n'alourdissent pas le dépôt (les Releases acceptent jusqu'à 2 Go par fichier). `meta.json` garde le lien (`video_github`),
+et c'est cette copie permanente que le système envoie à Buffer, même si le lien d'origine a expiré.
 
 ## planning.json
 Un statut par Reel : `attente_video` → `en_file` (vidéo présente) → `programme` → `publie` (avec `lien_instagram`) ou `erreur` (avec le message).
@@ -45,7 +50,7 @@ Pour relancer un Reel en erreur après correction : remets son statut à `en_fil
 ## Vidéos (Higgsfield)
 - Modèle `kling-video/v3.0/pro/text-to-video` (Kling 3.0 Pro) : 9:16, 10 s, 1080p, son, plusieurs plans — ≈1,44 $ par Reel. Mode `prix` pour comparer les modèles (`config.json` → `video`).
 - `video.actif: false` tant que la vidéo test n'est pas validée. Ensuite `true` : chaque place libre dans Buffer déclenche une génération.
-- Les vidéos **ne sont pas enregistrées dans le dépôt** (≈10 Mo chacune) : elles vont directement chez Buffer. Tu les vois dans la file Buffer jusqu'à 3 jours avant publication et peux en supprimer une.
+- Chaque vidéo est rangée dans la **Release « videos »** (pas dans les fichiers du dépôt, trop lourdes) puis envoyée à Buffer. Tu les vois dans la file Buffer jusqu'à 3 jours avant publication et peux en supprimer une.
 - Le `request_id` est noté dans `meta.json` : une génération coupée reprend sans être payée deux fois.
 - Secret : `HIGGSFIELD_KEY` (la clé complète copiée dans Higgsfield).
 
