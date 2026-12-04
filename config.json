@@ -32,13 +32,12 @@
   "video": {
     "actif": false,
     "_actif": "Passe à true quand la vidéo test te convient : les vidéos seront alors générées automatiquement.",
-    "modele": "bytedance/seedance-2.5/text-to-video",
+    "modele": "kling-video/v3.0/pro/text-to-video",
     "parametres": {
       "duration": 10,
-      "resolution": "720p",
       "aspect_ratio": "9:16",
-      "generate_audio": true,
-      "output_format": "mp4"
+      "sound": "on",
+      "multi_shots": true
     },
     "attente_max_s": 1200,
     "par_execution": 1,

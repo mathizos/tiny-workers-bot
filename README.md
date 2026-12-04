@@ -3,7 +3,7 @@
 Publication automatique de Reels Instagram « tiny workers » (mini-ouvriers qui réparent, nettoient, construisent, sauvent ou transforment un objet du quotidien).
 
 ## Les 3 maillons
-1. **La file** : `reels/NNN/` (légende, couverture, prompt vidéo). La vidéo est générée par **Higgsfield (Seedance 2.5)** juste avant l'envoi à Buffer — ou déposée à la main en `video.mp4`.
+1. **La file** : `reels/NNN/` (légende, couverture, prompt vidéo). La vidéo est générée par **Higgsfield (Kling 3.0 Pro)** juste avant l'envoi à Buffer — ou déposée à la main en `video.mp4`.
 2. **GitHub Actions** (`.github/workflows/publier.yml`), chaque jour : envoie les Reels suivants à Buffer.
 3. **Buffer** publie sur Instagram à l'heure prévue (en Reel, partagé dans le fil).
 
@@ -38,7 +38,7 @@ Un statut par Reel : `attente_video` → `en_file` (vidéo présente) → `progr
 Pour relancer un Reel en erreur après correction : remets son statut à `en_file`.
 
 ## Vidéos (Higgsfield)
-- Modèle `bytedance/seedance-2.5/text-to-video` : 9:16, 10 s, 1080p, son généré (`config.json` → `video`).
+- Modèle `kling-video/v3.0/pro/text-to-video` (Kling 3.0 Pro) : 9:16, 10 s, 1080p, son, plusieurs plans — ≈1,44 $ par Reel. Mode `prix` pour comparer les modèles (`config.json` → `video`).
 - `video.actif: false` tant que la vidéo test n'est pas validée. Ensuite `true` : chaque place libre dans Buffer déclenche une génération.
 - Les vidéos **ne sont pas enregistrées dans le dépôt** (≈10 Mo chacune) : elles vont directement chez Buffer. Tu les vois dans la file Buffer jusqu'à 3 jours avant publication et peux en supprimer une.
 - Le `request_id` est noté dans `meta.json` : une génération coupée reprend sans être payée deux fois.
