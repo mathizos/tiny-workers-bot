@@ -67,12 +67,11 @@ def generate(folder, cfg, key, max_wait):
         gen["idempotency_key"] = gen.get("idempotency_key") or str(uuid.uuid4())
         save(meta_path, meta)  # clé notée AVANT l'envoi : un nouvel essai ne paiera pas deux fois
         body = {"prompt": (folder / "prompt_video.txt").read_text(encoding="utf-8").strip(),
-                "duration": cfg["video"]["duree_s"], "resolution": cfg["video"]["resolution"],
-                "aspect_ratio": "9:16", "generate_audio": cfg["video"]["son"], "output_format": "mp4"}
+                **cfg["video"]["parametres"]}
         try:
             est = call("POST", f"{API}/estimate/{model}", key, body)
             gen["cout_estime_usd"] = est.get("usd")
-            print(f"  prix estimé par Higgsfield : {est.get('usd', json.dumps(est)[:200])} $")
+            print(f"  prix estimé par Higgsfield : {est.get('usd') or est.get('pricing_description') or est} $")
         except RuntimeError as e:
             print(f"  (estimation du prix indisponible : {e})")
         res = call("POST", f"{API}/{model}", key, body, {"Idempotency-Key": gen["idempotency_key"]})

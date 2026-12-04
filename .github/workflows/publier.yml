@@ -8,9 +8,9 @@ on:
   workflow_dispatch:
     inputs:
       mode:
-        description: "essai = lit Buffer sans rien envoyer · test-video = génère 1 vidéo à regarder (rien vers Buffer) · reel = fonctionnement normal"
+        description: "essai = lit Buffer sans rien envoyer · prix = tarif de chaque modèle (gratuit) · test-video = génère 1 vidéo à regarder · reel = fonctionnement normal"
         type: choice
-        options: [essai, test-video, reel]
+        options: [essai, prix, test-video, reel]
         default: essai
 
 permissions:
@@ -43,6 +43,10 @@ jobs:
         if: env.MODE == 'reel'
         run: python scripts/preparer.py --si-moins-de "$(python -c "import json;print(json.load(open('config.json'))['file_min'])")" --nombre 10
 
+      - name: Prix des modèles (gratuit)
+        if: env.MODE == 'prix'
+        run: python scripts/prix.py
+
       - name: Vidéo test (Higgsfield)
         if: env.MODE == 'test-video'
         run: python scripts/generer_videos.py --max 1
@@ -57,7 +61,7 @@ jobs:
           retention-days: 14
 
       - name: Remplir la file Buffer (règle des 10 places)
-        if: env.MODE != 'test-video'
+        if: env.MODE == 'essai' || env.MODE == 'reel'
         env:
           ESSAI: ${{ env.MODE == 'essai' && '1' || '0' }}
         run: python scripts/publier.py

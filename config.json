@@ -33,11 +33,40 @@
     "actif": false,
     "_actif": "Passe à true quand la vidéo test te convient : les vidéos seront alors générées automatiquement.",
     "modele": "bytedance/seedance-2.5/text-to-video",
-    "duree_s": 10,
-    "resolution": "1080p",
-    "son": true,
+    "parametres": {
+      "duration": 10,
+      "resolution": "720p",
+      "aspect_ratio": "9:16",
+      "generate_audio": true,
+      "output_format": "mp4"
+    },
     "attente_max_s": 1200,
-    "par_execution": 1
+    "par_execution": 1,
+    "candidats": {
+      "bytedance/seedance-2.5/text-to-video": {
+        "duration": 10,
+        "resolution": "720p",
+        "aspect_ratio": "9:16",
+        "generate_audio": true
+      },
+      "bytedance/seedance-2.5/text-to-video@480p": {
+        "duration": 10,
+        "resolution": "480p",
+        "aspect_ratio": "9:16",
+        "generate_audio": true
+      },
+      "kling-video/v3.0/pro/text-to-video": {
+        "duration": 10,
+        "aspect_ratio": "9:16",
+        "sound": "on",
+        "multi_shots": true
+      },
+      "kling-video/v2.6/pro/text-to-video": {
+        "duration": 10,
+        "aspect_ratio": "9:16",
+        "sound": "on"
+      }
+    }
   },
   "file_min": 5,
   "_file_min": "Si moins de 5 Reels préparés restent en file, preparer.py en ajoute 10."
