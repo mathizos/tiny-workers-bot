@@ -53,6 +53,37 @@ def call(method, url, key, body=None, extra=None):
         raise RuntimeError(f"HTTP {e.code} : {e.read().decode()[:400]}") from None
 
 
+SHOT_STYLE = ("Photorealistic tilt-shift macro, vertical 9:16. Tiny 2 cm miniature workers in orange coveralls "
+              "and white hard hats on a grey metal workbench. ")
+
+
+def shots_from_prompt(text, total):
+    """Découpe prompt_video.txt (lignes 'SHOT n: ...') en plans Kling : 1 à 6 plans, durées qui somment à total."""
+    shots = [line.split(":", 1)[1].strip() for line in text.splitlines()
+             if line.upper().startswith("SHOT") and ":" in line][:6]
+    if not shots:
+        return []
+    n = len(shots)
+    durations = [total // n] * n
+    order = [n - 1, 0] + list(range(1, n - 1))  # le surplus va d'abord au plan final (révélation) puis au 1er
+    for i in range(total - sum(durations)):
+        durations[order[i % n]] += 1
+    return [{"prompt": (SHOT_STYLE + s)[:512], "duration": d} for s, d in zip(shots, durations)]
+
+
+def build_body(folder, cfg):
+    text = (folder / "prompt_video.txt").read_text(encoding="utf-8").strip()
+    params = dict(cfg["video"]["parametres"])
+    body = {"prompt": text[:2500], **params}
+    if params.get("multi_shots"):
+        shots = shots_from_prompt(text, int(params.get("duration", 10)))
+        if shots:
+            body["multi_prompt"] = shots
+        else:
+            body["multi_shots"] = False
+    return body
+
+
 def save(path, data):
     path.write_text(json.dumps(data, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
 
@@ -66,8 +97,7 @@ def generate(folder, cfg, key, max_wait):
     if not gen.get("request_id"):
         gen["idempotency_key"] = gen.get("idempotency_key") or str(uuid.uuid4())
         save(meta_path, meta)  # clé notée AVANT l'envoi : un nouvel essai ne paiera pas deux fois
-        body = {"prompt": (folder / "prompt_video.txt").read_text(encoding="utf-8").strip(),
-                **cfg["video"]["parametres"]}
+        body = build_body(folder, cfg)
         try:
             est = call("POST", f"{API}/estimate/{model}", key, body)
             gen["cout_estime_usd"] = est.get("usd")
