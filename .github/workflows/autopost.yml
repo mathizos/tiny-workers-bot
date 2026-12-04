@@ -2,13 +2,13 @@ name: Tiny Workers autopost
 
 on:
   schedule:
-    # Chaque dimanche 18:00 UTC : prépare et planifie les 3 posts de la semaine (lun/mer/ven 09:30 Paris)
-    - cron: "0 18 * * 0"
+    # Chaque jour 05:17 UTC : complète la base et recharge la file du planificateur
+    - cron: "17 5 * * *"
   workflow_dispatch:
     inputs:
-      count:
-        description: "Nombre de posts à générer"
-        default: "3"
+      fill:
+        description: "Nombre de posts à venir à garder dans la base"
+        default: "9"
       dry_run:
         description: "1 = ne rien envoyer à Metricool"
         default: "0"
@@ -27,7 +27,7 @@ jobs:
       - run: pip install -r requirements.txt && sudo apt-get install -y fonts-dejavu-core
 
       - name: Générer les posts
-        run: python scripts/generate.py --count "${{ github.event.inputs.count || '3' }}"
+        run: python scripts/generate.py --fill "${{ github.event.inputs.fill || '9' }}"
 
       # Commit AVANT la planification : les images doivent être en ligne (URL raw GitHub)
       - name: Enregistrer dans la base GitHub
@@ -38,8 +38,10 @@ jobs:
           git commit -m "Nouveaux posts générés" || echo "rien à commiter"
           git push
 
-      - name: Planifier sur Metricool
+      - name: Planifier (Buffer ou Metricool selon config.json)
         env:
+          BUFFER_TOKEN: ${{ secrets.BUFFER_TOKEN }}
+          BUFFER_CHANNEL_ID: ${{ secrets.BUFFER_CHANNEL_ID }}
           METRICOOL_TOKEN: ${{ secrets.METRICOOL_TOKEN }}
           METRICOOL_USER_ID: ${{ secrets.METRICOOL_USER_ID }}
           METRICOOL_BLOG_ID: ${{ secrets.METRICOOL_BLOG_ID }}
@@ -50,5 +52,5 @@ jobs:
         if: always()
         run: |
           git add data
-          git commit -m "Statut Metricool mis à jour" || echo "rien à commiter"
+          git commit -m "Statut de planification mis à jour" || echo "rien à commiter"
           git push

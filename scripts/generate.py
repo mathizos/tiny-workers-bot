@@ -15,6 +15,7 @@ import json
 import random
 import re
 from pathlib import Path
+from zoneinfo import ZoneInfo
 
 from PIL import Image, ImageDraw, ImageFont
 
@@ -190,25 +191,46 @@ def build_prompt(idea):
 
 
 def next_slots(cfg, posts, count, start=None):
-    """Prochains lundi/mercredi/vendredi libres à l'heure configurée."""
-    taken = {p["publish_at"][:10] for p in posts["posts"]}
-    day = start or dt.date.today() + dt.timedelta(days=1)
+    """Prochains créneaux libres (jours et heures de config.json)."""
+    taken = {p["publish_at"] for p in posts["posts"]}
+    now = local_now(cfg)
+    day = start or now.date()
     out = []
     while len(out) < count:
-        if day.weekday() in cfg.get("publish_weekdays", [0, 2, 4]) and day.isoformat() not in taken:
-            out.append(f"{day.isoformat()}T{cfg['publish_hour']}:00")
+        if day.weekday() in cfg["publish_weekdays"]:
+            for hm in cfg["publish_times"]:
+                slot = f"{day.isoformat()}T{hm}:00"
+                if slot not in taken and dt.datetime.fromisoformat(slot) > now + dt.timedelta(hours=1) \
+                        and len(out) < count:
+                    out.append(slot)
         day += dt.timedelta(days=1)
     return out
+
+
+def local_now(cfg):
+    return dt.datetime.now(ZoneInfo(cfg["timezone"])).replace(tzinfo=None, microsecond=0)
+
+
+def upcoming(cfg, posts):
+    now = local_now(cfg).isoformat()
+    return [p for p in posts["posts"] if p["publish_at"] > now and p["status"] in ("pending", "scheduled")]
 
 
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--count", type=int, default=1)
+    ap.add_argument("--fill", type=int, metavar="N",
+                    help="génère juste ce qu'il faut pour avoir N posts à venir dans la base")
     ap.add_argument("--date", help="première date possible (YYYY-MM-DD)")
     args = ap.parse_args()
 
     cfg, ideas, posts = load(CONFIG), load(IDEAS), load(POSTS)
     rng = random.Random()
+    if args.fill is not None:
+        args.count = max(0, args.fill - len(upcoming(cfg, posts)))
+        if args.count == 0:
+            print("Base déjà remplie, rien à générer.")
+            return
     available = [i for i in ideas["ideas"] if not i.get("used")]
     if len(available) < args.count:
         raise SystemExit(f"Plus assez d'idées ({len(available)} restantes) : complète data/ideas.json")

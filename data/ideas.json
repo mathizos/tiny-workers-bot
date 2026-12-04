@@ -49,7 +49,7 @@
       "emoji": "🍞"
     },
     {
-      "object": "Cracked Mug",
+      "object": "Mug",
       "category": "kitchen",
       "mode": "repair",
       "tags": [
@@ -59,7 +59,7 @@
       "emoji": "☕"
     },
     {
-      "object": "Rusty Cast Iron Pan",
+      "object": "Cast Iron Pan",
       "category": "kitchen",
       "mode": "cleaning",
       "tags": [
@@ -199,7 +199,7 @@
       "emoji": "🎸"
     },
     {
-      "object": "Scratched Vinyl",
+      "object": "Vinyl Record",
       "category": "music",
       "mode": "repair",
       "tags": [

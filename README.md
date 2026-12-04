@@ -20,8 +20,10 @@ data/ideas.json ──► scripts/generate.py ──► posts/<date-objet>/ ─�
 data/posts.json  ◄── historique + statut (pending → scheduled)
 ```
 
-- **Fréquence** : lundi, mercredi, vendredi à 09:30 (Europe/Paris), configurable dans `config.json`.
-- **GitHub Action** (`.github/workflows/autopost.yml`) : chaque dimanche soir, génère les 3 posts de la semaine, les commit dans le repo, puis les envoie à Metricool.
+- **Fréquence** : 3 posts/jour (09:30, 13:00, 18:30 Europe/Paris) — `publish_times` dans `config.json`.
+- **GitHub Action** (`.github/workflows/autopost.yml`) : chaque matin, complète la base pour avoir 9 posts à venir, les commit, puis recharge la file du planificateur.
+- **File glissante** : jamais plus de `max_queue` (9) posts en attente côté planificateur → compatible Buffer gratuit (10 posts max en file par canal).
+- **Planificateur** : `"scheduler": "buffer"` ou `"metricool"` dans `config.json`.
 - **Rotation** : une idée n'est jamais réutilisée (`"used": true`), et deux posts consécutifs ne sont jamais de la même catégorie.
 - **Pas d'armes** dans la banque d'idées (risque de modération Instagram).
 
@@ -33,9 +35,9 @@ Pour publier un **Reel** : génère la vidéo avec ton outil IA (Kling, Veo, Run
 
 1. Crée un repo GitHub **public** (nécessaire pour que Metricool puisse lire les images via l'URL raw) et pousse ce dossier.
 2. Dans `config.json`, renseigne `account_handle` et `github_repo` (`proprietaire/nom-du-repo`).
-3. Dans Metricool (offre avec accès API, Advanced ou supérieure) : récupère ton **jeton API**, ton **userId** et le **blogId** de la marque reliée au compte Instagram.
-4. Dans GitHub → Settings → Secrets and variables → Actions, ajoute :
-   `METRICOOL_TOKEN`, `METRICOOL_USER_ID`, `METRICOOL_BLOG_ID`.
+3. **Buffer** (par défaut) : relie le compte Instagram (professionnel) à Buffer, crée une clé API (publish.buffer.com → Settings → API), récupère l'id du canal Instagram. Secrets GitHub : `BUFFER_TOKEN`, `BUFFER_CHANNEL_ID`.
+   **Metricool** (alternative, API = offre Advanced) : secrets `METRICOOL_TOKEN`, `METRICOOL_USER_ID`, `METRICOOL_BLOG_ID`, et `"scheduler": "metricool"`.
+4. Ajoute les secrets dans GitHub → Settings → Secrets and variables → Actions.
 5. Onglet **Actions** → « Tiny Workers autopost » → *Run workflow* avec `dry_run = 1` pour un premier test sans envoi.
 
 ## En local
@@ -54,4 +56,4 @@ Ajoute des entrées dans `data/ideas.json` :
 Modes : `repair`, `cleaning`, `build`, `rescue`, `transformation`.
 
 ## ⚠️ À vérifier
-Le format d'appel Metricool (`POST /api/v2/scheduler/posts`, en-tête `X-Mc-Auth`) suit l'API v2 publique ; vérifie-le dans la doc API de ton compte Metricool avant la mise en production (test `dry_run`, puis un seul post réel).
+Les formats d'appel Buffer (GraphQL `createPost`, mode `customScheduled`) et Metricool (`POST /api/v2/scheduler/posts`) ont été écrits sans accès à leur doc : teste en `dry_run`, puis avec un seul post réel avant de laisser tourner.

@@ -1,12 +1,6 @@
 {
   "account_handle": "@ton_compte",
   "timezone": "Europe/Paris",
-  "publish_hour": "09:30",
-  "publish_weekdays": [
-    0,
-    2,
-    4
-  ],
   "core_hashtags": [
     "TinyWorkers"
   ],
@@ -15,7 +9,7 @@
     1080,
     1350
   ],
-  "github_repo": "OWNER/tiny-workers-bot",
+  "github_repo": "mathizos/tiny-workers-bot",
   "github_branch": "main",
   "metricool": {
     "base_url": "https://app.metricool.com/api",
@@ -26,5 +20,26 @@
   "tail_hashtags": [
     "MiniatureRepair",
     "AIminiWorld"
-  ]
+  ],
+  "scheduler": "buffer",
+  "publish_times": [
+    "09:30",
+    "13:00",
+    "18:30"
+  ],
+  "publish_weekdays": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "max_queue": 9,
+  "_max_queue_note": "Buffer gratuit = 10 posts max en file par canal ; on garde 1 de marge. Metricool : limite Instagram ~50 posts / 30 reels par 24 h.",
+  "buffer": {
+    "api_url": "https://api.buffer.com",
+    "auto_share_reel_to_feed": true
+  }
 }
