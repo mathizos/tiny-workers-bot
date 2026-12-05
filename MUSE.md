@@ -52,7 +52,8 @@ Toi et Claude communiquez **par le dépôt GitHub**, sans passer par Mathis :
      - `CREDITS` : ton solde à la fin de la session ;
      - `PRIX` : le coût d'une vidéo ;
      - `NNN RATE raison` : un Reel raté deux fois (il est écarté, et Claude revoit son prompt) ;
-     - `NOTE` : tout ce que Claude doit savoir (question, problème, idée).
+     - `NOTE` : tout ce que Claude doit savoir (question, problème, idée) ;
+     - `LOGO https://…` : une image proposée pour la photo de profil (voir `assets/logo/LOGO.md`).
    - clique sur **Commit changes**.
 4. **C'est fini.** En 1 à 2 minutes, les vidéos apparaissent dans https://github.com/mathizos/tiny-workers-bot/releases/tag/videos et disparaissent de `A_GENERER.md`. Tu n'as rien à vérifier de plus.
 

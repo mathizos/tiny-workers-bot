@@ -8,6 +8,7 @@ Lignes comprises (une par ligne, ajoutées à la fin du fichier) :
   CREDITS 850             solde Higgsfield après la session
   PRIX 38                 crédits pour une vidéo de 15 s en 1080p
   NOTE texte libre        message pour Claude
+  LOGO https://…png       proposition de photo de profil
 Tout est idempotent : on peut relancer sans effet de bord."""
 import json
 import os
@@ -20,6 +21,7 @@ LINE = re.compile(r"^\s*(\d{1,3})([ABab]?)\s+(https://\S+)\s*$")
 RATE = re.compile(r"^\s*(\d{1,3})\s+RAT[EÉ]\b\s*(.*)$", re.I)
 KV = re.compile(r"^\s*(CREDITS|CRÉDITS|PRIX)\s+(\d+)\b\s*(.*)$", re.I)
 NOTE = re.compile(r"^\s*NOTE\s*:?\s*(.+)$", re.I)
+LOGO = re.compile(r"^\s*LOGO\s*(\d*)\s+(https://\S+)\s*(.*)$", re.I)
 SEUIL_CREDITS = 200
 
 
@@ -36,7 +38,7 @@ def main():
     path = ROOT / "liens_videos.txt"
     if not path.exists():
         return
-    added, errors, notes, rates = 0, [], [], []
+    added, errors, notes, rates, logos = 0, [], [], [], []
     credits = prix = None
     for n, raw in enumerate(path.read_text(encoding="utf-8").splitlines(), 1):
         if not raw.strip() or raw.lstrip().startswith("#"):
@@ -46,6 +48,9 @@ def main():
                 prix = (int(m.group(2)), n)
             else:
                 credits = (int(m.group(2)), n)
+            continue
+        if m := LOGO.match(raw):
+            logos.append((n, m.group(2), m.group(3).strip()))
             continue
         if m := NOTE.match(raw):
             notes.append((n, m.group(1).strip()))
@@ -91,6 +96,9 @@ def main():
         out.append(f"- **Prix d'une vidéo** : {prix[0]} crédits (ligne {prix[1]})")
     out += ["", "## Reels ratés", ""] + ([f"- ligne {n} : **{num}** {obj} — {why}" for n, num, obj, why in rates] or ["(aucun)"])
     out += ["", "## Notes de Muse", ""] + ([f"- ligne {n} : {t}" for n, t in notes] or ["(aucune)"])
+    if logos:
+        out += ["", "## Propositions de logo (à choisir par Mathis)", ""]
+        out += [f"- ligne {n} : [image]({u})" + (f" — {c}" if c else "") for n, u, c in logos]
     if errors:
         out += ["", "## Lignes à corriger", ""] + [f"- {e}" for e in errors]
     (ROOT / "RAPPORT_MUSE.md").write_text("\n".join(out) + "\n", encoding="utf-8")

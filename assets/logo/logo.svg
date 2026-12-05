@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1080" width="1080" height="1080">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="40%" r="70%">
+      <stop offset="0" stop-color="#FF9A3C"/><stop offset="1" stop-color="#E8640C"/>
+    </radialGradient>
+    <linearGradient id="hat" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFFFFF"/><stop offset="1" stop-color="#E6E9EE"/>
+    </linearGradient>
+    <linearGradient id="steel" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#C9CED6"/><stop offset="1" stop-color="#7D8590"/>
+    </linearGradient>
+  </defs>
+  <rect width="1080" height="1080" fill="url(#bg)"/>
+  <g transform="translate(0 -40)">
+  <!-- clé plate -->
+  <g transform="rotate(-18 540 790)">
+    <rect x="360" y="760" width="420" height="62" rx="31" fill="url(#steel)"/>
+    <circle cx="350" cy="791" r="92" fill="url(#steel)"/>
+    <rect x="236" y="764" width="120" height="54" fill="#F07A1E"/>
+    <circle cx="785" cy="791" r="64" fill="url(#steel)"/>
+    <circle cx="785" cy="791" r="30" fill="#F07A1E"/>
+  </g>
+  <!-- casque de chantier -->
+  <g>
+    <path d="M300 600 C300 405 405 292 540 292 C675 292 780 405 780 600 Z" fill="url(#hat)"/>
+    <path d="M505 296 C512 293 568 293 575 296 L582 600 L498 600 Z" fill="#DADFE6"/>
+    <rect x="232" y="584" width="616" height="70" rx="35" fill="#FFFFFF"/>
+    <rect x="232" y="628" width="616" height="26" rx="13" fill="#D5DAE1"/>
+    <path d="M360 470 C372 400 420 352 470 336" stroke="#FFFFFF" stroke-width="22" stroke-linecap="round" fill="none" opacity=".9"/>
+  </g>
+  </g>
+</svg>
