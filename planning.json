@@ -8,10 +8,7 @@
     },
     {
       "numero": "002",
-      "statut": "erreur",
-      "buffer_id": "6b13ac94eaa13026b6458fc9",
-      "date": "2026-12-05T09:30:00+01:00",
-      "erreur": "Introuvable dans Buffer (supprimé à la main ?)"
+      "statut": "en_file"
     },
     {
       "numero": "003",
