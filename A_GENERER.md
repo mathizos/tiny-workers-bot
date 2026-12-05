@@ -15,6 +15,7 @@
 >    Ces règles sont aussi écrites dans chaque prompt ; colle-les tels quels.
 > 4. Merci pour la première session : 6 vidéos sur 7 sont programmées du 7 au 12 décembre. Le Reel 004 (valise) est écarté.
 > 5. **Ton rapport va à la fin de `liens_videos.txt`, dans le même commit que tes liens**, avec ces lignes : `CREDITS` (ton solde), `PRIX` (le coût d'une vidéo de 15 s en 1080p), `NNN RATE raison` (un Reel raté deux fois), `NOTE` (message pour Claude). Voir MUSE.md. Mathis n'a plus à faire le relais.
+> 6. **Nouveau, pour la session suivante :** tu as accès au compte modèle @miniworld2812. Remplis `OBSERVATIONS.md` (le modèle est dans le fichier) avec ce qui fait marcher ses meilleurs Reels et l'état des nôtres. Je m'en servirai pour améliorer les prompts. Une fois par mois suffit.
 
 Fichier mis à jour automatiquement. Réglages Higgsfield pour chaque vidéo : **Kling 3.0 · 9:16 · 15 s · 1080p · son activé**.
 
