@@ -17,7 +17,7 @@
   "places_buffer": 10,
   "_places_buffer": "Offre gratuite de Buffer : 10 publications programmées à la fois par compte.",
   "marge_minutes": 30,
-  "couverture_ms": 19000,
+  "couverture_ms": 14000,
   "contenu_ia": true,
   "_contenu_ia": "Coche la mention 'contenu généré par IA' sur Instagram.",
   "core_hashtags": [

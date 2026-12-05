@@ -1,9 +1,7 @@
 #!/usr/bin/env python3
-"""Écrit A_GENERER.md : les prochains Reels qui attendent une vidéo, avec les prompts prêts
-à coller dans Higgsfield. C'est le seul fichier que Muse a besoin de lire.
-
-Un Reel dure 20 s = deux vidéos de 10 s (Kling 3.0 s'arrête à 15 s) : partie A puis partie B.
-GitHub les colle ensemble automatiquement (archiver.py)."""
+"""Écrit A_GENERER.md : les prochains Reels qui attendent une vidéo, avec le prompt prêt
+à coller dans Higgsfield (une vidéo Kling 3.0 de 15 s par Reel). C'est le seul fichier que
+Muse a besoin de lire. Les prompts complets sont aussi dans reels/NNN/prompt_video.txt."""
 import json
 from pathlib import Path
 
@@ -17,26 +15,21 @@ STYLE = ("Photorealistic tilt-shift macro video, vertical 9:16, shallow depth of
          "Quick cuts between shots, smooth slow camera moves.")
 SCALE = ("Strict scale in every shot: each worker is 2 cm tall, like a coin standing on edge; the {obj} is its real size "
          "and towers over them. Workers and the {obj} never change size.")
-SUITE = "Continuation of the same scene: same {obj}, same workers, same jobsite, same workbench and lighting."
 SOUND = {"cleaning": "pressure-washer spray, scrubbing, water", "build": "hammering, drilling, welding sparks",
          "rescue": "sirens, winches, ropes creaking", "transformation": "sanding, spray painting, polishing",
          "repair": "grinders, drills, hammer taps, sanding"}
 
 
-def parts(folder, meta):
+def prompt(folder, meta):
     shots = [l.split(":", 1)[1].strip() for l in (folder / "prompt_video.txt").read_text(encoding="utf-8").splitlines()
              if l.upper().startswith("SHOT") and ":" in l]
     obj = meta["objet"].lower()
-    half = (len(shots) + 1) // 2
-    out = []
-    for p, chunk in (("A", shots[:half]), ("B", shots[half:])):
-        lines = ([SUITE.format(obj=obj)] if p == "B" else []) + [STYLE.format(obj=obj), SCALE.format(obj=obj), ""]
-        lines += [f"Shot {i}: {s}" for i, s in enumerate(chunk, 1)]
-        lines += ["", f"Sound: continuous workshop ASMR, {SOUND.get(meta['mode'], SOUND['repair'])}, "
-                      "light upbeat background music.",
-                  "No human hands, no fingers, no full-size people, no giant workers, no text, no logos, no watermark."]
-        out.append((p, "\n".join(lines)))
-    return out
+    lines = [STYLE.format(obj=obj), SCALE.format(obj=obj), ""]
+    lines += [f"Shot {i}: {s}" for i, s in enumerate(shots, 1)]
+    lines += ["", f"Sound: continuous workshop ASMR, {SOUND.get(meta['mode'], SOUND['repair'])}, "
+                  "light upbeat background music.",
+              "No human hands, no fingers, no full-size people, no giant workers, no text, no logos, no watermark."]
+    return "\n".join(lines)
 
 
 def main():
@@ -50,20 +43,16 @@ def main():
             continue
         todo.append((d, meta))
     out = ["# Vidéos à générer", "",
-           "Fichier mis à jour automatiquement. **Chaque Reel = 2 vidéos (partie A puis partie B)**, "
-           "réglages Higgsfield pour chacune : **Kling 3.0 · 9:16 · 10 s · 1080p · son activé**. "
-           "GitHub les colle ensemble en un Reel de 20 s.", "",
-           "Une fois générées : ajouter deux lignes `NNNA lien.mp4` et `NNNB lien.mp4` à la fin de "
+           "Fichier mis à jour automatiquement. Réglages Higgsfield pour chaque vidéo : "
+           "**Kling 3.0 · 9:16 · 15 s · 1080p · son activé**.", "",
+           "Une fois générée : ajouter une ligne `NNN lien-direct.mp4` à la fin de "
            "[liens_videos.txt](liens_videos.txt), puis *Commit changes*.", ""]
     if not todo:
         out.append("✅ Rien à générer pour l'instant.")
     for d, meta in todo[:COMBIEN]:
-        out += [f"## {d.name} — {meta['objet']} ({meta['mode']})", ""]
-        for p, text in parts(d, meta):
-            recue = " ✅ déjà reçue" if meta.get(f"video_url_{p.lower()}") else ""
-            out += [f"### {d.name}{p} — partie {p} ({'0-10 s' if p == 'A' else '10-20 s'}){recue}", "", "```", text, "```", ""]
+        out += [f"## {d.name} — {meta['objet']} ({meta['mode']})", "", "```", prompt(d, meta), "```", ""]
     (ROOT / "A_GENERER.md").write_text("\n".join(out) + "\n", encoding="utf-8")
-    print(f"A_GENERER.md : {min(len(todo), COMBIEN)} Reel(s) à générer (sur {len(todo)} en attente).")
+    print(f"A_GENERER.md : {min(len(todo), COMBIEN)} vidéo(s) à générer (sur {len(todo)} en attente).")
 
 
 if __name__ == "__main__":

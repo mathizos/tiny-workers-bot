@@ -45,48 +45,48 @@ def build_caption(idea, mode_cfg, cfg, rng):
     return title, title + "\n" + " ".join("#" + t for t in tags), tags
 
 
-# 20 s = deux vidéos de 10 s (Kling 3.0 s'arrête à 15 s) : partie A (plans 1-4) puis partie B (plans 5-8).
+# 15 s = une seule vidéo Kling 3.0 (max 15 s), 6 plans.
 SCENE_BEATS = {
-    "repair": ["Wide establishing shot: the broken {obj} lies on a grey metal workbench, damage clearly visible (cracks, chips, loose parts). A crowd of tiny workers walks in and surrounds it, pointing up at the damage.",
-               "Tiny workers set up a jobsite around it: yellow mini crane, scaffolding against the {obj}, portable work lights on tripods, cable reels.",
-               "Close-up: workers on the scaffolding inspect the crack with flashlights, a foreman checks a blueprint.",
-               "Demolition close-up: angle grinders throwing sparks, workers clearing broken fragments with wheelbarrows.",
-               "Same jobsite, work continues: the mini crane lifts a matching replacement part into place with chains.",
-               "Close-up: workers fill and weld the seams, sparks and fine dust in the light.",
-               "Finishing: workers sand and polish the repaired area with orbital sanders until it matches the original finish.",
-               "Final reveal: the {obj} fully restored and pristine, workers standing proudly at its base, camera slowly pulling back."],
-    "cleaning": ["Wide establishing shot: the filthy {obj} on a grey metal workbench, covered in grime and stains. Tiny workers walk in and look up at it.",
-                 "Workers set up: mini pressure washers, buckets, foam cannons, hoses unrolled, work lights on tripods.",
-                 "Workers climb ladders against the {obj} and start scraping off thick crusted dirt.",
-                 "Close-up: foam cannons cover the {obj} in thick white foam.",
-                 "Same jobsite, work continues: pressure-washer stripes reveal clean shiny surface through the grime.",
-                 "Close-up: workers scrub the details with brushes, rinsing with hoses.",
-                 "Detail work: workers polish with tiny cloths and dry the surface with blowers.",
-                 "Final reveal: the {obj} spotless and gleaming, workers lined up proudly at its base, camera slowly pulling back."],
-    "build": ["Wide establishing shot: raw materials piled on a grey metal workbench, tiny workers unroll a blueprint of a {obj}.",
-              "Jobsite setup: yellow mini crane, forklifts carrying materials, scaffolding, work lights on tripods.",
-              "Close-up: workers lay the base, measuring and cutting pieces with mini saws.",
-              "The structure rises: the crane lifts big pieces into place, workers guide them with ropes.",
-              "Same jobsite, work continues: welding sparks, workers bolting the upper sections from the scaffolding.",
-              "Close-up: workers add the details piece by piece.",
-              "Finishing: workers paint and decorate, scaffolding comes down.",
-              "Final reveal: the finished {obj}, workers celebrating at its base, camera slowly pulling back."],
-    "rescue": ["Wide establishing shot: the stuck, tangled {obj} on a grey metal workbench in a hopeless situation. Tiny workers rush in with flashing lights.",
-               "Rescue setup: mini crane, tow truck, ropes, flashing amber lights, work lights on tripods.",
-               "Close-up: a foreman with a radio directs teams, workers attach ropes and hooks to the {obj}.",
-               "Teams pull ropes together in rhythm, the crane strains.",
-               "Same rescue scene continues: the {obj} starts to come free, workers cheer and keep pulling.",
-               "Close-up: workers untangle and cut the last knots, clean off the debris.",
-               "Workers check the {obj} carefully and fix the last small damage.",
-               "Final reveal: the {obj} free and working, workers cheering at its base, camera slowly pulling back."],
-    "transformation": ["Wide establishing shot: the old, faded {obj} on a grey metal workbench. Tiny workers walk in and look up at it.",
-                       "Setup: sanders, spray guns, paint cans, masking tape rolls, work lights on tripods.",
-                       "Close-up: workers sand off the old finish, clouds of fine dust.",
-                       "Workers mask areas with tape and prime the surface.",
-                       "Same jobsite, work continues: workers spray bold new colours with spray guns.",
-                       "Close-up: workers paint custom details with tiny brushes.",
-                       "Workers remove the masking tape and polish the new finish.",
-                       "Final reveal: the {obj} transformed into a stunning custom piece, workers admiring it from its base, camera slowly pulling back."],
+    "repair": [
+        'Wide establishing shot: the broken {obj} lies on a grey metal workbench, damage clearly visible (cracks, chips, loose parts). A crowd of tiny workers walks in and surrounds it, pointing up at the damage.',
+        'Tiny workers set up a jobsite around it: yellow mini crane, scaffolding against the {obj}, portable work lights on tripods, cable reels.',
+        'Demolition close-up: angle grinders throwing sparks, workers clearing broken fragments with wheelbarrows.',
+        'The mini crane lifts a matching replacement part into place with chains.',
+        'Finishing: workers sand and polish the repaired area with orbital sanders until it matches the original finish.',
+        'Final reveal: the {obj} fully restored and pristine, no crack or damage left anywhere, workers standing proudly at its base, camera slowly pulling back.',
+    ],
+    "cleaning": [
+        'Wide establishing shot: the filthy {obj} on a grey metal workbench, covered in grime and stains. Tiny workers walk in and look up at it.',
+        'Workers set up: mini pressure washers, buckets, foam cannons, hoses unrolled, work lights on tripods.',
+        'Close-up: foam cannons cover the {obj} in thick white foam.',
+        'Pressure-washer stripes reveal clean shiny surface through the grime.',
+        'Detail work: workers polish with tiny cloths and dry the surface with blowers.',
+        'Final reveal: the {obj} spotless and gleaming, workers lined up proudly at its base, camera slowly pulling back.',
+    ],
+    "build": [
+        'Wide establishing shot: raw materials piled on a grey metal workbench, tiny workers unroll a blueprint of a {obj}.',
+        'Jobsite setup: yellow mini crane, forklifts carrying materials, scaffolding, work lights on tripods.',
+        'The structure rises: the crane lifts big pieces into place, workers guide them with ropes.',
+        'Welding sparks, workers bolting the upper sections from the scaffolding.',
+        'Finishing: workers paint and decorate, scaffolding comes down.',
+        'Final reveal: the finished {obj}, workers celebrating at its base, camera slowly pulling back.',
+    ],
+    "rescue": [
+        'Wide establishing shot: the stuck, tangled {obj} on a grey metal workbench in a hopeless situation. Tiny workers rush in with flashing lights.',
+        'Rescue setup: mini crane, tow truck, ropes, flashing amber lights, work lights on tripods.',
+        'Teams pull ropes together in rhythm, the crane strains.',
+        'The {obj} starts to come free, workers cheer and keep pulling.',
+        'Workers check the {obj} carefully and fix the last small damage.',
+        'Final reveal: the {obj} free and working, workers cheering at its base, camera slowly pulling back.',
+    ],
+    "transformation": [
+        'Wide establishing shot: the old, faded {obj} on a grey metal workbench. Tiny workers walk in and look up at it.',
+        'Setup: sanders, spray guns, paint cans, masking tape rolls, work lights on tripods.',
+        'Workers mask areas with tape and prime the surface.',
+        'Workers spray bold new colours with spray guns.',
+        'Workers remove the masking tape and polish the new finish.',
+        'Final reveal: the {obj} transformed into a stunning custom piece, workers admiring it from its base, camera slowly pulling back.',
+    ],
 }
 SCALE = ("SCALE RULES (strict, every shot): each worker is a 2 cm miniature, about the height of a coin standing on edge. "
          "The {obj} is its real everyday size, so it towers over the workers. Workers, tools and vehicles stay the same tiny "
@@ -102,11 +102,10 @@ NEGATIVE = ("NEGATIVE: no human hands, no fingers, no full-size people, no giant
 
 def build_prompt(idea):
     obj = idea["object"].lower()
-    lines = [f"SUBJECT: {idea['object']} — mode: {idea['mode']}", f"STYLE: {STYLE}", SCALE.format(obj=obj)]
+    lines = [f"SUBJECT: {idea['object']} — mode: {idea['mode']}", f"STYLE: {STYLE}", SCALE.format(obj=obj), ""]
     for i, s in enumerate(SCENE_BEATS[idea["mode"]], 1):
-        if i in (1, 5):
-            lines += ["", "PART A (0-10 s):" if i == 1 else "PART B (10-20 s):"]
-        lines.append(f"SHOT {i}: {s.format(obj=obj)}")
+        t = s.format(obj=obj)
+        lines.append(f"SHOT {i}: {t[0].upper() + t[1:]}")
     lines += ["", AUDIO, NEGATIVE]
     return "\n".join(lines)
 
@@ -148,7 +147,7 @@ def main():
         save(folder / "meta.json", {
             "numero": f"{num:03d}", "ordre": num, "objet": idea["object"], "categorie": idea["category"],
             "mode": idea["mode"], "legende": caption, "hashtags": tags,
-            # couverture = image de l'objet restauré, vers la fin du Reel (20 s)
+            # couverture = image de l'objet restauré, vers la fin du Reel (15 s)
             "couverture_ms": cfg["couverture_ms"],
             "cree_le": dt.date.today().isoformat(),
         })
