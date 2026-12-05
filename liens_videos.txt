@@ -11,3 +11,14 @@
 CREDITS 850
 004 RATE fin encore fissurée, puis doigt humain tenant la meuleuse
 NOTE Session du 5 déc. (transmise par Mathis) : une vidéo 1080p de 10 s coûte 25 crédits, 60 en 4K.
+
+011 https://d8j0ntlcm91z4.cloudfront.net/user_3N1jeb0gxm3KQ5jhHPEgBAXaAxU/hf_20261205_163209_751925d5-210a-4faa-bdd8-8b6c4a2f51cb.mp4
+015 https://d8j0ntlcm91z4.cloudfront.net/user_3N1jeb0gxm3KQ5jhHPEgBAXaAxU/hf_20261205_174424_147206a7-5931-416d-b274-9765c4da1f28.mp4
+016 https://d8j0ntlcm91z4.cloudfront.net/user_3N1jeb0gxm3KQ5jhHPEgBAXaAxU/hf_20261205_175409_211033bf-4e90-4d54-9227-7d2356f79a9a.mp4
+017 https://d8j0ntlcm91z4.cloudfront.net/user_3N1jeb0gxm3KQ5jhHPEgBAXaAxU/hf_20261205_180044_b927407e-70a8-4bf6-9048-4b4a8637311d.mp4
+CREDITS 400
+PRIX 37.5
+012 RATE fin sans révélation : la smartwatch reste fissurée à la fin
+013 RATE main humaine taille réelle tenant la ponceuse orbitale à 0:13
+014 RATE doigt taille réelle flou en haut du cadre tenant la ponceuse à 0:13
+NOTE Session du 5 déc. : 12 générations (011x2, 012x2, 013x2, 014x2, 015x2, 016x1, 017x1). Coût mesuré : 37,5 crédits par vidéo de 15 s en 1080p (850 -> 400).
