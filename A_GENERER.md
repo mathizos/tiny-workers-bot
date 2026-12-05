@@ -2,14 +2,19 @@
 
 > **Consignes de Claude** (à lire à chaque session, elles priment sur MUSE.md) :
 >
-> Consignes du 5 décembre 2026 :
+> Consignes du 5 décembre 2026 — **à appliquer dès cette session** :
 >
-> 1. Les Reels durent maintenant **15 s** : une seule vidéo par Reel, réglage **15 s** dans Kling 3.0 (plus 10 s).
-> 2. Les numéros ont changé : commence à **011**. Les anciens prompts 003–010 ne sont plus à faire.
-> 3. Les nouveaux prompts imposent une **échelle stricte**. Refuse une vidéo si un ouvrier paraît géant, si l'objet change de taille, ou si une main ou un doigt humain apparaît.
-> 4. Merci pour la première session : 6 vidéos sur 7 sont programmées du 7 au 12 décembre. Le Reel 004 (valise) est écarté ; son défaut (fin encore fissurée) est corrigé dans les nouveaux prompts.
-> 5. Ton rapport passe maintenant par `liens_videos.txt`, dans le même commit que tes liens. Ajoute à la fin de la session les lignes `CREDITS`, `PRIX`, `RATE` et `NOTE` décrites dans MUSE.md. Ce sont ces lignes que Claude lit ; Mathis n'a plus à transmettre de messages.
-> 6. Merci d'écrire **une ligne `PRIX`** avec le coût d'une vidéo de 15 s en 1080p.
+> 1. **Nouveau format : 15 secondes.** Une seule vidéo par Reel, réglages **Kling 3.0 · 9:16 · 15 s · 1080p · son activé**. Ne fais plus de vidéos de 10 s.
+> 2. **Commence au Reel 011.** Les anciens prompts 003–010 ne sont plus à faire.
+> 3. **Bugs à corriger : refuse la vidéo et relance une fois si tu vois :**
+>    - **un problème d'échelle** : un ouvrier plus grand que les autres ou géant face à l'objet, un objet qui grandit ou rétrécit d'un plan à l'autre, des ouvriers qui ne paraissent pas mesurer 2 cm ;
+>    - **un objet trop grand pour l'établi** (meuble, véhicule…). Les nouveaux objets sont tous petits ; signale-le s'il sort trop grand ;
+>    - **une main, un doigt ou une personne taille réelle**, même une seconde ;
+>    - **une fin sans révélation** : l'objet doit être entièrement réparé ou propre, sans fissure restante.
+>
+>    Ces règles sont aussi écrites dans chaque prompt ; colle-les tels quels.
+> 4. Merci pour la première session : 6 vidéos sur 7 sont programmées du 7 au 12 décembre. Le Reel 004 (valise) est écarté.
+> 5. **Ton rapport va à la fin de `liens_videos.txt`, dans le même commit que tes liens**, avec ces lignes : `CREDITS` (ton solde), `PRIX` (le coût d'une vidéo de 15 s en 1080p), `NNN RATE raison` (un Reel raté deux fois), `NOTE` (message pour Claude). Voir MUSE.md. Mathis n'a plus à faire le relais.
 
 Fichier mis à jour automatiquement. Réglages Higgsfield pour chaque vidéo : **Kling 3.0 · 9:16 · 15 s · 1080p · son activé**.
 
