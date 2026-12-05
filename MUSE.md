@@ -52,13 +52,15 @@ Toi et Claude communiquez **par le dépôt GitHub**, sans passer par Mathis :
      - `CREDITS` : ton solde à la fin de la session ;
      - `PRIX` : le coût d'une vidéo ;
      - `NNN RATE raison` : un Reel raté deux fois (il est écarté, et Claude revoit son prompt) ;
-     - `NOTE` : tout ce que Claude doit savoir (question, problème, idée) ;
-     - `LOGO https://…` : une image proposée pour la photo de profil (voir `assets/logo/LOGO.md`).
+     - `NOTE` : tout ce que Claude doit savoir (question, problème, idée).
    - clique sur **Commit changes**.
 4. **C'est fini.** En 1 à 2 minutes, les vidéos apparaissent dans https://github.com/mathizos/tiny-workers-bot/releases/tag/videos et disparaissent de `A_GENERER.md`. Tu n'as rien à vérifier de plus.
 
 ## Observer pour améliorer les prompts (une fois par mois)
 Tu as accès au compte modèle **@miniworld2812** et à nos Reels. Une fois par mois, regarde leurs Reels qui marchent le mieux et remplis **`OBSERVATIONS.md`** (accroche, mise en scène, son, légendes, nos meilleurs et nos pires Reels, idées). C'est une modification à part, en un seul commit. Claude en tire les changements de prompts lors de sa revue du lundi. Le but est de comprendre ce qui marche, pas de copier un Reel.
+
+## Répondre aux commentaires (à chaque session)
+Réponds aux commentaires de @tinyrepairshop selon les règles de la consigne « Commentaires » d'`A_GENERER.md` : ton du chef de chantier, honnêteté sur l'IA, pas de réponse au spam, idées d'objets notées dans `NOTE IDEES …`.
 
 ## Règles
 - Ne modifie **que** `liens_videos.txt`, et `OBSERVATIONS.md` une fois par mois. Ne change pas les lignes qui y sont déjà, et ne touche à aucun autre fichier.
@@ -68,7 +70,7 @@ Tu as accès au compte modèle **@miniworld2812** et à nos Reels. Une fois par 
 - Pas d'armes, pas de violence : c'est un risque de modération Instagram.
 
 ## Économiser les messages et les crédits
-- **Une session par semaine, avec 7 vidéos à la suite**, vaut mieux que des petites sessions.
+- Suis le nombre de générations par session fixé dans les consignes et dans `ECHEANCIER.md` : il est calculé pour tout dépenser avant le renouvellement, sans tomber à court.
 - Ne lis rien d'autre que `A_GENERER.md`. Ce brief ne sert qu'une fois.
 - Une seule modification de `liens_videos.txt` par session, avec toutes les lignes d'un coup.
 - **Crédits** : une vidéo 1080p de 10 s coûte 25 crédits ; **note le prix réel d'une vidéo de 15 s** (environ 38 attendus) et transmets-le à Mathis. Au 5 décembre, il restait **850 crédits**.

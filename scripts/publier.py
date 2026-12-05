@@ -179,11 +179,20 @@ def norm(text):
     return " ".join((text or "").split())
 
 
+def jours_pour(day, cfg):
+    """Jours de publication (0 = lundi) en vigueur à cette date : config.rythme (périodes) sinon config.jours."""
+    jours = cfg.get("jours", list(range(7)))
+    for p in sorted(cfg.get("rythme", []), key=lambda p: p["depuis"]):
+        if day.isoformat() >= p["depuis"]:
+            jours = p["jours"]
+    return jours
+
+
 def next_slot(after_local, cfg):
     """Premier créneau de config.publish_times strictement après after_local (heure locale)."""
     day = after_local.date()
     for _ in range(400):
-        if day.weekday() in cfg["jours"]:
+        if day.weekday() in jours_pour(day, cfg):
             for hm in sorted(cfg["heures"]):
                 h, m = map(int, hm.split(":"))
                 slot = dt.datetime(day.year, day.month, day.day, h, m, tzinfo=after_local.tzinfo)
@@ -246,6 +255,29 @@ def run():
                     print(f"Post Buffer {pid} supprimé.")
                 except BufferError as e:
                     print(f"Post Buffer {pid} non supprimé : {e}")
+
+        # 0 bis. rythme modifié dans config.json : les posts à venir hors calendrier sont retirés de Buffer
+        #        puis reprogrammés dans l'ordre aux bons créneaux (étape 3)
+        prog = sorted((r for r in planning["reels"] if r["statut"] == "programme" and r.get("date")),
+                      key=lambda r: r["date"])
+        bad = next((r for r in prog if dt.datetime.fromisoformat(r["date"]) > now + dt.timedelta(hours=1)
+                    and dt.datetime.fromisoformat(r["date"]).weekday()
+                    not in jours_pour(dt.datetime.fromisoformat(r["date"]).date(), cfg)), None)
+        if bad:
+            for r in [r for r in prog if r["date"] >= bad["date"]]:
+                if essai:
+                    print(f"[ESSAI] {r['numero']} ({r['date'][:10]}) serait reprogrammé selon le nouveau rythme")
+                    continue
+                try:
+                    gql(token, "mutation($id: PostId!) { deletePost(input: {id: $id}) { __typename } }",
+                        {"id": r["buffer_id"]})
+                except BufferError as e:
+                    print(f"  {r['numero']} : suppression Buffer impossible ({e})")
+                    continue
+                print(f"↺ {r['numero']} retiré du {r['date'][:10]}, reprogrammé selon le nouveau rythme")
+                for k in ("buffer_id", "date"):
+                    r.pop(k, None)
+                r["statut"] = "en_file"
 
         # 1. combien de publications programmées ?
         scheduled = list_posts(token, org_id, channel["id"], ["scheduled", "sending", "needs_approval"])

@@ -1,17 +1,17 @@
-Consignes du 5 décembre 2026 (mises à jour le soir) — **à appliquer dès cette session** :
+Consignes du 5 décembre 2026 (soir) — elles remplacent les précédentes :
 
-1. **Nouveau format : 15 secondes.** Une seule vidéo par Reel, réglages **Kling 3.0 · 9:16 · 15 s · 1080p · son activé**. Ne fais plus de vidéos de 10 s.
-2. **Commence au Reel 011.** Les anciens prompts 003–010 ne sont plus à faire.
-3. **Bugs à corriger : refuse la vidéo et relance une fois si tu vois :**
-   - **un problème d'échelle** : un ouvrier plus grand que les autres ou géant face à l'objet, un objet qui grandit ou rétrécit d'un plan à l'autre, des ouvriers qui ne paraissent pas mesurer 2 cm ;
-   - **un objet trop grand pour l'établi** (meuble, véhicule…). Les nouveaux objets sont tous petits ; signale-le s'il sort trop grand ;
-   - **une main, un doigt ou une personne taille réelle**, même une seconde ;
-   - **une fin sans révélation** : l'objet doit être entièrement réparé ou propre, sans fissure restante.
-
-   Ces règles sont aussi écrites dans chaque prompt ; colle-les tels quels.
-4. Merci pour la première session : 6 vidéos sur 7 sont programmées du 7 au 12 décembre. Le Reel 004 (valise) est écarté.
-5. **Ton rapport va à la fin de `liens_videos.txt`, dans le même commit que tes liens**, avec ces lignes : `CREDITS` (ton solde), `PRIX` (le coût d'une vidéo de 15 s en 1080p), `NNN RATE raison` (un Reel raté deux fois), `NOTE` (message pour Claude). Voir MUSE.md. Mathis n'a plus à faire le relais.
-6. **Nouveau, pour la session suivante :** tu as accès au compte modèle @miniworld2812. Remplis `OBSERVATIONS.md` (le modèle est dans le fichier) avec ce qui fait marcher ses meilleurs Reels et l'état des nôtres. Je m'en servirai pour améliorer les prompts. Une fois par mois suffit.
-7. **Logo du compte (à faire après les vidéos de cette semaine, ou dès ta prochaine session)** : ouvre `assets/logo/LOGO.md` sur GitHub. Génère une image pour chacun des 3 prompts avec un modèle d'**image** Higgsfield, en 1:1. Vérifie qu'elle reste lisible en petit cercle, sans main ni texte. Ajoute à `liens_videos.txt` une ligne `LOGO https://…` par image retenue, suivie d'un court commentaire si tu veux. Si tu as accès au compte Instagram, n'installe pas la photo de profil : Mathis choisit d'abord.
-8. **Merci pour le rapport.** Les échecs 012, 013 et 014 venaient du prompt : le mot « ponceuse orbitale » faisait apparaître une main humaine vers 0:13. Les ponceuses sont remplacées par des mini-machines sur roues conduites par les ouvriers, et la révélation finale est imposée sur les 3 dernières secondes. Les Reels 012 à 014 sont écartés, et de nouveaux Reels (018 à 025) ont des prompts corrigés.
-9. **Crédits** : 400 restants, soit environ 10 vidéos. À ta prochaine session, fais au plus **8 vidéos** (avec les reprises) et garde le reste pour le logo. Écris une ligne `NOTE` si un même défaut revient malgré la correction.
+1. **Logo : c'est réglé.** Ne dépense plus de crédits pour le logo et ignore `assets/logo/LOGO.md`.
+2. **Format** : une vidéo par Reel, **Kling 3.0 · 9:16 · 15 s · 1080p · son activé**. Suis l'ordre d'`A_GENERER.md`. Les prochains Reels sont **018 à 025**.
+3. **Échéancier des crédits** (détail dans `ECHEANCIER.md`) :
+   - **Session n°2, au plus tard le dimanche 13 décembre** : **5 générations maximum**, reprises comprises (~190 crédits).
+   - **Session n°3, dimanche 27 décembre** : dépense **tout** le reste. Si le reste ne suffit pas pour 15 s, fais une vidéo de 10 s (25 crédits). L'objectif est d'arriver à 0 crédit avant le renouvellement : les crédits non dépensés sont perdus.
+   - **Confirme la date de renouvellement** de l'abonnement Higgsfield avec une ligne `NOTE RENOUVELLEMENT jj/mm`. Je suppose le 4 de chaque mois.
+4. **Bugs à refuser (une seule reprise)** : main, doigt ou bras humain, même flou ou une seconde ; ouvrier géant ou objet qui change de taille ; objet trop grand pour l'établi ; fin sans objet entièrement réparé. Depuis la correction, les prompts n'ont plus de ponceuse tenue à la main ; si le défaut revient, écris une `NOTE`.
+5. **Commentaires Instagram (nouveau)** : à chaque session, réponds aux commentaires de @tinyrepairshop. Commence par ceux des 3 derniers Reels.
+   - Réponds dans la langue du commentaire, en **1 phrase courte**, sur un ton chaleureux et drôle, comme le chef de chantier des mini-ouvriers, avec 1 emoji au plus. Exemple : « The crew worked overtime on this one 👷 ».
+   - **Pose souvent une question** pour relancer, par exemple : « What should the tiny crew fix next? ».
+   - Note les **objets demandés** par les abonnés dans une ligne `NOTE IDEES objet1, objet2…` : je les ajoute à la banque d'idées.
+   - Si on demande si c'est de l'IA, **réponds honnêtement** : oui, les vidéos sont créées avec l'IA.
+   - **Ne réponds pas** au spam, aux insultes ni aux liens douteux (ignore-les, ou masque-les si c'est possible) ; ne promets rien (vente, partenariat) : signale-le à Mathis.
+   - Ne publie rien d'autre : pas de post, de story ni de message privé, et ne touche pas à Buffer.
+6. **Rapport** à la fin de `liens_videos.txt`, dans le même commit que tes liens : `CREDITS`, `PRIX`, `NNN RATE raison`, `NOTE …`, plus `NOTE COMMENTAIRES n réponses` (le nombre de réponses faites).
