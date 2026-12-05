@@ -4,7 +4,7 @@ on:
   # Un lien de vidéo ajouté dans reels/NNN/meta.json -> la vidéo est rangée tout de suite dans GitHub
   push:
     branches: [main]
-    paths: ["reels/*/meta.json", "liens_videos.txt"]
+    paths: ["reels/*/meta.json", "liens_videos.txt", "CONSIGNES_MUSE.md"]
   schedule:
     # Tous les jours à 05:17 UTC (06:17 à Paris l'hiver, 07:17 l'été).
     # GitHub peut avoir du retard : ce n'est pas grave, c'est Buffer qui publie à l'heure exacte.
@@ -101,7 +101,7 @@ jobs:
         run: |
           git config user.name "tiny-workers-bot"
           git config user.email "tiny-workers-bot@users.noreply.github.com"
-          git add planning.json A_GENERER.md data reels/*/meta.json reels/*/prompt_video.txt reels/*/apercu.jpg 2>/dev/null || true
+          git add planning.json A_GENERER.md RAPPORT_MUSE.md data reels/*/meta.json reels/*/prompt_video.txt reels/*/apercu.jpg 2>/dev/null || true
           git commit -m "Planning mis à jour" || echo "Planning inchangé"
           git push
 

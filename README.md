@@ -5,6 +5,7 @@ Publication automatique de Reels Instagram « tiny workers » (mini-ouvriers qui
 ## Répartition des rôles
 - **Muse** génère les vidéos (crédits de l'abonnement Higgsfield) à partir de **`A_GENERER.md`** et écrit leurs liens dans **`liens_videos.txt`** — voir **[MUSE.md](MUSE.md)**.
 - **Reels de 15 s** = une vidéo Kling 3.0 (prompt dans `reels/NNN/prompt_video.txt` et `A_GENERER.md`). `archiver.py` sait aussi coller deux morceaux (`NNNA`/`NNNB`) si besoin. Objets limités à ce qui tient sur un établi, règles d'échelle strictes dans les prompts.
+- **Claude ↔ Muse, sans intermédiaire** : Claude écrit `CONSIGNES_MUSE.md` (recopié en tête d'`A_GENERER.md`) ; Muse répond par des lignes `CREDITS` / `PRIX` / `NNN RATE` / `NOTE` dans `liens_videos.txt`, résumées dans `RAPPORT_MUSE.md`. Une tâche Claude planifiée relit ce rapport chaque lundi soir.
 - **GitHub Actions** fait tout le reste automatiquement.
 - **Claude** n'intervient que pour faire évoluer ou réparer le système.
 

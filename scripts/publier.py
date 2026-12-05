@@ -220,6 +220,8 @@ def run():
             planning["reels"].append(r)
         m = load_json(d / "meta.json", {})
         has_url = bool(m.get("video_url") or m.get("video_github"))
+        if r["statut"] == "attente_video" and m.get("rate") and not has_url:
+            r.update(statut="ecarte", note=f"raté par Muse : {m['rate']}")
         if r["statut"] == "attente_video" and ((d / "video.mp4").exists() or has_url or cfg["video"]["actif"]):
             r["statut"] = "en_file"  # vidéo déposée, ou générée juste avant l'envoi à Buffer
     planning["reels"].sort(key=lambda r: r["numero"])

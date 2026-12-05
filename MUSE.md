@@ -17,11 +17,12 @@
 | **Claude** | Conçoit et répare le système : prompts, idées, réglages, erreurs | **Seulement** sur demande de Mathis ou si une erreur apparaît. Jamais pour une vidéo normale |
 | **Mathis** | Lance tes sessions et peut regarder ou supprimer un Reel dans Buffer avant sa publication | Quand il veut |
 
-Toi et Claude ne vous parlez pas directement. Vous communiquez par deux fichiers du dépôt :
-**`A_GENERER.md`** (ce qu'il faut créer) → toi → **`liens_videos.txt`** (ce que tu as créé).
+Toi et Claude communiquez **par le dépôt GitHub**, sans passer par Mathis :
+- **Claude → toi** : ses consignes sont en tête de **`A_GENERER.md`** (copie de `CONSIGNES_MUSE.md`). Elles priment sur ce brief.
+- **Toi → Claude** : tes liens et ton rapport vont dans **`liens_videos.txt`**. GitHub en tire `RAPPORT_MUSE.md`, que Claude relit **chaque lundi**. Il corrige alors les prompts et te répond dans ses consignes.
 
 ## Ta procédure (une session)
-1. **Lis** https://github.com/mathizos/tiny-workers-bot/blob/main/A_GENERER.md : il liste les prochains Reels à créer, dans l'ordre, chacun avec son prompt prêt à coller (copie aussi dans `reels/NNN/prompt_video.txt`).
+1. **Lis** https://github.com/mathizos/tiny-workers-bot/blob/main/A_GENERER.md, **en commençant par les consignes de Claude en tête de fichier**. Il liste les prochains Reels à créer, dans l'ordre, chacun avec son prompt prêt à coller (copie aussi dans `reels/NNN/prompt_video.txt`).
 2. **Pour chaque Reel**, dans l'ordre (jusqu'à 7) :
    - Higgsfield, avec ces réglages : **Kling 3.0 · 9:16 · 15 s · 1080p · son activé**. Jamais de 4K : c'est trop lourd pour Buffer, qui accepte 100 Mo au maximum.
    - Colle le prompt **tel quel** et lance la génération.
@@ -32,7 +33,7 @@ Toi et Claude ne vous parlez pas directement. Vous communiquez par deux fichiers
      - l'objet est reconnaissable ;
      - la fin montre l'objet réparé ou propre.
 
-     Si la vidéo est ratée : **une seule** nouvelle génération. Si elle est encore ratée, passe au Reel suivant et note le numéro pour Mathis.
+     Si la vidéo est ratée : **une seule** nouvelle génération. Si elle est encore ratée, passe au Reel suivant et écris une ligne `NNN RATE raison`.
    - Copie le **lien direct** de la vidéo. Il commence par `https://d8j0ntlcm91z4.cloudfront.net/` et finit par `.mp4`.
 3. **Une seule modification sur GitHub** à la fin de la session :
    - ouvre https://github.com/mathizos/tiny-workers-bot/edit/main/liens_videos.txt
@@ -41,6 +42,17 @@ Toi et Claude ne vous parlez pas directement. Vous communiquez par deux fichiers
      011 https://d8j0ntlcm91z4.cloudfront.net/…/hf_xxx.mp4
      012 https://d8j0ntlcm91z4.cloudfront.net/…/hf_yyy.mp4
      ```
+   - ajoute ensuite ton **rapport**, dans le même commit :
+     ```
+     CREDITS 760
+     PRIX 38
+     013 RATE doigt humain sur les deux prises
+     NOTE la guirlande sort toujours trop grande, revoir le prompt ?
+     ```
+     - `CREDITS` : ton solde à la fin de la session ;
+     - `PRIX` : le coût d'une vidéo ;
+     - `NNN RATE raison` : un Reel raté deux fois (il est écarté, et Claude revoit son prompt) ;
+     - `NOTE` : tout ce que Claude doit savoir (question, problème, idée).
    - clique sur **Commit changes**.
 4. **C'est fini.** En 1 à 2 minutes, les vidéos apparaissent dans https://github.com/mathizos/tiny-workers-bot/releases/tag/videos et disparaissent de `A_GENERER.md`. Tu n'as rien à vérifier de plus.
 
@@ -56,10 +68,10 @@ Toi et Claude ne vous parlez pas directement. Vous communiquez par deux fichiers
 - Ne lis rien d'autre que `A_GENERER.md`. Ce brief ne sert qu'une fois.
 - Une seule modification de `liens_videos.txt` par session, avec toutes les lignes d'un coup.
 - **Crédits** : une vidéo 1080p de 10 s coûte 25 crédits ; **note le prix réel d'une vidéo de 15 s** (environ 38 attendus) et transmets-le à Mathis. Au 5 décembre, il restait **850 crédits**.
-  - **Préviens Mathis quand il reste moins de 200 crédits.**
+  - **Préviens Mathis quand il reste moins de 200 crédits** (la ligne `CREDITS` le signale aussi automatiquement).
   - Jamais de 4K (60 crédits, et trop lourd pour Buffer).
 - **Toujours relire A_GENERER.md au début de la session** : les numéros et les objets peuvent changer.
 
 ## En cas de problème
 - Si une ligne est mal écrite ou un lien illisible, GitHub ouvre une **issue** qui explique l'erreur. Corrige la ligne concernée dans `liens_videos.txt`, c'est le seul cas où tu modifies une ligne existante, ou préviens Mathis.
-- Pour tout le reste (prompts à revoir, nouvelles idées, rythme, bug), Mathis transmet à Claude.
+- Pour tout le reste (prompts à revoir, nouvelles idées, rythme, bug), écris une ligne `NOTE` : Claude la lira le lundi suivant.

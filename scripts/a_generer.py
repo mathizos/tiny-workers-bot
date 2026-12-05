@@ -38,11 +38,17 @@ def main():
     todo = []
     for d in sorted(p for p in REELS.glob("[0-9][0-9][0-9]*") if (p / "meta.json").exists()):
         meta = json.loads((d / "meta.json").read_text(encoding="utf-8"))
-        if (meta.get("video_url") or meta.get("video_github") or (meta.get("video_url_a") and meta.get("video_url_b"))
+        if (meta.get("video_url") or meta.get("rate") or meta.get("video_github") or (meta.get("video_url_a") and meta.get("video_url_b"))
                 or statut.get(d.name) in ("ecarte", "publie", "programme")):
             continue
         todo.append((d, meta))
-    out = ["# Vidéos à générer", "",
+    consignes = ROOT / "CONSIGNES_MUSE.md"
+    out = ["# Vidéos à générer", ""]
+    if consignes.exists():
+        out += ["> **Consignes de Claude** (à lire à chaque session, elles priment sur MUSE.md) :", ">"]
+        out += [f"> {l}" if l.strip() else ">" for l in consignes.read_text(encoding="utf-8").strip().splitlines()]
+        out += [""]
+    out += [
            "Fichier mis à jour automatiquement. Réglages Higgsfield pour chaque vidéo : "
            "**Kling 3.0 · 9:16 · 15 s · 1080p · son activé**.", "",
            "Une fois générée : ajouter une ligne `NNN lien-direct.mp4` à la fin de "
