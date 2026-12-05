@@ -2,6 +2,11 @@
 
 Publication automatique de Reels Instagram « tiny workers » (mini-ouvriers qui réparent, nettoient, construisent, sauvent ou transforment un objet du quotidien).
 
+## Répartition des rôles
+- **Muse** génère les vidéos (crédits de l'abonnement Higgsfield) à partir de **`A_GENERER.md`** et écrit leurs liens dans **`liens_videos.txt`** — voir **[MUSE.md](MUSE.md)**.
+- **GitHub Actions** fait tout le reste automatiquement.
+- **Claude** n'intervient que pour faire évoluer ou réparer le système.
+
 ## Les 3 maillons
 1. **La file** : `reels/NNN/` (légende, couverture, prompt vidéo). La vidéo est générée par **Higgsfield (Kling 3.0 Pro)** juste avant l'envoi à Buffer — ou déposée à la main en `video.mp4`.
 2. **GitHub Actions** (`.github/workflows/publier.yml`), chaque jour : envoie les Reels suivants à Buffer.

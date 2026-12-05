@@ -1,0 +1,4 @@
+# Liens des vidéos générées (une ligne par vidéo) : numéro du Reel, espace, lien direct .mp4
+# Exemple : 003 https://d8j0ntlcm91z4.cloudfront.net/.../hf_xxx.mp4
+# Ajouter les nouvelles lignes à la fin, puis « Commit changes ». Ne pas modifier les lignes existantes.
+002 https://d8j0ntlcm91z4.cloudfront.net/user_3N1jeb0gxm3KQ5jhHPEgBAXaAxU/hf_20261204_232622_3cb06c2b-c71c-4241-8078-8d77dcd2e385.mp4

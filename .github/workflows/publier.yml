@@ -4,7 +4,7 @@ on:
   # Un lien de vidéo ajouté dans reels/NNN/meta.json -> la vidéo est rangée tout de suite dans GitHub
   push:
     branches: [main]
-    paths: ["reels/*/meta.json"]
+    paths: ["reels/*/meta.json", "liens_videos.txt"]
   schedule:
     # Tous les jours à 05:17 UTC (06:17 à Paris l'hiver, 07:17 l'été).
     # GitHub peut avoir du retard : ce n'est pas grave, c'est Buffer qui publie à l'heure exacte.
@@ -73,8 +73,12 @@ jobs:
           if-no-files-found: ignore
           retention-days: 14
 
+      - name: Importer les liens écrits par Muse (liens_videos.txt)
+        if: env.MODE == 'archiver' || env.MODE == 'reel'
+        run: python scripts/importer_liens.py
+
       - name: Ranger les vidéos dans GitHub (Release « videos »)
-        if: env.MODE != 'essai' && env.MODE != 'prix'
+        if: always() && env.MODE != 'essai' && env.MODE != 'prix'
         run: python scripts/archiver.py
 
       - name: Remplir la file Buffer (règle des 10 places)
@@ -87,13 +91,17 @@ jobs:
         if: always() && (env.MODE == 'reel' || env.MODE == 'test-video')
         run: python scripts/archiver.py
 
+      - name: Liste des vidéos à générer pour Muse (A_GENERER.md)
+        if: always() && (env.MODE == 'archiver' || env.MODE == 'reel')
+        run: python scripts/a_generer.py
+
       # Les vidéos ne sont PAS enregistrées dans le dépôt (trop lourdes) : seulement le planning et les métadonnées.
       - name: Enregistrer le planning
         if: always()
         run: |
           git config user.name "tiny-workers-bot"
           git config user.email "tiny-workers-bot@users.noreply.github.com"
-          git add planning.json data reels/*/meta.json reels/*/prompt_video.txt reels/*/apercu.jpg 2>/dev/null || true
+          git add planning.json A_GENERER.md data reels/*/meta.json reels/*/prompt_video.txt reels/*/apercu.jpg 2>/dev/null || true
           git commit -m "Planning mis à jour" || echo "Planning inchangé"
           git push
 

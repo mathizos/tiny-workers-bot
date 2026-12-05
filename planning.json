@@ -1,1 +1,9 @@
-{"reels": []}
+{
+  "reels": [
+    {
+      "numero": "001",
+      "statut": "ecarte",
+      "note": "Vidéo test avec une main humaine sur un plan : mise de côté. Remettre 'en_file' pour la publier."
+    }
+  ]
+}

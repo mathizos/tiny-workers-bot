@@ -283,8 +283,8 @@ def run():
         video = folder / "video.mp4"
         if essai:
             if not video.exists():
-                print(f"[ESSAI] {r['numero']} : la vidéo serait " + ("téléchargée depuis video_url"
-                      if meta.get("video_url") else "générée par Higgsfield"))
+                print(f"[ESSAI] {r['numero']} : la vidéo serait " + ("récupérée depuis GitHub" if meta.get("video_github")
+                      else "téléchargée depuis son lien" if meta.get("video_url") else "générée par Higgsfield"))
             print(f"[ESSAI] {r['numero']} '{caption.splitlines()[0]}' -> {slot.isoformat()} "
                   f"(vidéo {folder / 'video.mp4'}, couverture à {meta.get('couverture_ms', 0)} ms)")
         else:
