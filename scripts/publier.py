@@ -252,7 +252,22 @@ def run():
                     r.update(statut="erreur", erreur=(p.get("error") or {}).get("message", "erreur Buffer"))
                     errors.append(f"{r['numero']} : publication échouée — {r['erreur']}")
                 else:
-                    r.update(statut="erreur", erreur="Introuvable dans Buffer (supprimé à la main ?)")
+                    try:  # pas dans les listes : on interroge le post lui-même
+                        p = gql(token, """query($id: PostId!) { post(input: {id: $id}) {
+                            id status dueAt sentAt externalLink error { message } } }""",
+                                {"id": r["buffer_id"]})["post"]
+                        print(f"  {r['numero']} : état réel dans Buffer = {json.dumps(p, ensure_ascii=False)}")
+                    except BufferError as e:
+                        print(f"  {r['numero']} : post {r['buffer_id']} illisible ({e})")
+                        p = None
+                    if p and p.get("status") in ("scheduled", "sending", "needs_approval"):
+                        scheduled.append(p)
+                        continue
+                    if p and p.get("status") == "sent":
+                        r.update(statut="publie", lien_instagram=p.get("externalLink"), publie_le=p.get("sentAt"))
+                        continue
+                    detail = f"statut {p['status']}" + (f", {p['error']['message']}" if p.get("error") else "") if p else "supprimé ?"
+                    r.update(statut="erreur", erreur=f"Introuvable dans la file Buffer ({detail})")
                     errors.append(f"{r['numero']} : {r['erreur']}")
 
     # 3. places libres -> Reels suivants
