@@ -1,19 +1,19 @@
 {
   "numero": "005",
   "ordre": 5,
-  "objet": "Wine Glass",
-  "categorie": "kitchen",
-  "mode": "repair",
-  "legende": "🍷 BROKEN WINE GLASS… TINY WORKERS TO THE RESCUE! 🔧\n#TinyWorkers #BrokenWineGlass #WineGlassRepair #MiniatureRepair #TinyRepairShop",
+  "objet": "Christmas Tree",
+  "categorie": "seasonal",
+  "mode": "build",
+  "legende": "🎄 GIANT CHRISTMAS TREE… TINY WORKERS BUILD IT FROM SCRATCH! 🏗️\n#TinyWorkers #GiantChristmasTree #ChristmasTreeBuild #MiniatureRepair #TinyRepairShop",
   "hashtags": [
     "TinyWorkers",
-    "BrokenWineGlass",
-    "WineGlassRepair",
+    "GiantChristmasTree",
+    "ChristmasTreeBuild",
     "MiniatureRepair",
     "TinyRepairShop"
   ],
-  "couverture_ms": 19000,
-  "cree_le": "2026-12-05",
+  "couverture_ms": 9000,
+  "cree_le": "2026-12-04",
   "video_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3N1jeb0gxm3KQ5jhHPEgBAXaAxU/hf_20261205_083615_d04e242f-b9fe-4dd3-88bc-9f4c29365398.mp4",
   "video_github": "https://github.com/mathizos/tiny-workers-bot/releases/download/videos/reel-005.mp4"
 }

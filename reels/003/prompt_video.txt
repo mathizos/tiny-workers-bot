@@ -1,18 +1,11 @@
-SUBJECT: Burger — mode: build
-STYLE: Photorealistic tilt-shift macro, shallow depth of field, soft cool workshop light. Dozens of tiny realistic miniature workers wearing ORANGE coveralls with reflective stripes and WHITE hard hats, on a grey brushed-metal workbench with screw holes. Vertical 9:16, 1080x1920, quick cuts between shots, smooth slow camera moves.
-SCALE RULES (strict, every shot): each worker is a 2 cm miniature, about the height of a coin standing on edge. The burger is its real everyday size, so it towers over the workers. Workers, tools and vehicles stay the same tiny size in every shot; the burger never changes size.
+SUBJECT: Sofa — mode: cleaning
+STYLE: Photorealistic tilt-shift macro, shallow depth of field, soft cool workshop light. Dozens of tiny realistic miniature figurines (about 2 cm tall) wearing ORANGE coveralls with reflective stripes and WHITE hard hats, at true scale next to the real-size object, on a grey brushed-metal workbench with screw holes. Vertical 9:16 (720x1280 or 1080x1920), 24 fps, 10 seconds, quick cuts between shots (~1.5 s each), smooth slow camera moves.
 
-PART A (0-10 s):
-SHOT 1: Wide establishing shot: raw materials piled on a grey metal workbench, tiny workers unroll a blueprint of a burger.
-SHOT 2: Jobsite setup: yellow mini crane, forklifts carrying materials, scaffolding, work lights on tripods.
-SHOT 3: Close-up: workers lay the base, measuring and cutting pieces with mini saws.
-SHOT 4: The structure rises: the crane lifts big pieces into place, workers guide them with ropes.
-
-PART B (10-20 s):
-SHOT 5: Same jobsite, work continues: welding sparks, workers bolting the upper sections from the scaffolding.
-SHOT 6: Close-up: workers add the details piece by piece.
-SHOT 7: Finishing: workers paint and decorate, scaffolding comes down.
-SHOT 8: Final reveal: the finished burger, workers celebrating at its base, camera slowly pulling back.
+SHOT 1: Wide establishing shot: the filthy sofa on a grey metal workbench, covered in grime, rust and stains. Tiny workers walk in and inspect it.
+SHOT 2: Workers set up: mini pressure washers, buckets, foam cannons, work lights on tripods, hoses unrolled.
+SHOT 3: Satisfying cleaning close-ups: foam spraying, pressure-washer stripes revealing clean surface, workers scrubbing with brushes.
+SHOT 4: Detail work: workers polishing with tiny cloths, rinsing, drying with blowers.
+SHOT 5: Final reveal: the sofa spotless and gleaming, workers lined up proudly, camera slowly pushing in.
 
 AUDIO: continuous workshop ASMR — grinders, drills, hammer taps, sanding, light upbeat background track, medium volume (~-20 dB). Original sound, no copyrighted music.
-NEGATIVE: no human hands, no fingers, no full-size people, no giant workers, no object shrinking or growing, no text overlays, no logos, no watermark, no weapons, no gore, no deformed figures.
+NEGATIVE: no human hands or full-size people in frame, no text overlays, no logos, no watermark, no weapons, no gore, no deformed figures, object must keep realistic proportions.

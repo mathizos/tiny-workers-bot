@@ -1,19 +1,19 @@
 {
   "numero": "006",
   "ordre": 6,
-  "objet": "Easter Egg",
-  "categorie": "seasonal",
+  "objet": "Wooden Chair",
+  "categorie": "home",
   "mode": "repair",
-  "legende": "🥚 BROKEN EASTER EGG… TINY WORKERS TO THE RESCUE! 🔧\n#TinyWorkers #BrokenEasterEgg #EasterEggRepair #MiniatureRepair #TinyRepairShop",
+  "legende": "🪑 BROKEN WOODEN CHAIR… TINY WORKERS TO THE RESCUE! 🔧\n#TinyWorkers #BrokenWoodenChair #WoodenChairRepair #MiniatureRepair #TinyRepairShop",
   "hashtags": [
     "TinyWorkers",
-    "BrokenEasterEgg",
-    "EasterEggRepair",
+    "BrokenWoodenChair",
+    "WoodenChairRepair",
     "MiniatureRepair",
     "TinyRepairShop"
   ],
-  "couverture_ms": 19000,
-  "cree_le": "2026-12-05",
+  "couverture_ms": 9000,
+  "cree_le": "2026-12-04",
   "video_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3N1jeb0gxm3KQ5jhHPEgBAXaAxU/hf_20261205_084016_539c2740-9123-48f5-9684-ca8ba137422a.mp4",
   "video_github": "https://github.com/mathizos/tiny-workers-bot/releases/download/videos/reel-006.mp4"
 }

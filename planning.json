@@ -11,6 +11,16 @@
       "statut": "programme",
       "buffer_id": "6b13c316791eaf0af262fa3b",
       "date": "2026-12-05T09:30:00+01:00"
+    },
+    {
+      "numero": "004",
+      "statut": "ecarte",
+      "note": "vidéo ratée deux fois (Muse)"
+    },
+    {
+      "numero": "010",
+      "statut": "ecarte",
+      "note": "remplacé par les Reels de 20 s"
     }
   ]
 }

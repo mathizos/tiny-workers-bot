@@ -1,17 +1,17 @@
 {
   "numero": "004",
   "ordre": 4,
-  "objet": "Smartwatch",
-  "categorie": "tech",
+  "objet": "Suitcase",
+  "categorie": "travel",
   "mode": "repair",
-  "legende": "⌚ BROKEN SMARTWATCH… TINY WORKERS TO THE RESCUE! 🔧\n#TinyWorkers #BrokenSmartwatch #SmartwatchRepair #MiniatureRepair #TinyRepairShop",
+  "legende": "🧳 BROKEN SUITCASE… TINY WORKERS TO THE RESCUE! 🔧\n#TinyWorkers #BrokenSuitcase #SuitcaseRepair #MiniatureRepair #TinyRepairShop",
   "hashtags": [
     "TinyWorkers",
-    "BrokenSmartwatch",
-    "SmartwatchRepair",
+    "BrokenSuitcase",
+    "SuitcaseRepair",
     "MiniatureRepair",
     "TinyRepairShop"
   ],
-  "couverture_ms": 19000,
-  "cree_le": "2026-12-05"
+  "couverture_ms": 9000,
+  "cree_le": "2026-12-04"
 }

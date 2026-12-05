@@ -1,19 +1,19 @@
 {
   "numero": "007",
   "ordre": 7,
-  "objet": "Game Boy",
-  "categorie": "retro",
-  "mode": "repair",
-  "legende": "🎮 BROKEN GAME BOY… TINY WORKERS TO THE RESCUE! 🔧\n#TinyWorkers #BrokenGameBoy #GameBoyRepair #MiniatureRepair #TinyRepairShop",
+  "objet": "Ice Skate",
+  "categorie": "sport",
+  "mode": "transformation",
+  "legende": "⛸️ OLD ICE SKATE… TINY WORKERS GIVE IT A MAKEOVER! ✨\n#TinyWorkers #OldIceSkate #IceSkateMakeover #MiniatureRepair #TinyRepairShop",
   "hashtags": [
     "TinyWorkers",
-    "BrokenGameBoy",
-    "GameBoyRepair",
+    "OldIceSkate",
+    "IceSkateMakeover",
     "MiniatureRepair",
     "TinyRepairShop"
   ],
-  "couverture_ms": 19000,
-  "cree_le": "2026-12-05",
+  "couverture_ms": 9000,
+  "cree_le": "2026-12-04",
   "video_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3N1jeb0gxm3KQ5jhHPEgBAXaAxU/hf_20261205_084750_353f771c-a0db-483d-9b1a-f01d23f87b7b.mp4",
   "video_github": "https://github.com/mathizos/tiny-workers-bot/releases/download/videos/reel-007.mp4"
 }

@@ -1,17 +1,17 @@
 {
   "numero": "010",
   "ordre": 10,
-  "objet": "Coffee Maker",
-  "categorie": "kitchen",
-  "mode": "repair",
-  "legende": "☕ BROKEN COFFEE MAKER… TINY WORKERS TO THE RESCUE! 🔧\n#TinyWorkers #BrokenCoffeeMaker #CoffeeMakerRepair #MiniatureRepair #TinyRepairShop",
+  "objet": "Gingerbread House",
+  "categorie": "seasonal",
+  "mode": "build",
+  "legende": "🏠 GIANT GINGERBREAD HOUSE… TINY WORKERS BUILD IT FROM SCRATCH! 🏗️\n#TinyWorkers #GiantGingerbreadHouse #GingerbreadHouseBuild #MiniatureRepair #TinyRepairShop",
   "hashtags": [
     "TinyWorkers",
-    "BrokenCoffeeMaker",
-    "CoffeeMakerRepair",
+    "GiantGingerbreadHouse",
+    "GingerbreadHouseBuild",
     "MiniatureRepair",
     "TinyRepairShop"
   ],
-  "couverture_ms": 19000,
-  "cree_le": "2026-12-05"
+  "couverture_ms": 9000,
+  "cree_le": "2026-12-04"
 }

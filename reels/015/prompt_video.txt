@@ -1,0 +1,18 @@
+SUBJECT: Game Boy — mode: repair
+STYLE: Photorealistic tilt-shift macro, shallow depth of field, soft cool workshop light. Dozens of tiny realistic miniature workers wearing ORANGE coveralls with reflective stripes and WHITE hard hats, on a grey brushed-metal workbench with screw holes. Vertical 9:16, 1080x1920, quick cuts between shots, smooth slow camera moves.
+SCALE RULES (strict, every shot): each worker is a 2 cm miniature, about the height of a coin standing on edge. The game boy is its real everyday size, so it towers over the workers. Workers, tools and vehicles stay the same tiny size in every shot; the game boy never changes size.
+
+PART A (0-10 s):
+SHOT 1: Wide establishing shot: the broken game boy lies on a grey metal workbench, damage clearly visible (cracks, chips, loose parts). A crowd of tiny workers walks in and surrounds it, pointing up at the damage.
+SHOT 2: Tiny workers set up a jobsite around it: yellow mini crane, scaffolding against the game boy, portable work lights on tripods, cable reels.
+SHOT 3: Close-up: workers on the scaffolding inspect the crack with flashlights, a foreman checks a blueprint.
+SHOT 4: Demolition close-up: angle grinders throwing sparks, workers clearing broken fragments with wheelbarrows.
+
+PART B (10-20 s):
+SHOT 5: Same jobsite, work continues: the mini crane lifts a matching replacement part into place with chains.
+SHOT 6: Close-up: workers fill and weld the seams, sparks and fine dust in the light.
+SHOT 7: Finishing: workers sand and polish the repaired area with orbital sanders until it matches the original finish.
+SHOT 8: Final reveal: the game boy fully restored and pristine, workers standing proudly at its base, camera slowly pulling back.
+
+AUDIO: continuous workshop ASMR — grinders, drills, hammer taps, sanding, light upbeat background track, medium volume (~-20 dB). Original sound, no copyrighted music.
+NEGATIVE: no human hands, no fingers, no full-size people, no giant workers, no object shrinking or growing, no text overlays, no logos, no watermark, no weapons, no gore, no deformed figures.

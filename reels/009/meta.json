@@ -1,19 +1,19 @@
 {
   "numero": "009",
   "ordre": 9,
-  "objet": "Fairy Lights",
-  "categorie": "seasonal",
-  "mode": "rescue",
-  "legende": "💡 STUCK FAIRY LIGHTS… TINY WORKERS SAVE THE DAY! 🚨\n#TinyWorkers #StuckFairyLights #FairyLightsRescue #MiniatureRepair #TinyRepairShop",
+  "objet": "Piano",
+  "categorie": "music",
+  "mode": "repair",
+  "legende": "🎹 BROKEN PIANO… TINY WORKERS TO THE RESCUE! 🔧\n#TinyWorkers #BrokenPiano #PianoRepair #MiniatureRepair #TinyRepairShop",
   "hashtags": [
     "TinyWorkers",
-    "StuckFairyLights",
-    "FairyLightsRescue",
+    "BrokenPiano",
+    "PianoRepair",
     "MiniatureRepair",
     "TinyRepairShop"
   ],
-  "couverture_ms": 19000,
-  "cree_le": "2026-12-05",
+  "couverture_ms": 9000,
+  "cree_le": "2026-12-04",
   "video_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3N1jeb0gxm3KQ5jhHPEgBAXaAxU/hf_20261205_090530_77b89ef1-6a6c-4379-9324-a69b3a16815b.mp4",
   "video_github": "https://github.com/mathizos/tiny-workers-bot/releases/download/videos/reel-009.mp4"
 }

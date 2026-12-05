@@ -160,7 +160,7 @@
         "Skates"
       ],
       "emoji": "⛸️",
-      "used": false
+      "used": true
     },
     {
       "object": "Acoustic Guitar",
@@ -303,7 +303,7 @@
         "Setup"
       ],
       "emoji": "⌨️",
-      "used": false
+      "used": true
     },
     {
       "object": "Game Controller",

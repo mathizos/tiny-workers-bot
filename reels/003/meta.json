@@ -1,19 +1,19 @@
 {
   "numero": "003",
   "ordre": 3,
-  "objet": "Burger",
-  "categorie": "kitchen",
-  "mode": "build",
-  "legende": "🍔 GIANT BURGER… TINY WORKERS BUILD IT FROM SCRATCH! 🏗️\n#TinyWorkers #GiantBurger #BurgerBuild #MiniatureRepair #TinyRepairShop",
+  "objet": "Sofa",
+  "categorie": "home",
+  "mode": "cleaning",
+  "legende": "🛋️ FILTHY SOFA… TINY WORKERS DEEP CLEAN IT! 🧽\n#TinyWorkers #FilthySofa #SofaCleaning #MiniatureRepair #TinyRepairShop",
   "hashtags": [
     "TinyWorkers",
-    "GiantBurger",
-    "BurgerBuild",
+    "FilthySofa",
+    "SofaCleaning",
     "MiniatureRepair",
     "TinyRepairShop"
   ],
-  "couverture_ms": 19000,
-  "cree_le": "2026-12-05",
+  "couverture_ms": 9000,
+  "cree_le": "2026-12-04",
   "video_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3N1jeb0gxm3KQ5jhHPEgBAXaAxU/hf_20261205_080045_7246c122-2fde-4a16-a6e5-c2817918431b.mp4",
   "video_github": "https://github.com/mathizos/tiny-workers-bot/releases/download/videos/reel-003.mp4"
 }

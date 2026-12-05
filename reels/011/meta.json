@@ -1,0 +1,17 @@
+{
+  "numero": "011",
+  "ordre": 11,
+  "objet": "Burger",
+  "categorie": "kitchen",
+  "mode": "build",
+  "legende": "🍔 GIANT BURGER… TINY WORKERS BUILD IT FROM SCRATCH! 🏗️\n#TinyWorkers #GiantBurger #BurgerBuild #MiniatureRepair #TinyRepairShop",
+  "hashtags": [
+    "TinyWorkers",
+    "GiantBurger",
+    "BurgerBuild",
+    "MiniatureRepair",
+    "TinyRepairShop"
+  ],
+  "couverture_ms": 19000,
+  "cree_le": "2026-12-05"
+}
