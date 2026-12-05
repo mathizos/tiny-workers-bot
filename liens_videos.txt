@@ -3,3 +3,13 @@
 #           003B https://d8j0ntlcm91z4.cloudfront.net/.../hf_yyy.mp4
 # Ajouter les nouvelles lignes à la fin, puis « Commit changes ». Ne pas modifier les lignes existantes.
 002 https://d8j0ntlcm91z4.cloudfront.net/user_3N1jeb0gxm3KQ5jhHPEgBAXaAxU/hf_20261204_232622_3cb06c2b-c71c-4241-8078-8d77dcd2e385.mp4
+003 https://d8j0ntlcm91z4.cloudfront.net/user_3N1jeb0gxm3KQ5jhHPEgBAXaAxU/hf_20261205_080045_7246c122-2fde-4a16-a6e5-c2817918431b.mp4
+005 https://d8j0ntlcm91z4.cloudfront.net/user_3N1jeb0gxm3KQ5jhHPEgBAXaAxU/hf_20261205_083615_d04e242f-b9fe-4dd3-88bc-9f4c29365398.mp4
+006 https://d8j0ntlcm91z4.cloudfront.net/user_3N1jeb0gxm3KQ5jhHPEgBAXaAxU/hf_20261205_084016_539c2740-9123-48f5-9684-ca8ba137422a.mp4
+007 https://d8j0ntlcm91z4.cloudfront.net/user_3N1jeb0gxm3KQ5jhHPEgBAXaAxU/hf_20261205_084750_353f771c-a0db-483d-9b1a-f01d23f87b7b.mp4
+008 https://d8j0ntlcm91z4.cloudfront.net/user_3N1jeb0gxm3KQ5jhHPEgBAXaAxU/hf_20261205_085450_b085123f-55f0-46c2-b4a2-b505f1cae3a2.mp4
+009 https://d8j0ntlcm91z4.cloudfront.net/user_3N1jeb0gxm3KQ5jhHPEgBAXaAxU/hf_20261205_090530_77b89ef1-6a6c-4379-9324-a69b3a16815b.mp4
+
+
+
+
