@@ -2,7 +2,9 @@
   "reels": [
     {
       "numero": "001",
-      "statut": "en_file"
+      "statut": "programme",
+      "buffer_id": "6b13c38d553e4aa09cfda0d3",
+      "date": "2026-12-06T09:30:00+01:00"
     },
     {
       "numero": "002",
