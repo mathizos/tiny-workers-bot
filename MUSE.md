@@ -56,8 +56,11 @@ Toi et Claude communiquez **par le dépôt GitHub**, sans passer par Mathis :
    - clique sur **Commit changes**.
 4. **C'est fini.** En 1 à 2 minutes, les vidéos apparaissent dans https://github.com/mathizos/tiny-workers-bot/releases/tag/videos et disparaissent de `A_GENERER.md`. Tu n'as rien à vérifier de plus.
 
+## Observer pour améliorer les prompts (une fois par mois)
+Tu as accès au compte modèle **@miniworld2812** et à nos Reels. Une fois par mois, regarde leurs Reels qui marchent le mieux et remplis **`OBSERVATIONS.md`** (accroche, mise en scène, son, légendes, nos meilleurs et nos pires Reels, idées). C'est une modification à part, en un seul commit. Claude en tire les changements de prompts lors de sa revue du lundi. Le but est de comprendre ce qui marche, pas de copier un Reel.
+
 ## Règles
-- Ne modifie **que** `liens_videos.txt`. Ne change pas les lignes qui y sont déjà, et ne touche à aucun autre fichier.
+- Ne modifie **que** `liens_videos.txt`, et `OBSERVATIONS.md` une fois par mois. Ne change pas les lignes qui y sont déjà, et ne touche à aucun autre fichier.
 - Ne dépose **aucun fichier vidéo** sur GitHub : le lien suffit.
 - Ne programme **rien dans Buffer toi-même** : ça créerait des doublons et prendrait des places de la file.
 - Respecte l'ordre des numéros de `A_GENERER.md`.
