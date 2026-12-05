@@ -2,13 +2,16 @@
   "reels": [
     {
       "numero": "001",
-      "statut": "en_file"
+      "statut": "programme",
+      "buffer_id": "6b13c29e440ea31429718e44",
+      "date": "2026-12-05T09:30:00+01:00"
     },
     {
       "numero": "002",
-      "statut": "programme",
+      "statut": "erreur",
       "buffer_id": "6b13ac94eaa13026b6458fc9",
-      "date": "2026-12-05T09:30:00+01:00"
+      "date": "2026-12-05T09:30:00+01:00",
+      "erreur": "Introuvable dans Buffer (supprimé à la main ?)"
     },
     {
       "numero": "003",
