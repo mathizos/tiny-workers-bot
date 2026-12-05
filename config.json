@@ -2,9 +2,7 @@
   "compte": "@tinyrepairshop",
   "fuseau": "Europe/Paris",
   "heures": [
-    "09:30",
-    "13:00",
-    "18:30"
+    "09:30"
   ],
   "jours": [
     0,

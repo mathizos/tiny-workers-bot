@@ -19,7 +19,7 @@ Chaque jour, `scripts/publier.py` :
 3. s'il reste des places, programme les Reels suivants de la file, au créneau qui suit le dernier programmé ;
 4. vérifie d'abord qu'un Reel n'est pas déjà dans Buffer (aucun doublon).
 
-Rythme : **3 Reels/jour à 09:30, 13:00 et 18:30 (Europe/Paris)** → Buffer a toujours ~3 jours d'avance.
+Rythme : **1 Reel/jour à 09:30 (Europe/Paris)** → Buffer a jusqu'à 10 jours d'avance.
 Quand la file est vide, rien ne se passe : il suffit d'ajouter des Reels.
 
 La vidéo est **envoyée directement à Buffer** (son service d'upload) : pas d'hébergeur externe, le dépôt peut être **privé**.

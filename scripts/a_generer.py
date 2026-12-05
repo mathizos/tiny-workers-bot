@@ -6,7 +6,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 REELS = ROOT / "reels"
-COMBIEN = 9  # 3 jours d'avance au rythme de 3 Reels/jour
+COMBIEN = 7  # une semaine d'avance au rythme de 1 Reel/jour
 
 STYLE = ("Photorealistic tilt-shift macro video, vertical 9:16, shallow depth of field, soft cool workshop light. "
          "Dozens of tiny realistic miniature workers (about 2 cm tall) in orange coveralls with reflective stripes "

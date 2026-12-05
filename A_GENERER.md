@@ -111,18 +111,3 @@ Sound: continuous workshop ASMR, grinders, drills, hammer taps, sanding, light u
 No human hands, no full-size people, no text, no logos, no watermark.
 ```
 
-## 010 — Gingerbread House (build)
-
-```
-Photorealistic tilt-shift macro video, vertical 9:16, shallow depth of field, soft cool workshop light. Dozens of tiny realistic miniature workers (about 2 cm tall) in orange coveralls with reflective stripes and white hard hats, at true scale next to a real-size gingerbread house, on a grey brushed-metal workbench with screw holes. Quick cuts between shots, smooth slow camera moves.
-
-Shot 1: Wide establishing shot: raw materials scattered on a grey metal workbench, tiny workers unroll a blueprint of a gingerbread house.
-Shot 2: Jobsite setup: yellow mini crane, forklifts, scaffolding, work lights on tripods.
-Shot 3: Construction close-ups: welding sparks, saws, workers assembling pieces layer by layer.
-Shot 4: Finishing: workers painting and tightening the final bolts.
-Shot 5: Final reveal: the finished gingerbread house, workers celebrating around it, camera slowly pushing in.
-
-Sound: continuous workshop ASMR, hammering, drilling, welding sparks, light upbeat background music.
-No human hands, no full-size people, no text, no logos, no watermark.
-```
-
