@@ -232,8 +232,22 @@ def run():
     else:
         org_id, channel = find_target(token)
         print(f"Compte Instagram : @{channel['name']} ({channel['id']})")
+        # 0. nettoyage ponctuel : ids listés dans buffer_a_supprimer.txt
+        purge = ROOT / "buffer_a_supprimer.txt"
+        if purge.exists():
+            for pid in purge.read_text().split():
+                if essai:
+                    print(f"[ESSAI] supprimerait le post Buffer {pid}")
+                    continue
+                try:
+                    gql(token, "mutation($id: PostId!) { deletePost(input: {id: $id}) { __typename } }", {"id": pid})
+                    print(f"Post Buffer {pid} supprimé.")
+                except BufferError as e:
+                    print(f"Post Buffer {pid} non supprimé : {e}")
+
         # 1. combien de publications programmées ?
         scheduled = list_posts(token, org_id, channel["id"], ["scheduled", "sending", "needs_approval"])
+        print(f"Liste Buffer : {len(scheduled)} post(s) en attente.")
 
         # 2. publiés / erreurs
         sched_ids = {p["id"] for p in scheduled}
@@ -254,7 +268,7 @@ def run():
                 else:
                     try:  # pas dans les listes : on interroge le post lui-même
                         p = gql(token, """query($id: PostId!) { post(input: {id: $id}) {
-                            id status dueAt sentAt externalLink error { message } } }""",
+                            id text status dueAt sentAt externalLink error { message } } }""",
                                 {"id": r["buffer_id"]})["post"]
                         print(f"  {r['numero']} : état réel dans Buffer = {json.dumps(p, ensure_ascii=False)}")
                     except BufferError as e:
