@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
 """Range chaque vidéo de Reel dans la Release GitHub « videos » (reel-NNN.mp4).
 
-Source : reels/NNN/video.mp4 (générée ou déposée) ou le lien video_url de meta.json.
+Source : reels/NNN/video.mp4 (générée ou déposée), le lien video_url de meta.json, ou les deux
+morceaux video_url_a + video_url_b (2 × 10 s), collés ici avec ffmpeg en un Reel de 20 s.
 Une fois rangée, meta.json reçoit "video_github" : publier.py s'en sert ensuite
 (copie permanente, même si le lien d'origine expire).
 
@@ -42,6 +43,38 @@ def fetch(url, dest):
         raise ValueError("le lien ne renvoie pas une vidéo (fichier trop petit)")
 
 
+def has_audio(path):
+    r = subprocess.run(["ffprobe", "-v", "error", "-select_streams", "a", "-show_entries", "stream=index",
+                        "-of", "csv=p=0", str(path)], capture_output=True, text=True)
+    return bool(r.stdout.strip())
+
+
+def join(parts, dest):
+    """Colle les morceaux bout à bout en 1080x1920 / 30 i/s (réencodage : formats parfois différents)."""
+    args, chains, labels = [], [], ""
+    for p in parts:
+        args += ["-i", str(p)]
+    for i, p in enumerate(parts):
+        chains.append(f"[{i}:v]scale=1080:1920:force_original_aspect_ratio=decrease,"
+                      f"pad=1080:1920:(ow-iw)/2:(oh-ih)/2,setsar=1,fps=30,format=yuv420p[v{i}]")
+        if has_audio(p):
+            chains.append(f"[{i}:a]aresample=48000,aformat=channel_layouts=stereo[a{i}]")
+        else:  # morceau muet : silence de la même durée
+            chains.append(f"anullsrc=r=48000:cl=stereo,atrim=0:{duration(p)}[a{i}]")
+        labels += f"[v{i}][a{i}]"
+    chains.append(f"{labels}concat=n={len(parts)}:v=1:a=1[v][a]")
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", *args, "-filter_complex", ";".join(chains),
+                    "-map", "[v]", "-map", "[a]", "-c:v", "libx264", "-preset", "medium", "-crf", "20",
+                    "-c:a", "aac", "-b:a", "160k", "-movflags", "+faststart", str(dest)],
+                   check=True, capture_output=True, text=True)
+
+
+def duration(path):
+    r = subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", str(path)],
+                       capture_output=True, text=True, check=True)
+    return float(r.stdout.strip())
+
+
 def main():
     repo = os.environ.get("GITHUB_REPOSITORY", "mathizos/tiny-workers-bot")
     errors, done = [], 0
@@ -52,10 +85,22 @@ def main():
         video = d / "video.mp4"
         try:
             if not video.exists():
-                if not meta.get("video_url"):
+                if meta.get("video_url_a") or meta.get("video_url_b"):
+                    if not (meta.get("video_url_a") and meta.get("video_url_b")):
+                        print(f"{d.name} : en attente de la partie {'B' if meta.get('video_url_a') else 'A'}.")
+                        continue
+                    print(f"{d.name} : téléchargement des parties A et B, collage en un Reel…")
+                    with tempfile.TemporaryDirectory() as tmp:
+                        pa, pb = Path(tmp) / "a.mp4", Path(tmp) / "b.mp4"
+                        fetch(meta["video_url_a"], pa)
+                        fetch(meta["video_url_b"], pb)
+                        join([pa, pb], video)
+                    print(f"  durée {duration(video):.1f} s, {video.stat().st_size // 1_000_000} Mo")
+                elif meta.get("video_url"):
+                    print(f"{d.name} : téléchargement depuis le lien…")
+                    fetch(meta["video_url"], video)
+                else:
                     continue
-                print(f"{d.name} : téléchargement depuis le lien…")
-                fetch(meta["video_url"], video)
             if done == 0:
                 ensure_release()
             name = f"reel-{d.name}.mp4"

@@ -1,17 +1,17 @@
 {
   "numero": "005",
   "ordre": 5,
-  "objet": "Christmas Tree",
-  "categorie": "seasonal",
-  "mode": "build",
-  "legende": "🎄 GIANT CHRISTMAS TREE… TINY WORKERS BUILD IT FROM SCRATCH! 🏗️\n#TinyWorkers #GiantChristmasTree #ChristmasTreeBuild #MiniatureRepair #TinyRepairShop",
+  "objet": "Wine Glass",
+  "categorie": "kitchen",
+  "mode": "repair",
+  "legende": "🍷 BROKEN WINE GLASS… TINY WORKERS TO THE RESCUE! 🔧\n#TinyWorkers #BrokenWineGlass #WineGlassRepair #MiniatureRepair #TinyRepairShop",
   "hashtags": [
     "TinyWorkers",
-    "GiantChristmasTree",
-    "ChristmasTreeBuild",
+    "BrokenWineGlass",
+    "WineGlassRepair",
     "MiniatureRepair",
     "TinyRepairShop"
   ],
-  "couverture_ms": 9000,
-  "cree_le": "2026-12-04"
+  "couverture_ms": 19000,
+  "cree_le": "2026-12-05"
 }

@@ -1,5 +1,5 @@
 {
-  "_note": "Banque d'idées. 'used' passe à true quand l'idée est publiée. Pas d'armes (risque de modération).",
+  "_note": "Banque d'idées. 'used' passe à true quand l'idée est publiée. Pas d'armes (risque de modération). Seulement des objets qui tiennent sur un établi (max ~60 cm) : sinon l'échelle des mini-ouvriers est incohérente.",
   "modes": {
     "repair": {
       "state": "BROKEN",
@@ -36,7 +36,8 @@
         "CoffeeMaker",
         "Coffee"
       ],
-      "emoji": "☕"
+      "emoji": "☕",
+      "used": true
     },
     {
       "object": "Toaster",
@@ -98,17 +99,7 @@
         "Christmas"
       ],
       "emoji": "🏠",
-      "used": true
-    },
-    {
-      "object": "Pizza Oven",
-      "category": "kitchen",
-      "mode": "build",
-      "tags": [
-        "Pizza",
-        "PizzaOven"
-      ],
-      "emoji": "🍕"
+      "used": false
     },
     {
       "object": "Tennis Racket",
@@ -131,16 +122,6 @@
       "emoji": "🥊"
     },
     {
-      "object": "Surfboard",
-      "category": "sport",
-      "mode": "repair",
-      "tags": [
-        "Surfboard",
-        "Surfing"
-      ],
-      "emoji": "🏄"
-    },
-    {
       "object": "Running Shoe",
       "category": "sport",
       "mode": "cleaning",
@@ -149,16 +130,6 @@
         "Sneakers"
       ],
       "emoji": "👟"
-    },
-    {
-      "object": "Basketball Hoop",
-      "category": "sport",
-      "mode": "build",
-      "tags": [
-        "Basketball",
-        "Hoop"
-      ],
-      "emoji": "🏀"
     },
     {
       "object": "Ski Boot",
@@ -189,7 +160,7 @@
         "Skates"
       ],
       "emoji": "⛸️",
-      "used": true
+      "used": false
     },
     {
       "object": "Acoustic Guitar",
@@ -210,27 +181,6 @@
         "RecordPlayer"
       ],
       "emoji": "💿"
-    },
-    {
-      "object": "Drum Kit",
-      "category": "music",
-      "mode": "build",
-      "tags": [
-        "Drums",
-        "Drummer"
-      ],
-      "emoji": "🥁"
-    },
-    {
-      "object": "Piano",
-      "category": "music",
-      "mode": "repair",
-      "tags": [
-        "Piano",
-        "PianoTuning"
-      ],
-      "emoji": "🎹",
-      "used": true
     },
     {
       "object": "Trumpet",
@@ -260,7 +210,8 @@
         "GameBoy",
         "RetroGaming"
       ],
-      "emoji": "🎮"
+      "emoji": "🎮",
+      "used": true
     },
     {
       "object": "Cassette Tape",
@@ -352,7 +303,7 @@
         "Setup"
       ],
       "emoji": "⌨️",
-      "used": true
+      "used": false
     },
     {
       "object": "Game Controller",
@@ -382,7 +333,8 @@
         "Smartwatch",
         "Wearables"
       ],
-      "emoji": "⌚"
+      "emoji": "⌚",
+      "used": true
     },
     {
       "object": "Computer Mouse",
@@ -395,16 +347,6 @@
       "emoji": "🖱️"
     },
     {
-      "object": "Gaming PC",
-      "category": "tech",
-      "mode": "build",
-      "tags": [
-        "PCBuild",
-        "GamingPC"
-      ],
-      "emoji": "🖥️"
-    },
-    {
       "object": "Watering Can",
       "category": "garden",
       "mode": "repair",
@@ -413,16 +355,6 @@
         "WateringCan"
       ],
       "emoji": "🪴"
-    },
-    {
-      "object": "Lawn Mower",
-      "category": "garden",
-      "mode": "repair",
-      "tags": [
-        "LawnMower",
-        "Garden"
-      ],
-      "emoji": "🌱"
     },
     {
       "object": "Bird House",
@@ -445,37 +377,6 @@
       "emoji": "🪴"
     },
     {
-      "object": "Greenhouse",
-      "category": "garden",
-      "mode": "build",
-      "tags": [
-        "Greenhouse",
-        "Gardening"
-      ],
-      "emoji": "🌿"
-    },
-    {
-      "object": "Wheelbarrow",
-      "category": "garden",
-      "mode": "transformation",
-      "tags": [
-        "Wheelbarrow",
-        "Garden"
-      ],
-      "emoji": "🛒"
-    },
-    {
-      "object": "Christmas Tree",
-      "category": "seasonal",
-      "mode": "build",
-      "tags": [
-        "ChristmasTree",
-        "Christmas"
-      ],
-      "emoji": "🎄",
-      "used": true
-    },
-    {
       "object": "Snow Globe",
       "category": "seasonal",
       "mode": "repair",
@@ -493,17 +394,8 @@
         "FairyLights",
         "Christmas"
       ],
-      "emoji": "💡"
-    },
-    {
-      "object": "Snowman",
-      "category": "seasonal",
-      "mode": "build",
-      "tags": [
-        "Snowman",
-        "Winter"
-      ],
-      "emoji": "☃️"
+      "emoji": "💡",
+      "used": true
     },
     {
       "object": "Easter Egg",
@@ -513,7 +405,8 @@
         "Easter",
         "EasterEgg"
       ],
-      "emoji": "🥚"
+      "emoji": "🥚",
+      "used": true
     },
     {
       "object": "Jack-o'-Lantern",
@@ -524,16 +417,6 @@
         "Pumpkin"
       ],
       "emoji": "🎃"
-    },
-    {
-      "object": "Sandcastle",
-      "category": "seasonal",
-      "mode": "build",
-      "tags": [
-        "Sandcastle",
-        "Beach"
-      ],
-      "emoji": "🏖️"
     },
     {
       "object": "Teddy Bear",
@@ -566,58 +449,6 @@
       "emoji": "💡"
     },
     {
-      "object": "Sofa",
-      "category": "home",
-      "mode": "cleaning",
-      "tags": [
-        "Sofa",
-        "Upholstery"
-      ],
-      "emoji": "🛋️",
-      "used": true
-    },
-    {
-      "object": "Bathtub",
-      "category": "home",
-      "mode": "cleaning",
-      "tags": [
-        "Bathroom",
-        "CleanTok"
-      ],
-      "emoji": "🛁"
-    },
-    {
-      "object": "Aquarium",
-      "category": "home",
-      "mode": "cleaning",
-      "tags": [
-        "Aquarium",
-        "FishTank"
-      ],
-      "emoji": "🐠"
-    },
-    {
-      "object": "Wardrobe",
-      "category": "home",
-      "mode": "build",
-      "tags": [
-        "Furniture",
-        "Wardrobe"
-      ],
-      "emoji": "🚪"
-    },
-    {
-      "object": "Wooden Chair",
-      "category": "home",
-      "mode": "repair",
-      "tags": [
-        "Woodworking",
-        "Chair"
-      ],
-      "emoji": "🪑",
-      "used": true
-    },
-    {
       "object": "Suitcase",
       "category": "travel",
       "mode": "repair",
@@ -626,37 +457,7 @@
         "Travel"
       ],
       "emoji": "🧳",
-      "used": true
-    },
-    {
-      "object": "Hot Air Balloon",
-      "category": "travel",
-      "mode": "repair",
-      "tags": [
-        "HotAirBalloon",
-        "Adventure"
-      ],
-      "emoji": "🎈"
-    },
-    {
-      "object": "Sailboat",
-      "category": "travel",
-      "mode": "repair",
-      "tags": [
-        "Sailboat",
-        "Sailing"
-      ],
-      "emoji": "⛵"
-    },
-    {
-      "object": "Tent",
-      "category": "travel",
-      "mode": "build",
-      "tags": [
-        "Camping",
-        "Tent"
-      ],
-      "emoji": "⛺"
+      "used": false
     },
     {
       "object": "Toy Train",
@@ -727,6 +528,329 @@
         "PocketWatch"
       ],
       "emoji": "⏱️"
+    },
+    {
+      "object": "Eyeglasses",
+      "category": "fashion",
+      "mode": "repair",
+      "tags": [
+        "Eyeglasses",
+        "Glasses"
+      ],
+      "emoji": "👓"
+    },
+    {
+      "object": "Sunglasses",
+      "category": "fashion",
+      "mode": "cleaning",
+      "tags": [
+        "Sunglasses",
+        "Summer"
+      ],
+      "emoji": "🕶️"
+    },
+    {
+      "object": "Lipstick",
+      "category": "fashion",
+      "mode": "repair",
+      "tags": [
+        "Lipstick",
+        "Makeup"
+      ],
+      "emoji": "💄"
+    },
+    {
+      "object": "Wedding Ring",
+      "category": "fashion",
+      "mode": "cleaning",
+      "tags": [
+        "WeddingRing",
+        "Jewelry"
+      ],
+      "emoji": "💍"
+    },
+    {
+      "object": "Light Bulb",
+      "category": "home",
+      "mode": "repair",
+      "tags": [
+        "LightBulb",
+        "Home"
+      ],
+      "emoji": "💡"
+    },
+    {
+      "object": "Remote Control",
+      "category": "tech",
+      "mode": "repair",
+      "tags": [
+        "RemoteControl",
+        "TV"
+      ],
+      "emoji": "📺",
+      "used": true
+    },
+    {
+      "object": "Calculator",
+      "category": "tech",
+      "mode": "cleaning",
+      "tags": [
+        "Calculator",
+        "School"
+      ],
+      "emoji": "🧮"
+    },
+    {
+      "object": "Earbuds Case",
+      "category": "tech",
+      "mode": "cleaning",
+      "tags": [
+        "Earbuds",
+        "Tech"
+      ],
+      "emoji": "🎧"
+    },
+    {
+      "object": "USB Stick",
+      "category": "tech",
+      "mode": "rescue",
+      "tags": [
+        "USBStick",
+        "Tech"
+      ],
+      "emoji": "💾"
+    },
+    {
+      "object": "Toothbrush",
+      "category": "home",
+      "mode": "cleaning",
+      "tags": [
+        "Toothbrush",
+        "Bathroom"
+      ],
+      "emoji": "🪥"
+    },
+    {
+      "object": "Rubik's Cube",
+      "category": "toys",
+      "mode": "repair",
+      "tags": [
+        "RubiksCube",
+        "Puzzle"
+      ],
+      "emoji": "🧩"
+    },
+    {
+      "object": "Toy Car",
+      "category": "toys",
+      "mode": "transformation",
+      "tags": [
+        "ToyCar",
+        "Cars"
+      ],
+      "emoji": "🚗"
+    },
+    {
+      "object": "Chess Piece",
+      "category": "toys",
+      "mode": "repair",
+      "tags": [
+        "Chess",
+        "ChessPiece"
+      ],
+      "emoji": "♟️"
+    },
+    {
+      "object": "Harmonica",
+      "category": "music",
+      "mode": "cleaning",
+      "tags": [
+        "Harmonica",
+        "Music"
+      ],
+      "emoji": "🎵"
+    },
+    {
+      "object": "Violin",
+      "category": "music",
+      "mode": "repair",
+      "tags": [
+        "Violin",
+        "Music"
+      ],
+      "emoji": "🎻"
+    },
+    {
+      "object": "Ukulele",
+      "category": "music",
+      "mode": "transformation",
+      "tags": [
+        "Ukulele",
+        "Music"
+      ],
+      "emoji": "🎸"
+    },
+    {
+      "object": "Wine Glass",
+      "category": "kitchen",
+      "mode": "repair",
+      "tags": [
+        "WineGlass",
+        "Kitchen"
+      ],
+      "emoji": "🍷",
+      "used": true
+    },
+    {
+      "object": "Teapot",
+      "category": "kitchen",
+      "mode": "repair",
+      "tags": [
+        "Teapot",
+        "Tea"
+      ],
+      "emoji": "🫖"
+    },
+    {
+      "object": "Birthday Cake",
+      "category": "kitchen",
+      "mode": "build",
+      "tags": [
+        "BirthdayCake",
+        "Cake"
+      ],
+      "emoji": "🎂"
+    },
+    {
+      "object": "Burger",
+      "category": "kitchen",
+      "mode": "build",
+      "tags": [
+        "Burger",
+        "Food"
+      ],
+      "emoji": "🍔",
+      "used": true
+    },
+    {
+      "object": "Donut",
+      "category": "kitchen",
+      "mode": "repair",
+      "tags": [
+        "Donut",
+        "Food"
+      ],
+      "emoji": "🍩"
+    },
+    {
+      "object": "Croissant",
+      "category": "kitchen",
+      "mode": "repair",
+      "tags": [
+        "Croissant",
+        "Bakery"
+      ],
+      "emoji": "🥐"
+    },
+    {
+      "object": "Christmas Bauble",
+      "category": "seasonal",
+      "mode": "repair",
+      "tags": [
+        "ChristmasBauble",
+        "Christmas"
+      ],
+      "emoji": "🎄"
+    },
+    {
+      "object": "Mini Christmas Tree",
+      "category": "seasonal",
+      "mode": "build",
+      "tags": [
+        "ChristmasTree",
+        "Christmas"
+      ],
+      "emoji": "🎄"
+    },
+    {
+      "object": "Padlock",
+      "category": "home",
+      "mode": "rescue",
+      "tags": [
+        "Padlock",
+        "Lock"
+      ],
+      "emoji": "🔒"
+    },
+    {
+      "object": "Hourglass",
+      "category": "home",
+      "mode": "repair",
+      "tags": [
+        "Hourglass",
+        "Time"
+      ],
+      "emoji": "⏳"
+    },
+    {
+      "object": "Compass",
+      "category": "travel",
+      "mode": "cleaning",
+      "tags": [
+        "Compass",
+        "Adventure"
+      ],
+      "emoji": "🧭"
+    },
+    {
+      "object": "Passport Wallet",
+      "category": "travel",
+      "mode": "repair",
+      "tags": [
+        "Wallet",
+        "Travel"
+      ],
+      "emoji": "🛂"
+    },
+    {
+      "object": "Tennis Ball",
+      "category": "sport",
+      "mode": "rescue",
+      "tags": [
+        "TennisBall",
+        "Tennis"
+      ],
+      "emoji": "🎾"
+    },
+    {
+      "object": "Soccer Ball",
+      "category": "sport",
+      "mode": "repair",
+      "tags": [
+        "SoccerBall",
+        "Football"
+      ],
+      "emoji": "⚽"
+    },
+    {
+      "object": "Cactus Pot",
+      "category": "garden",
+      "mode": "rescue",
+      "tags": [
+        "Cactus",
+        "Plants"
+      ],
+      "emoji": "🌵"
+    },
+    {
+      "object": "Garden Gnome",
+      "category": "garden",
+      "mode": "transformation",
+      "tags": [
+        "GardenGnome",
+        "Garden"
+      ],
+      "emoji": "🧙"
     }
   ]
 }

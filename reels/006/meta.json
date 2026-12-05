@@ -1,17 +1,17 @@
 {
   "numero": "006",
   "ordre": 6,
-  "objet": "Wooden Chair",
-  "categorie": "home",
+  "objet": "Easter Egg",
+  "categorie": "seasonal",
   "mode": "repair",
-  "legende": "🪑 BROKEN WOODEN CHAIR… TINY WORKERS TO THE RESCUE! 🔧\n#TinyWorkers #BrokenWoodenChair #WoodenChairRepair #MiniatureRepair #TinyRepairShop",
+  "legende": "🥚 BROKEN EASTER EGG… TINY WORKERS TO THE RESCUE! 🔧\n#TinyWorkers #BrokenEasterEgg #EasterEggRepair #MiniatureRepair #TinyRepairShop",
   "hashtags": [
     "TinyWorkers",
-    "BrokenWoodenChair",
-    "WoodenChairRepair",
+    "BrokenEasterEgg",
+    "EasterEggRepair",
     "MiniatureRepair",
     "TinyRepairShop"
   ],
-  "couverture_ms": 9000,
-  "cree_le": "2026-12-04"
+  "couverture_ms": 19000,
+  "cree_le": "2026-12-05"
 }

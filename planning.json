@@ -11,38 +11,6 @@
       "statut": "programme",
       "buffer_id": "6b13c316791eaf0af262fa3b",
       "date": "2026-12-05T09:30:00+01:00"
-    },
-    {
-      "numero": "003",
-      "statut": "attente_video"
-    },
-    {
-      "numero": "004",
-      "statut": "attente_video"
-    },
-    {
-      "numero": "005",
-      "statut": "attente_video"
-    },
-    {
-      "numero": "006",
-      "statut": "attente_video"
-    },
-    {
-      "numero": "007",
-      "statut": "attente_video"
-    },
-    {
-      "numero": "008",
-      "statut": "attente_video"
-    },
-    {
-      "numero": "009",
-      "statut": "attente_video"
-    },
-    {
-      "numero": "010",
-      "statut": "attente_video"
     }
   ]
 }

@@ -1,17 +1,17 @@
 {
   "numero": "008",
   "ordre": 8,
-  "objet": "Keyboard",
+  "objet": "Remote Control",
   "categorie": "tech",
-  "mode": "cleaning",
-  "legende": "⌨️ FILTHY KEYBOARD… TINY WORKERS DEEP CLEAN IT! 🧽\n#TinyWorkers #FilthyKeyboard #KeyboardCleaning #MiniatureRepair #TinyRepairShop",
+  "mode": "repair",
+  "legende": "📺 BROKEN REMOTE CONTROL… TINY WORKERS TO THE RESCUE! 🔧\n#TinyWorkers #BrokenRemoteControl #RemoteControlRepair #MiniatureRepair #TinyRepairShop",
   "hashtags": [
     "TinyWorkers",
-    "FilthyKeyboard",
-    "KeyboardCleaning",
+    "BrokenRemoteControl",
+    "RemoteControlRepair",
     "MiniatureRepair",
     "TinyRepairShop"
   ],
-  "couverture_ms": 9000,
-  "cree_le": "2026-12-04"
+  "couverture_ms": 19000,
+  "cree_le": "2026-12-05"
 }

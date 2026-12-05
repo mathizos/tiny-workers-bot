@@ -1,17 +1,17 @@
 {
   "numero": "003",
   "ordre": 3,
-  "objet": "Sofa",
-  "categorie": "home",
-  "mode": "cleaning",
-  "legende": "🛋️ FILTHY SOFA… TINY WORKERS DEEP CLEAN IT! 🧽\n#TinyWorkers #FilthySofa #SofaCleaning #MiniatureRepair #TinyRepairShop",
+  "objet": "Burger",
+  "categorie": "kitchen",
+  "mode": "build",
+  "legende": "🍔 GIANT BURGER… TINY WORKERS BUILD IT FROM SCRATCH! 🏗️\n#TinyWorkers #GiantBurger #BurgerBuild #MiniatureRepair #TinyRepairShop",
   "hashtags": [
     "TinyWorkers",
-    "FilthySofa",
-    "SofaCleaning",
+    "GiantBurger",
+    "BurgerBuild",
     "MiniatureRepair",
     "TinyRepairShop"
   ],
-  "couverture_ms": 9000,
-  "cree_le": "2026-12-04"
+  "couverture_ms": 19000,
+  "cree_le": "2026-12-05"
 }

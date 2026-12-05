@@ -1,17 +1,17 @@
 {
   "numero": "007",
   "ordre": 7,
-  "objet": "Ice Skate",
-  "categorie": "sport",
-  "mode": "transformation",
-  "legende": "⛸️ OLD ICE SKATE… TINY WORKERS GIVE IT A MAKEOVER! ✨\n#TinyWorkers #OldIceSkate #IceSkateMakeover #MiniatureRepair #TinyRepairShop",
+  "objet": "Game Boy",
+  "categorie": "retro",
+  "mode": "repair",
+  "legende": "🎮 BROKEN GAME BOY… TINY WORKERS TO THE RESCUE! 🔧\n#TinyWorkers #BrokenGameBoy #GameBoyRepair #MiniatureRepair #TinyRepairShop",
   "hashtags": [
     "TinyWorkers",
-    "OldIceSkate",
-    "IceSkateMakeover",
+    "BrokenGameBoy",
+    "GameBoyRepair",
     "MiniatureRepair",
     "TinyRepairShop"
   ],
-  "couverture_ms": 9000,
-  "cree_le": "2026-12-04"
+  "couverture_ms": 19000,
+  "cree_le": "2026-12-05"
 }

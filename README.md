@@ -4,6 +4,7 @@ Publication automatique de Reels Instagram « tiny workers » (mini-ouvriers qui
 
 ## Répartition des rôles
 - **Muse** génère les vidéos (crédits de l'abonnement Higgsfield) à partir de **`A_GENERER.md`** et écrit leurs liens dans **`liens_videos.txt`** — voir **[MUSE.md](MUSE.md)**.
+- **Reels de 20 s** = deux vidéos Kling de 10 s (parties A et B, lignes `003A …` / `003B …` dans `liens_videos.txt`), collées par `scripts/archiver.py` (ffmpeg). Objets limités à ce qui tient sur un établi, règles d'échelle strictes dans les prompts.
 - **GitHub Actions** fait tout le reste automatiquement.
 - **Claude** n'intervient que pour faire évoluer ou réparer le système.
 
@@ -29,7 +30,7 @@ La vidéo est **envoyée directement à Buffer** (son service d'upload) : pas d'
 reels/001/
   meta.json         légende, hashtags, objet, couverture_ms (instant de la couverture), ordre
   prompt_video.txt  prompt plan par plan pour le générateur vidéo IA
-  video.mp4         à déposer : 1080×1920 (9:16), ~10 s, son intégré
+  video.mp4         à déposer : 1080×1920 (9:16), ~20 s, son intégré (ou parties A + B de 10 s, collées par archiver.py)
 ```
 Légende (format du Reel de référence) :
 ```
