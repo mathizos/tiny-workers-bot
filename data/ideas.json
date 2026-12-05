@@ -149,7 +149,8 @@
         "Golf",
         "GolfClub"
       ],
-      "emoji": "⛳"
+      "emoji": "⛳",
+      "used": true
     },
     {
       "object": "Ice Skate",
@@ -221,7 +222,8 @@
         "Cassette",
         "Retro"
       ],
-      "emoji": "📼"
+      "emoji": "📼",
+      "used": true
     },
     {
       "object": "Polaroid Camera",
@@ -416,7 +418,8 @@
         "Halloween",
         "Pumpkin"
       ],
-      "emoji": "🎃"
+      "emoji": "🎃",
+      "used": true
     },
     {
       "object": "Teddy Bear",
@@ -467,7 +470,8 @@
         "ToyTrain",
         "ModelTrain"
       ],
-      "emoji": "🚂"
+      "emoji": "🚂",
+      "used": true
     },
     {
       "object": "Lego Castle",
@@ -487,7 +491,8 @@
         "Kite",
         "Outdoor"
       ],
-      "emoji": "🪁"
+      "emoji": "🪁",
+      "used": true
     },
     {
       "object": "Piggy Bank",
@@ -688,7 +693,8 @@
         "Ukulele",
         "Music"
       ],
-      "emoji": "🎸"
+      "emoji": "🎸",
+      "used": true
     },
     {
       "object": "Wine Glass",
@@ -820,7 +826,8 @@
         "TennisBall",
         "Tennis"
       ],
-      "emoji": "🎾"
+      "emoji": "🎾",
+      "used": true
     },
     {
       "object": "Soccer Ball",

@@ -50,17 +50,17 @@ SCENE_BEATS = {
     "repair": [
         'Wide establishing shot: the broken {obj} lies on a grey metal workbench, damage clearly visible (cracks, chips, loose parts). A crowd of tiny workers walks in and surrounds it, pointing up at the damage.',
         'Tiny workers set up a jobsite around it: yellow mini crane, scaffolding against the {obj}, portable work lights on tripods, cable reels.',
-        'Demolition close-up: angle grinders throwing sparks, workers clearing broken fragments with wheelbarrows.',
+        'Demolition close-up: tiny workers with mini angle grinders (each grinder smaller than the worker holding it) throwing sparks, others clearing broken fragments with wheelbarrows.',
         'The mini crane lifts a matching replacement part into place with chains.',
-        'Finishing: workers sand and polish the repaired area with orbital sanders until it matches the original finish.',
-        'Final reveal: the {obj} fully restored and pristine, no crack or damage left anywhere, workers standing proudly at its base, camera slowly pulling back.',
+        'Finishing: a tiny ride-on polishing machine driven by a worker glides over the repaired area, other workers wipe it, the surface becomes smooth and seamless.',
+        'Final reveal (last 3 seconds): the {obj} fully restored and pristine, the crack completely gone, no damage left anywhere, workers standing proudly at its base, camera slowly pulling back.',
     ],
     "cleaning": [
         'Wide establishing shot: the filthy {obj} on a grey metal workbench, covered in grime and stains. Tiny workers walk in and look up at it.',
         'Workers set up: mini pressure washers, buckets, foam cannons, hoses unrolled, work lights on tripods.',
         'Close-up: foam cannons cover the {obj} in thick white foam.',
         'Pressure-washer stripes reveal clean shiny surface through the grime.',
-        'Detail work: workers polish with tiny cloths and dry the surface with blowers.',
+        'Detail work: a tiny ride-on polishing machine driven by a worker shines the surface, others dry it with mini blowers on wheels.',
         'Final reveal: the {obj} spotless and gleaming, workers lined up proudly at its base, camera slowly pulling back.',
     ],
     "build": [
@@ -81,10 +81,10 @@ SCENE_BEATS = {
     ],
     "transformation": [
         'Wide establishing shot: the old, faded {obj} on a grey metal workbench. Tiny workers walk in and look up at it.',
-        'Setup: sanders, spray guns, paint cans, masking tape rolls, work lights on tripods.',
+        'Setup: mini sanding carts on wheels, spray guns, paint cans, masking tape rolls, work lights on tripods.',
         'Workers mask areas with tape and prime the surface.',
         'Workers spray bold new colours with spray guns.',
-        'Workers remove the masking tape and polish the new finish.',
+        'Workers peel off the masking tape while a tiny ride-on polishing machine shines the new finish.',
         'Final reveal: the {obj} transformed into a stunning custom piece, workers admiring it from its base, camera slowly pulling back.',
     ],
 }
@@ -96,7 +96,7 @@ STYLE = ("Photorealistic tilt-shift macro, shallow depth of field, soft cool wor
          "and WHITE hard hats, on a grey brushed-metal workbench with screw holes. "
          "Vertical 9:16, 1080x1920, quick cuts between shots, smooth slow camera moves.")
 AUDIO = "AUDIO: continuous workshop ASMR — grinders, drills, hammer taps, sanding, light upbeat background track, medium volume (~-20 dB). Original sound, no copyrighted music."
-NEGATIVE = ("NEGATIVE: no human hands, no fingers, no full-size people, no giant workers, no object shrinking or growing, "
+NEGATIVE = ("NEGATIVE: no human hands, no fingers, no arms or tools entering the frame from outside, every tool is held only by the tiny workers, no full-size people, no giant workers, no object shrinking or growing, "
             "no text overlays, no logos, no watermark, no weapons, no gore, no deformed figures.")
 
 

@@ -28,7 +28,7 @@ def prompt(folder, meta):
     lines += [f"Shot {i}: {s}" for i, s in enumerate(shots, 1)]
     lines += ["", f"Sound: continuous workshop ASMR, {SOUND.get(meta['mode'], SOUND['repair'])}, "
                   "light upbeat background music.",
-              "No human hands, no fingers, no full-size people, no giant workers, no text, no logos, no watermark."]
+              "No human hands, no fingers, no arms or tools entering the frame from outside: every tool is held only by the tiny workers. No full-size people, no giant workers, no text, no logos, no watermark."]
     return "\n".join(lines)
 
 

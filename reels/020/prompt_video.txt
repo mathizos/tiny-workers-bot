@@ -1,0 +1,13 @@
+SUBJECT: Jack-o'-Lantern — mode: build
+STYLE: Photorealistic tilt-shift macro, shallow depth of field, soft cool workshop light. Dozens of tiny realistic miniature workers wearing ORANGE coveralls with reflective stripes and WHITE hard hats, on a grey brushed-metal workbench with screw holes. Vertical 9:16, 1080x1920, quick cuts between shots, smooth slow camera moves.
+SCALE RULES (strict, every shot): each worker is a 2 cm miniature, about the height of a coin standing on edge. The jack-o'-lantern is its real everyday size, so it towers over the workers. Workers, tools and vehicles stay the same tiny size in every shot; the jack-o'-lantern never changes size.
+
+SHOT 1: Wide establishing shot: raw materials piled on a grey metal workbench, tiny workers unroll a blueprint of a jack-o'-lantern.
+SHOT 2: Jobsite setup: yellow mini crane, forklifts carrying materials, scaffolding, work lights on tripods.
+SHOT 3: The structure rises: the crane lifts big pieces into place, workers guide them with ropes.
+SHOT 4: Welding sparks, workers bolting the upper sections from the scaffolding.
+SHOT 5: Finishing: workers paint and decorate, scaffolding comes down.
+SHOT 6: Final reveal: the finished jack-o'-lantern, workers celebrating at its base, camera slowly pulling back.
+
+AUDIO: continuous workshop ASMR — grinders, drills, hammer taps, sanding, light upbeat background track, medium volume (~-20 dB). Original sound, no copyrighted music.
+NEGATIVE: no human hands, no fingers, no arms or tools entering the frame from outside, every tool is held only by the tiny workers, no full-size people, no giant workers, no object shrinking or growing, no text overlays, no logos, no watermark, no weapons, no gore, no deformed figures.

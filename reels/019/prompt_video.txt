@@ -1,0 +1,13 @@
+SUBJECT: Toy Train — mode: repair
+STYLE: Photorealistic tilt-shift macro, shallow depth of field, soft cool workshop light. Dozens of tiny realistic miniature workers wearing ORANGE coveralls with reflective stripes and WHITE hard hats, on a grey brushed-metal workbench with screw holes. Vertical 9:16, 1080x1920, quick cuts between shots, smooth slow camera moves.
+SCALE RULES (strict, every shot): each worker is a 2 cm miniature, about the height of a coin standing on edge. The toy train is its real everyday size, so it towers over the workers. Workers, tools and vehicles stay the same tiny size in every shot; the toy train never changes size.
+
+SHOT 1: Wide establishing shot: the broken toy train lies on a grey metal workbench, damage clearly visible (cracks, chips, loose parts). A crowd of tiny workers walks in and surrounds it, pointing up at the damage.
+SHOT 2: Tiny workers set up a jobsite around it: yellow mini crane, scaffolding against the toy train, portable work lights on tripods, cable reels.
+SHOT 3: Demolition close-up: tiny workers with mini angle grinders (each grinder smaller than the worker holding it) throwing sparks, others clearing broken fragments with wheelbarrows.
+SHOT 4: The mini crane lifts a matching replacement part into place with chains.
+SHOT 5: Finishing: a tiny ride-on polishing machine driven by a worker glides over the repaired area, other workers wipe it, the surface becomes smooth and seamless.
+SHOT 6: Final reveal (last 3 seconds): the toy train fully restored and pristine, the crack completely gone, no damage left anywhere, workers standing proudly at its base, camera slowly pulling back.
+
+AUDIO: continuous workshop ASMR — grinders, drills, hammer taps, sanding, light upbeat background track, medium volume (~-20 dB). Original sound, no copyrighted music.
+NEGATIVE: no human hands, no fingers, no arms or tools entering the frame from outside, every tool is held only by the tiny workers, no full-size people, no giant workers, no object shrinking or growing, no text overlays, no logos, no watermark, no weapons, no gore, no deformed figures.

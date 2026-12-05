@@ -30,12 +30,114 @@ Strict scale in every shot: each worker is 2 cm tall, like a coin standing on ed
 
 Shot 1: Wide establishing shot: the broken coffee maker lies on a grey metal workbench, damage clearly visible (cracks, chips, loose parts). A crowd of tiny workers walks in and surrounds it, pointing up at the damage.
 Shot 2: Tiny workers set up a jobsite around it: yellow mini crane, scaffolding against the coffee maker, portable work lights on tripods, cable reels.
-Shot 3: Demolition close-up: angle grinders throwing sparks, workers clearing broken fragments with wheelbarrows.
+Shot 3: Demolition close-up: tiny workers with mini angle grinders (each grinder smaller than the worker holding it) throwing sparks, others clearing broken fragments with wheelbarrows.
 Shot 4: The mini crane lifts a matching replacement part into place with chains.
-Shot 5: Finishing: workers sand and polish the repaired area with orbital sanders until it matches the original finish.
-Shot 6: Final reveal: the coffee maker fully restored and pristine, no crack or damage left anywhere, workers standing proudly at its base, camera slowly pulling back.
+Shot 5: Finishing: a tiny ride-on polishing machine driven by a worker glides over the repaired area, other workers wipe it, the surface becomes smooth and seamless.
+Shot 6: Final reveal (last 3 seconds): the coffee maker fully restored and pristine, the crack completely gone, no damage left anywhere, workers standing proudly at its base, camera slowly pulling back.
 
 Sound: continuous workshop ASMR, grinders, drills, hammer taps, sanding, light upbeat background music.
-No human hands, no fingers, no full-size people, no giant workers, no text, no logos, no watermark.
+No human hands, no fingers, no arms or tools entering the frame from outside: every tool is held only by the tiny workers. No full-size people, no giant workers, no text, no logos, no watermark.
+```
+
+## 019 — Toy Train (repair)
+
+```
+Photorealistic tilt-shift macro video, vertical 9:16, shallow depth of field, soft cool workshop light. Dozens of tiny realistic miniature workers in orange coveralls with reflective stripes and white hard hats, on a grey brushed-metal workbench with screw holes, around a real everyday-size toy train. Quick cuts between shots, smooth slow camera moves.
+Strict scale in every shot: each worker is 2 cm tall, like a coin standing on edge; the toy train is its real size and towers over them. Workers and the toy train never change size.
+
+Shot 1: Wide establishing shot: the broken toy train lies on a grey metal workbench, damage clearly visible (cracks, chips, loose parts). A crowd of tiny workers walks in and surrounds it, pointing up at the damage.
+Shot 2: Tiny workers set up a jobsite around it: yellow mini crane, scaffolding against the toy train, portable work lights on tripods, cable reels.
+Shot 3: Demolition close-up: tiny workers with mini angle grinders (each grinder smaller than the worker holding it) throwing sparks, others clearing broken fragments with wheelbarrows.
+Shot 4: The mini crane lifts a matching replacement part into place with chains.
+Shot 5: Finishing: a tiny ride-on polishing machine driven by a worker glides over the repaired area, other workers wipe it, the surface becomes smooth and seamless.
+Shot 6: Final reveal (last 3 seconds): the toy train fully restored and pristine, the crack completely gone, no damage left anywhere, workers standing proudly at its base, camera slowly pulling back.
+
+Sound: continuous workshop ASMR, grinders, drills, hammer taps, sanding, light upbeat background music.
+No human hands, no fingers, no arms or tools entering the frame from outside: every tool is held only by the tiny workers. No full-size people, no giant workers, no text, no logos, no watermark.
+```
+
+## 020 — Jack-o'-Lantern (build)
+
+```
+Photorealistic tilt-shift macro video, vertical 9:16, shallow depth of field, soft cool workshop light. Dozens of tiny realistic miniature workers in orange coveralls with reflective stripes and white hard hats, on a grey brushed-metal workbench with screw holes, around a real everyday-size jack-o'-lantern. Quick cuts between shots, smooth slow camera moves.
+Strict scale in every shot: each worker is 2 cm tall, like a coin standing on edge; the jack-o'-lantern is its real size and towers over them. Workers and the jack-o'-lantern never change size.
+
+Shot 1: Wide establishing shot: raw materials piled on a grey metal workbench, tiny workers unroll a blueprint of a jack-o'-lantern.
+Shot 2: Jobsite setup: yellow mini crane, forklifts carrying materials, scaffolding, work lights on tripods.
+Shot 3: The structure rises: the crane lifts big pieces into place, workers guide them with ropes.
+Shot 4: Welding sparks, workers bolting the upper sections from the scaffolding.
+Shot 5: Finishing: workers paint and decorate, scaffolding comes down.
+Shot 6: Final reveal: the finished jack-o'-lantern, workers celebrating at its base, camera slowly pulling back.
+
+Sound: continuous workshop ASMR, hammering, drilling, welding sparks, light upbeat background music.
+No human hands, no fingers, no arms or tools entering the frame from outside: every tool is held only by the tiny workers. No full-size people, no giant workers, no text, no logos, no watermark.
+```
+
+## 021 — Kite (rescue)
+
+```
+Photorealistic tilt-shift macro video, vertical 9:16, shallow depth of field, soft cool workshop light. Dozens of tiny realistic miniature workers in orange coveralls with reflective stripes and white hard hats, on a grey brushed-metal workbench with screw holes, around a real everyday-size kite. Quick cuts between shots, smooth slow camera moves.
+Strict scale in every shot: each worker is 2 cm tall, like a coin standing on edge; the kite is its real size and towers over them. Workers and the kite never change size.
+
+Shot 1: Wide establishing shot: the stuck, tangled kite on a grey metal workbench in a hopeless situation. Tiny workers rush in with flashing lights.
+Shot 2: Rescue setup: mini crane, tow truck, ropes, flashing amber lights, work lights on tripods.
+Shot 3: Teams pull ropes together in rhythm, the crane strains.
+Shot 4: The kite starts to come free, workers cheer and keep pulling.
+Shot 5: Workers check the kite carefully and fix the last small damage.
+Shot 6: Final reveal: the kite free and working, workers cheering at its base, camera slowly pulling back.
+
+Sound: continuous workshop ASMR, sirens, winches, ropes creaking, light upbeat background music.
+No human hands, no fingers, no arms or tools entering the frame from outside: every tool is held only by the tiny workers. No full-size people, no giant workers, no text, no logos, no watermark.
+```
+
+## 022 — Ukulele (transformation)
+
+```
+Photorealistic tilt-shift macro video, vertical 9:16, shallow depth of field, soft cool workshop light. Dozens of tiny realistic miniature workers in orange coveralls with reflective stripes and white hard hats, on a grey brushed-metal workbench with screw holes, around a real everyday-size ukulele. Quick cuts between shots, smooth slow camera moves.
+Strict scale in every shot: each worker is 2 cm tall, like a coin standing on edge; the ukulele is its real size and towers over them. Workers and the ukulele never change size.
+
+Shot 1: Wide establishing shot: the old, faded ukulele on a grey metal workbench. Tiny workers walk in and look up at it.
+Shot 2: Setup: mini sanding carts on wheels, spray guns, paint cans, masking tape rolls, work lights on tripods.
+Shot 3: Workers mask areas with tape and prime the surface.
+Shot 4: Workers spray bold new colours with spray guns.
+Shot 5: Workers peel off the masking tape while a tiny ride-on polishing machine shines the new finish.
+Shot 6: Final reveal: the ukulele transformed into a stunning custom piece, workers admiring it from its base, camera slowly pulling back.
+
+Sound: continuous workshop ASMR, sanding, spray painting, polishing, light upbeat background music.
+No human hands, no fingers, no arms or tools entering the frame from outside: every tool is held only by the tiny workers. No full-size people, no giant workers, no text, no logos, no watermark.
+```
+
+## 023 — Golf Club (repair)
+
+```
+Photorealistic tilt-shift macro video, vertical 9:16, shallow depth of field, soft cool workshop light. Dozens of tiny realistic miniature workers in orange coveralls with reflective stripes and white hard hats, on a grey brushed-metal workbench with screw holes, around a real everyday-size golf club. Quick cuts between shots, smooth slow camera moves.
+Strict scale in every shot: each worker is 2 cm tall, like a coin standing on edge; the golf club is its real size and towers over them. Workers and the golf club never change size.
+
+Shot 1: Wide establishing shot: the broken golf club lies on a grey metal workbench, damage clearly visible (cracks, chips, loose parts). A crowd of tiny workers walks in and surrounds it, pointing up at the damage.
+Shot 2: Tiny workers set up a jobsite around it: yellow mini crane, scaffolding against the golf club, portable work lights on tripods, cable reels.
+Shot 3: Demolition close-up: tiny workers with mini angle grinders (each grinder smaller than the worker holding it) throwing sparks, others clearing broken fragments with wheelbarrows.
+Shot 4: The mini crane lifts a matching replacement part into place with chains.
+Shot 5: Finishing: a tiny ride-on polishing machine driven by a worker glides over the repaired area, other workers wipe it, the surface becomes smooth and seamless.
+Shot 6: Final reveal (last 3 seconds): the golf club fully restored and pristine, the crack completely gone, no damage left anywhere, workers standing proudly at its base, camera slowly pulling back.
+
+Sound: continuous workshop ASMR, grinders, drills, hammer taps, sanding, light upbeat background music.
+No human hands, no fingers, no arms or tools entering the frame from outside: every tool is held only by the tiny workers. No full-size people, no giant workers, no text, no logos, no watermark.
+```
+
+## 024 — Cassette Tape (rescue)
+
+```
+Photorealistic tilt-shift macro video, vertical 9:16, shallow depth of field, soft cool workshop light. Dozens of tiny realistic miniature workers in orange coveralls with reflective stripes and white hard hats, on a grey brushed-metal workbench with screw holes, around a real everyday-size cassette tape. Quick cuts between shots, smooth slow camera moves.
+Strict scale in every shot: each worker is 2 cm tall, like a coin standing on edge; the cassette tape is its real size and towers over them. Workers and the cassette tape never change size.
+
+Shot 1: Wide establishing shot: the stuck, tangled cassette tape on a grey metal workbench in a hopeless situation. Tiny workers rush in with flashing lights.
+Shot 2: Rescue setup: mini crane, tow truck, ropes, flashing amber lights, work lights on tripods.
+Shot 3: Teams pull ropes together in rhythm, the crane strains.
+Shot 4: The cassette tape starts to come free, workers cheer and keep pulling.
+Shot 5: Workers check the cassette tape carefully and fix the last small damage.
+Shot 6: Final reveal: the cassette tape free and working, workers cheering at its base, camera slowly pulling back.
+
+Sound: continuous workshop ASMR, sirens, winches, ropes creaking, light upbeat background music.
+No human hands, no fingers, no arms or tools entering the frame from outside: every tool is held only by the tiny workers. No full-size people, no giant workers, no text, no logos, no watermark.
 ```
 

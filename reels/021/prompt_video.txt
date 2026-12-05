@@ -1,0 +1,13 @@
+SUBJECT: Kite — mode: rescue
+STYLE: Photorealistic tilt-shift macro, shallow depth of field, soft cool workshop light. Dozens of tiny realistic miniature workers wearing ORANGE coveralls with reflective stripes and WHITE hard hats, on a grey brushed-metal workbench with screw holes. Vertical 9:16, 1080x1920, quick cuts between shots, smooth slow camera moves.
+SCALE RULES (strict, every shot): each worker is a 2 cm miniature, about the height of a coin standing on edge. The kite is its real everyday size, so it towers over the workers. Workers, tools and vehicles stay the same tiny size in every shot; the kite never changes size.
+
+SHOT 1: Wide establishing shot: the stuck, tangled kite on a grey metal workbench in a hopeless situation. Tiny workers rush in with flashing lights.
+SHOT 2: Rescue setup: mini crane, tow truck, ropes, flashing amber lights, work lights on tripods.
+SHOT 3: Teams pull ropes together in rhythm, the crane strains.
+SHOT 4: The kite starts to come free, workers cheer and keep pulling.
+SHOT 5: Workers check the kite carefully and fix the last small damage.
+SHOT 6: Final reveal: the kite free and working, workers cheering at its base, camera slowly pulling back.
+
+AUDIO: continuous workshop ASMR — grinders, drills, hammer taps, sanding, light upbeat background track, medium volume (~-20 dB). Original sound, no copyrighted music.
+NEGATIVE: no human hands, no fingers, no arms or tools entering the frame from outside, every tool is held only by the tiny workers, no full-size people, no giant workers, no object shrinking or growing, no text overlays, no logos, no watermark, no weapons, no gore, no deformed figures.
