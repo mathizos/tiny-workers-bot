@@ -2,9 +2,11 @@
   "reels": [
     {
       "numero": "001",
-      "statut": "programme",
+      "statut": "publie",
       "buffer_id": "6b13c38d553e4aa09cfda0d3",
-      "date": "2026-12-06T09:30:00+01:00"
+      "date": "2026-12-06T09:30:00+01:00",
+      "lien_instagram": "https://www.instagram.com/reel/Dgmbc6mB6PV/",
+      "publie_le": "2026-12-06T08:31:08.270Z"
     },
     {
       "numero": "002",
@@ -95,7 +97,9 @@
     },
     {
       "numero": "017",
-      "statut": "en_file"
+      "statut": "programme",
+      "buffer_id": "6b1654cf85735df2139eb375",
+      "date": "2026-12-23T09:30:00+01:00"
     },
     {
       "numero": "018",
