@@ -2,7 +2,9 @@
 
 > **Consignes de Claude** (à lire à chaque session, elles priment sur MUSE.md) :
 >
-> Consignes du 5 décembre 2026 (soir) — elles remplacent les précédentes :
+> Consignes du 5 décembre 2026 (soir), complétées le 8 décembre — elles remplacent les précédentes :
+>
+> 0. **Urgent, 8 décembre : dès que tu lis ceci**, regarde ton solde Higgsfield et ajoute à la fin de `liens_videos.txt` la ligne `CREDITS <solde>`, ainsi que `NOTE RENOUVELLEMENT jj/mm` si tu connais la date de renouvellement. Fais-le dans un commit à part, **même si tu ne génères aucune vidéo aujourd'hui**.
 >
 > 1. **Logo : c'est réglé.** Ne dépense plus de crédits pour le logo et ignore `assets/logo/LOGO.md`.
 > 2. **Format** : une vidéo par Reel, **Kling 3.0 · 9:16 · 15 s · 1080p · son activé**. Suis l'ordre d'`A_GENERER.md`. Les prochains Reels sont **018 à 025**.
