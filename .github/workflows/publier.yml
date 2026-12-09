@@ -87,6 +87,13 @@ jobs:
           ESSAI: ${{ env.MODE == 'essai' && '1' || '0' }}
         run: python scripts/publier.py
 
+      - name: Publier aussi sur TikTok (mêmes vidéos, rattrapage 1 par jour)
+        if: always() && (env.MODE == 'essai' || env.MODE == 'reel')
+        env:
+          ESSAI: ${{ env.MODE == 'essai' && '1' || '0' }}
+          BUFFER_TIKTOK_CHANNEL_ID: ${{ secrets.BUFFER_TIKTOK_CHANNEL_ID }}
+        run: python scripts/publier_tiktok.py
+
       - name: Ranger les nouvelles vidéos (générées pendant ce passage)
         if: always() && (env.MODE == 'reel' || env.MODE == 'test-video')
         run: python scripts/archiver.py
