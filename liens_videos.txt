@@ -22,3 +22,5 @@ PRIX 37.5
 013 RATE main humaine taille réelle tenant la ponceuse orbitale à 0:13
 014 RATE doigt taille réelle flou en haut du cadre tenant la ponceuse à 0:13
 NOTE Session du 5 déc. : 12 générations (011x2, 012x2, 013x2, 014x2, 015x2, 016x1, 017x1). Coût mesuré : 37,5 crédits par vidéo de 15 s en 1080p (850 -> 400).
+CREDITS 400
+NOTE RENOUVELLEMENT 04/01
