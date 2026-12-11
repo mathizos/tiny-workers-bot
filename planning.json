@@ -21,9 +21,11 @@
       "lien_instagram": "https://www.instagram.com/reel/Dgj2oxrB6L-/",
       "publie_le": "2026-12-05T08:30:41.845Z",
       "tiktok": {
-        "statut": "programme",
+        "statut": "publie",
         "buffer_id": "6b19a68319c1022bebaa2758",
-        "date": "2026-12-10T09:30:00+01:00"
+        "date": "2026-12-10T09:30:00+01:00",
+        "lien": "https://tiktok.com/@tiny.repair.shop/video/7717589812340935937",
+        "publie_le": "2026-12-10T08:31:54.379Z"
       }
     },
     {
@@ -147,7 +149,12 @@
       "numero": "016",
       "statut": "programme",
       "buffer_id": "6b14fd736f7991d6c51a91f0",
-      "date": "2026-12-21T09:30:00+01:00"
+      "date": "2026-12-21T09:30:00+01:00",
+      "tiktok": {
+        "statut": "programme",
+        "buffer_id": "6b1b9f0ff8a960ad80f27663",
+        "date": "2026-12-21T09:30:00+01:00"
+      }
     },
     {
       "numero": "017",
