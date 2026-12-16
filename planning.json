@@ -86,9 +86,11 @@
       "buffer_id": "6b14fd65917a597feb938797",
       "date": "2026-12-13T09:30:00+01:00",
       "tiktok": {
-        "statut": "programme",
+        "statut": "publie",
         "buffer_id": "6b19a6972c04ccef91c3ee1d",
-        "date": "2026-12-15T09:30:00+01:00"
+        "date": "2026-12-15T09:30:00+01:00",
+        "lien": "https://tiktok.com/@tiny.repair.shop/video/7719445580782636308",
+        "publie_le": "2026-12-15T08:33:08.418Z"
       },
       "lien_instagram": "https://www.instagram.com/reel/Dg4dHNZM9GU/",
       "publie_le": "2026-12-13T08:31:54.669Z"
