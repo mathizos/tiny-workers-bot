@@ -112,14 +112,15 @@
     },
     {
       "numero": "009",
-      "statut": "programme",
+      "statut": "erreur",
       "buffer_id": "6b14fd6b1c202fc1dc5c363e",
       "date": "2026-12-16T09:30:00+01:00",
       "tiktok": {
         "statut": "programme",
         "buffer_id": "6b19a6a12c04ccef91c3f1b4",
         "date": "2026-12-17T09:30:00+01:00"
-      }
+      },
+      "erreur": "It looks like Buffer has lost authorization to post on your behalf. Please refresh your channel to resume scheduling."
     },
     {
       "numero": "010",
