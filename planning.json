@@ -112,14 +112,16 @@
     },
     {
       "numero": "009",
-      "statut": "en_file",
+      "statut": "programme",
       "tiktok": {
         "statut": "publie",
         "buffer_id": "6b19a6a12c04ccef91c3f1b4",
         "date": "2026-12-17T09:30:00+01:00",
         "lien": "https://www.tiktok.com/@tiny.repair.shop/video/7720187763424775444?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
         "publie_le": "2026-12-17T08:33:02.615Z"
-      }
+      },
+      "buffer_id": "6b253a3a3a6a73f3108cd848",
+      "date": "2026-12-25T09:30:00+01:00"
     },
     {
       "numero": "010",
@@ -128,14 +130,18 @@
     },
     {
       "numero": "011",
-      "statut": "programme",
+      "statut": "publie",
       "buffer_id": "6b14fd6e1835e1e9e92055cc",
       "date": "2026-12-18T09:30:00+01:00",
       "tiktok": {
-        "statut": "programme",
+        "statut": "publie",
         "buffer_id": "6b19a6a75a3ac088e65d0041",
-        "date": "2026-12-18T09:30:00+01:00"
-      }
+        "date": "2026-12-18T09:30:00+01:00",
+        "lien": "https://tiktok.com/@tiny.repair.shop/video/7720560339225513236",
+        "publie_le": "2026-12-18T08:40:54.341Z"
+      },
+      "lien_instagram": "https://www.instagram.com/reel/DhFVK6Jhnmt/",
+      "publie_le": "2026-12-18T08:32:25.858Z"
     },
     {
       "numero": "012",
