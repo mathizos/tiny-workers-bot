@@ -116,9 +116,11 @@
       "buffer_id": "6b14fd6b1c202fc1dc5c363e",
       "date": "2026-12-16T09:30:00+01:00",
       "tiktok": {
-        "statut": "programme",
+        "statut": "publie",
         "buffer_id": "6b19a6a12c04ccef91c3f1b4",
-        "date": "2026-12-17T09:30:00+01:00"
+        "date": "2026-12-17T09:30:00+01:00",
+        "lien": "https://www.tiktok.com/@tiny.repair.shop/video/7720187763424775444?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
+        "publie_le": "2026-12-17T08:33:02.615Z"
       },
       "erreur": "It looks like Buffer has lost authorization to post on your behalf. Please refresh your channel to resume scheduling."
     },
