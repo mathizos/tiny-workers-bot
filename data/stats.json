@@ -1,1 +1,350 @@
-[]
+[
+  {
+    "numero": "001",
+    "objet": "Smartphone Screen",
+    "mode": "repair",
+    "duree": "10 s",
+    "plateforme": "instagram",
+    "publie_le": "2026-12-06",
+    "lien": "https://www.instagram.com/reel/Dgmbc6mB6PV/",
+    "maj": "2026-12-19T13:02:12.536Z",
+    "metrics": {
+      "reactions": 1,
+      "comments": 0,
+      "engagementRate": 0.81,
+      "views": 174,
+      "shares": 0,
+      "saves": 0,
+      "totalTimeWatched": 13.02,
+      "averageTimeWatched": 6.15,
+      "reach": 123
+    }
+  },
+  {
+    "numero": "001",
+    "objet": "Smartphone Screen",
+    "mode": "repair",
+    "duree": "10 s",
+    "plateforme": "tiktok",
+    "publie_le": "2026-12-11",
+    "lien": "https://www.tiktok.com/@tiny.repair.shop/video/7717961038083247380?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
+    "maj": "2026-12-19T09:14:46.576Z",
+    "metrics": {
+      "reactions": 3,
+      "comments": 0,
+      "engagementRate": 0.31,
+      "views": 1290,
+      "shares": 1,
+      "reach": 1287,
+      "totalTimeWatched": 570.3,
+      "averageTimeWatched": 8.06
+    }
+  },
+  {
+    "numero": "002",
+    "objet": "Kettle",
+    "mode": "cleaning",
+    "duree": "10 s",
+    "plateforme": "instagram",
+    "publie_le": "2026-12-05",
+    "lien": "https://www.instagram.com/reel/Dgj2oxrB6L-/",
+    "maj": "2026-12-19T13:02:12.501Z",
+    "metrics": {
+      "reactions": 15,
+      "comments": 3,
+      "engagementRate": 1.18,
+      "views": 2204,
+      "shares": 0,
+      "saves": 1,
+      "totalTimeWatched": 193.98,
+      "averageTimeWatched": 7.39,
+      "reach": 1617
+    }
+  },
+  {
+    "numero": "002",
+    "objet": "Kettle",
+    "mode": "cleaning",
+    "duree": "10 s",
+    "plateforme": "tiktok",
+    "publie_le": "2026-12-10",
+    "lien": "https://www.tiktok.com/@tiny.repair.shop/video/7717589812340935937?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
+    "maj": "2026-12-19T09:14:46.576Z",
+    "metrics": {
+      "reactions": 0,
+      "comments": 0,
+      "engagementRate": 0,
+      "views": 1,
+      "shares": 0,
+      "reach": 1,
+      "totalTimeWatched": 0.07,
+      "averageTimeWatched": 0.67
+    }
+  },
+  {
+    "numero": "003",
+    "objet": "Sofa",
+    "mode": "cleaning",
+    "duree": "10 s",
+    "plateforme": "instagram",
+    "publie_le": "2026-12-07",
+    "lien": "https://www.instagram.com/reel/DgpAUZPB23G/",
+    "maj": "2026-12-19T13:02:12.539Z",
+    "metrics": {
+      "reactions": 0,
+      "comments": 0,
+      "engagementRate": 0,
+      "views": 147,
+      "shares": 0,
+      "saves": 0,
+      "totalTimeWatched": 10.44,
+      "averageTimeWatched": 5.31,
+      "reach": 122
+    }
+  },
+  {
+    "numero": "003",
+    "objet": "Sofa",
+    "mode": "cleaning",
+    "duree": "10 s",
+    "plateforme": "tiktok",
+    "publie_le": "2026-12-12",
+    "lien": "https://www.tiktok.com/@tiny.repair.shop/video/7718332191855447316?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
+    "maj": "2026-12-19T09:14:46.576Z",
+    "metrics": {
+      "reactions": 5,
+      "comments": 0,
+      "engagementRate": 0.77,
+      "views": 647,
+      "shares": 0,
+      "reach": 644,
+      "totalTimeWatched": 292.53,
+      "averageTimeWatched": 7
+    }
+  },
+  {
+    "numero": "005",
+    "objet": "Christmas Tree",
+    "mode": "build",
+    "duree": "10 s",
+    "plateforme": "instagram",
+    "publie_le": "2026-12-09",
+    "lien": "https://www.instagram.com/reel/DguJ9KBP7Rh/",
+    "maj": "2026-12-19T13:02:12.499Z",
+    "metrics": {
+      "reactions": 2,
+      "comments": 4,
+      "engagementRate": 5.26,
+      "views": 159,
+      "shares": 0,
+      "saves": 0,
+      "totalTimeWatched": 9.82,
+      "averageTimeWatched": 4.83,
+      "reach": 114
+    }
+  },
+  {
+    "numero": "005",
+    "objet": "Christmas Tree",
+    "mode": "build",
+    "duree": "10 s",
+    "plateforme": "tiktok",
+    "publie_le": "2026-12-13",
+    "lien": "https://www.tiktok.com/@tiny.repair.shop/video/7718707033335188757?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
+    "maj": "2026-12-19T09:14:46.576Z",
+    "metrics": {
+      "reactions": 0,
+      "comments": 0,
+      "engagementRate": 0,
+      "views": 33,
+      "shares": 0,
+      "reach": 30,
+      "totalTimeWatched": 15.05,
+      "averageTimeWatched": 4.07
+    }
+  },
+  {
+    "numero": "006",
+    "objet": "Wooden Chair",
+    "mode": "repair",
+    "duree": "10 s",
+    "plateforme": "instagram",
+    "publie_le": "2026-12-11",
+    "lien": "https://www.instagram.com/reel/DgzTk8yBW2V/",
+    "maj": "2026-12-19T13:02:12.503Z",
+    "metrics": {
+      "reactions": 34,
+      "comments": 0,
+      "engagementRate": 1.34,
+      "views": 3510,
+      "shares": 0,
+      "saves": 1,
+      "totalTimeWatched": 287.86,
+      "averageTimeWatched": 6.46,
+      "reach": 2612
+    }
+  },
+  {
+    "numero": "006",
+    "objet": "Wooden Chair",
+    "mode": "repair",
+    "duree": "10 s",
+    "plateforme": "tiktok",
+    "publie_le": "2026-12-14",
+    "lien": "https://www.tiktok.com/@tiny.repair.shop/video/7719074409549499669?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
+    "maj": "2026-12-19T09:14:46.576Z",
+    "metrics": {
+      "reactions": 4,
+      "comments": 0,
+      "engagementRate": 0.59,
+      "views": 680,
+      "shares": 0,
+      "reach": 678,
+      "totalTimeWatched": 258.13,
+      "averageTimeWatched": 7.56
+    }
+  },
+  {
+    "numero": "007",
+    "objet": "Ice Skate",
+    "mode": "transformation",
+    "duree": "10 s",
+    "plateforme": "instagram",
+    "publie_le": "2026-12-13",
+    "lien": "https://www.instagram.com/reel/Dg4dHNZM9GU/",
+    "maj": "2026-12-19T13:02:12.506Z",
+    "metrics": {
+      "reactions": 1,
+      "comments": 0,
+      "engagementRate": 0.79,
+      "views": 157,
+      "shares": 0,
+      "saves": 0,
+      "totalTimeWatched": 10.49,
+      "averageTimeWatched": 4.92,
+      "reach": 126
+    }
+  },
+  {
+    "numero": "007",
+    "objet": "Ice Skate",
+    "mode": "transformation",
+    "duree": "10 s",
+    "plateforme": "tiktok",
+    "publie_le": "2026-12-15",
+    "lien": "https://www.tiktok.com/@tiny.repair.shop/video/7719445580782636308?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
+    "maj": "2026-12-19T09:14:46.576Z",
+    "metrics": {
+      "reactions": 1,
+      "comments": 0,
+      "engagementRate": 0.27,
+      "views": 371,
+      "shares": 0,
+      "reach": 368,
+      "totalTimeWatched": 108.2,
+      "averageTimeWatched": 5.75
+    }
+  },
+  {
+    "numero": "008",
+    "objet": "Keyboard",
+    "mode": "cleaning",
+    "duree": "10 s",
+    "plateforme": "instagram",
+    "publie_le": "2026-12-14",
+    "lien": "https://www.instagram.com/reel/Dg7CBQlRZT_/",
+    "maj": "2026-12-19T13:02:12.495Z",
+    "metrics": {
+      "reactions": 3,
+      "comments": 0,
+      "engagementRate": 2.22,
+      "views": 172,
+      "shares": 0,
+      "saves": 0,
+      "totalTimeWatched": 13.83,
+      "averageTimeWatched": 6.1,
+      "reach": 135
+    }
+  },
+  {
+    "numero": "008",
+    "objet": "Keyboard",
+    "mode": "cleaning",
+    "duree": "10 s",
+    "plateforme": "tiktok",
+    "publie_le": "2026-12-16",
+    "lien": "https://www.tiktok.com/@tiny.repair.shop/video/7719816663012478216?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
+    "maj": "2026-12-19T09:14:46.576Z",
+    "metrics": {
+      "reactions": 0,
+      "comments": 0,
+      "engagementRate": 0,
+      "views": 319,
+      "shares": 0,
+      "reach": 314,
+      "totalTimeWatched": 189.18,
+      "averageTimeWatched": 6.85
+    }
+  },
+  {
+    "numero": "009",
+    "objet": "Piano",
+    "mode": "repair",
+    "duree": "10 s",
+    "plateforme": "tiktok",
+    "publie_le": "2026-12-17",
+    "lien": "https://www.tiktok.com/@tiny.repair.shop/video/7720187763424775444?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
+    "maj": "2026-12-19T09:14:46.576Z",
+    "metrics": {
+      "reactions": 2,
+      "comments": 0,
+      "engagementRate": 1.1,
+      "views": 182,
+      "shares": 0,
+      "reach": 180,
+      "totalTimeWatched": 108.92,
+      "averageTimeWatched": 7.1
+    }
+  },
+  {
+    "numero": "011",
+    "objet": "Burger",
+    "mode": "build",
+    "duree": "15 s",
+    "plateforme": "instagram",
+    "publie_le": "2026-12-18",
+    "lien": "https://www.instagram.com/reel/DhFVK6Jhnmt/",
+    "maj": "2026-12-19T13:02:12.504Z",
+    "metrics": {
+      "reactions": 2,
+      "comments": 0,
+      "engagementRate": 1.8,
+      "views": 132,
+      "shares": 0,
+      "saves": 0,
+      "totalTimeWatched": 9.76,
+      "averageTimeWatched": 5.28,
+      "reach": 111
+    }
+  },
+  {
+    "numero": "011",
+    "objet": "Burger",
+    "mode": "build",
+    "duree": "15 s",
+    "plateforme": "tiktok",
+    "publie_le": "2026-12-18",
+    "lien": "https://tiktok.com/@tiny.repair.shop/video/7720560339225513236",
+    "maj": "2026-12-19T09:14:46.576Z",
+    "metrics": {
+      "reactions": 1,
+      "comments": 1,
+      "engagementRate": 6.06,
+      "views": 33,
+      "shares": 0,
+      "reach": 0,
+      "totalTimeWatched": 29.95,
+      "averageTimeWatched": 5.76
+    }
+  }
+]
