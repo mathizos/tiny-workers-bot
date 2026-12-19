@@ -14,7 +14,7 @@ on:
       mode:
         description: "essai = lit Buffer sans rien envoyer · prix = tarif de chaque modèle (gratuit) · test-video = génère 1 vidéo à regarder · reel = fonctionnement normal"
         type: choice
-        options: [essai, prix, test-video, reel]
+        options: [essai, prix, test-video, reel, stats]
         default: essai
 
 permissions:
@@ -73,12 +73,16 @@ jobs:
           if-no-files-found: ignore
           retention-days: 14
 
+      - name: Statistiques des vidéos (STATS.md)
+        if: env.MODE == 'stats'
+        run: python scripts/stats.py
+
       - name: Importer les liens écrits par Muse (liens_videos.txt)
         if: env.MODE == 'archiver' || env.MODE == 'reel'
         run: python scripts/importer_liens.py
 
       - name: Ranger les vidéos dans GitHub (Release « videos »)
-        if: always() && env.MODE != 'essai' && env.MODE != 'prix'
+        if: always() && env.MODE != 'essai' && env.MODE != 'prix' && env.MODE != 'stats'
         run: python scripts/archiver.py
 
       - name: Remplir la file Buffer (règle des 10 places)
@@ -108,7 +112,7 @@ jobs:
         run: |
           git config user.name "tiny-workers-bot"
           git config user.email "tiny-workers-bot@users.noreply.github.com"
-          git add planning.json A_GENERER.md RAPPORT_MUSE.md data reels/*/meta.json reels/*/prompt_video.txt reels/*/apercu.jpg 2>/dev/null || true
+          git add planning.json STATS.md A_GENERER.md RAPPORT_MUSE.md data reels/*/meta.json reels/*/prompt_video.txt reels/*/apercu.jpg 2>/dev/null || true
           git commit -m "Planning mis à jour" || echo "Planning inchangé"
           git push
 
