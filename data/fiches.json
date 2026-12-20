@@ -4,8 +4,8 @@
     "emoji": "☕", "category": "kitchen", "mode": "repair",
     "plans": [
       "Macro close-up: the clear water tank of the broken coffee maker with a long crack leaking drops, and the snapped lid hinge. Two workers hurry in at the frame edges, one points at the crack.",
-      "Crew sets up: a worker on a mini ladder unscrews the back panel with a cordless Phillips screwdriver, another checks the crack with a flashlight, a crane hook is clipped to the tank handle.",
-      "The mini crane lifts the cracked tank out while two workers steady it with ropes; a worker in a rubber apron sponges the spilled water.",
+      "Crew sets up: a worker on a mini ladder unscrews the back panel with a cordless Phillips screwdriver, a crane hook is clipped to the tank handle.",
+      "The mini crane lifts the cracked tank out while two workers steady it with ropes; a worker sponges the spilled water.",
       "The crane lowers a new clear tank into place; a worker runs a bead of silicone around the tank seat with a mini caulking gun, another smooths it with a plastic spatula.",
       "A worker drives a new hinge pin through the lid hinge with a small hammer and a pin punch held by a colleague; the lid swings shut smoothly.",
       "crack gone, tank full of water. A worker flips the power switch, the green LED lights up, hot coffee drips into the glass jug and steam curls up; workers cheer, camera pulls back."
@@ -16,7 +16,7 @@
     "emoji": "🚂", "category": "toys", "mode": "repair",
     "plans": [
       "Macro close-up: a red toy steam locomotive derailed beside its track, the front wheel bent off its axle, the coupling hook snapped, red paint chipped. A worker runs in and points at the wheel.",
-      "Crew arrives: two workers lever the locomotive up with a pry bar while a third slides a jack stand under the boiler; another loosens the axle nut with an adjustable wrench.",
+      "Crew arrives: two workers lever the locomotive up with a pry bar; another loosens the axle nut with an adjustable wrench.",
       "The mini crane lifts the bent axle out; a worker holds it next to a new straight axle to compare, then nods to the others.",
       "A worker presses the new axle and wheel in with a small hammer and a brass drift; another tightens the axle nut with a socket wrench.",
       "At the front, a worker files a new brass coupling hook to shape with a hand file, a second fixes it with two tiny screws using a screwdriver, a third dabs touch-up red paint with a fine brush.",
@@ -52,10 +52,10 @@
     "emoji": "🎸", "category": "music", "mode": "repair",
     "plans": [
       "Macro close-up: the spruce top of a ukulele with a long crack running from the sound hole to the edge, the bridge lifted off the body at one end. A worker walks into frame and points at the crack.",
-      "Crew sets up: workers slide a thin spatula loaded with wood glue into the crack, press it closed and place small C-clamps with wooden cauls along it.",
-      "A worker wearing a headlamp climbs through the sound hole; inside, they glue a thin spruce patch across the crack with a brush while colleagues outside hold the top flat.",
-      "The bridge is re-glued: a worker spreads wood glue with a brush, two workers press the bridge down and fasten two C-clamps; excess glue is wiped off with a damp cloth.",
-      "Finishing: a worker scrapes the dried glue with a cabinet scraper and sands the area with a sanding block; another sprays clear lacquer with a small spray gun.",
+      "Crew sets up: workers slide a thin spatula loaded with yellow wood glue (carpenter's PVA) into the crack, press it closed and clamp it with small C-clamps and wooden cauls.",
+      "A worker with a headlamp climbs through the sound hole and glues a thin spruce patch across the crack with yellow wood glue and a brush while colleagues hold the top flat.",
+      "Bridge re-glued: a worker brushes on yellow wood glue, two workers press the bridge down and fasten two C-clamps; excess glue wiped off with a damp cloth.",
+      "Finishing: a worker scrapes off the dried glue with a cabinet scraper and sands with a sanding block; another sprays clear lacquer with a small spray gun.",
       "ukulele flawless and glossy, crack gone. A worker strums the strings with a plectrum, the body vibrates gently with a warm golden glow; workers cheer, camera pulls back."
     ],
     "son": "wood scraping, clamps tightening, spray gun hiss, then a warm ukulele chord at the end"
@@ -75,12 +75,12 @@
   "Game Controller": {
     "emoji": "🎮", "category": "tech", "mode": "repair",
     "plans": [
-      "Macro close-up: a white game controller with a snapped thumbstick stump, a cracked shell and a missing button. A worker runs in and points at the stump.",
+      "Macro close-up: a white game controller with the standard four-button layout, a snapped thumbstick stump, a cracked shell and a missing button. A worker runs in and points at the stump.",
       "Two workers unscrew the back shell with mini Phillips screwdrivers while another pries the shell open with a plastic spudger; the green circuit board appears.",
       "On the board a worker melts the old thumbstick solder joints with a soldering iron while a colleague sucks the solder away with a desoldering pump; a small wisp of smoke rises.",
       "The crane lowers a new thumbstick onto the board; a worker solders its pins with the iron and tin solder wire while another holds it steady with tweezers.",
       "Workers press a new button in with their palms, fit the shell back on and tighten the screws; a worker wipes the shell with a cloth.",
-      "controller whole and pristine. A blue light bar glows and the controller gives a small vibration that makes the workers wobble and laugh; a worker pushes the thumbstick and cheers, camera pulls back."
+      "controller whole and pristine. A blue light bar glows and the controller gives a small vibration that makes the workers wobble and laugh; workers cheer, camera pulls back."
     ],
     "son": "screwdriver clicks, plastic snap of the shell, solder sizzle, a short buzzing vibration and a happy start-up chime at the end"
   },

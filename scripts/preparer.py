@@ -52,13 +52,15 @@ LIMITE = 2500  # caractères max d'un prompt Kling
 STYLE = ("Photorealistic tilt-shift macro video, vertical 9:16, 15 s in 6 quick-cut shots, slow smooth camera, shallow depth of field, "
          "soft cool light, grey brushed-metal workbench. The real-size {obj} towers over tiny 2 cm workers (coin-on-edge height); "
          "sizes never change.")
-EQUIPE = ("CREW: diverse mixed crew, half women, half men, varied ages, builds and skin tones (light, olive, brown, dark), varied hair. "
-          "All in ORANGE coveralls with reflective stripes and WHITE hard hats. Each worker holds a real tool scaled to 2 cm "
-          "(a drill about 1 cm long). Nobody stands frozen: constant natural movement (walking, bending, gesturing, checking work); "
-          "idle workers pace or carry things.")
-REGLE = "Follow the shot list literally; add nothing else."
+EQUIPE = ("CREW: workers aged 20 to 50, men and women, of different origins (light, olive, brown and dark skin), "
+          "several skin tones visible in every shot, never a uniform group. "
+          "All in ORANGE coveralls with reflective stripes and WHITE hard hats. Every tool is a true-to-life scale model with the "
+          "same proportions to the worker as in reality (a drill or hammer about a forearm long, a ladder taller than the worker). "
+          "Nobody stands frozen: constant natural movement (walking, bending, gesturing, checking work); idle workers pace or carry things.")
+REGLE = ("Follow the shot list literally; add nothing else. Keys, buttons, switches and markings must look exactly like the real "
+         "object (real layout, real symbols), never invented.")
 NEGATIF = ("NEGATIVE: no human hands or fingers, nothing entering from outside the frame, no full-size people, no giant workers, "
-           "no size changes, no text, letters or symbols on objects (blank keys, buttons, screens), no logos, watermark, weapons, "
+           "no size changes, no invented or gibberish letters, symbols or buttons, no overlay text, no logos, watermark, weapons, "
            "gore, deformed or frozen figurine poses.")
 
 
@@ -71,7 +73,7 @@ def build_prompt(fiche, objet):
     obj = objet.lower()
     lines = [STYLE.format(obj=obj), EQUIPE, REGLE, ""]
     for t, plan in zip(TEMPS, fiche["plans"]):
-        lines.append(f"[{t}] {plan}")
+        lines.append(f"[{t}] {plan[0].upper() + plan[1:]}")
     lines += ["", f"SOUND: workshop ASMR, {fiche['son']}; quiet upbeat music, no copyrighted music.", NEGATIF]
     texte = "\n".join(lines)
     if len(texte) > LIMITE:
