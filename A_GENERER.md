@@ -53,7 +53,7 @@ Photorealistic tilt-shift macro video, 9:16, 15 s, 6 quick cuts, slow smooth cam
 CREW: in EVERY shot two active crews of workers aged 20-50, men and women, mixed origins (light, olive, brown, dark skin), EACH crew itself mixed (never one crew of one group), the two crews working side by side; one acts, the other guides or steadies. ORANGE coveralls, WHITE hard hats. Tools are true-to-life scale models (a drill or hammer about a forearm long); heavy parts move with hoists or carts. Nobody frozen, constant natural movement.
 Follow the shot list literally, add nothing. Exactly one toy train in every shot, same orientation. Keys, buttons, markings exactly like the real object, never invented. New part shown before fitting. Initial damage repaired by the end.
 
-[0-2s] Macro on a red toy steam locomotive derailed beside its track: the front wheel is bent outward on its axle and a coupling hook is snapped. A worker points at the wheel while the second crew carries a rail section.
+[0-2s] Macro on a red toy steam locomotive derailed beside its track: the front wheel is bent outward on its axle and a coupling hook is snapped. A worker points at the wheel.
 [2-5s] Two workers lever the locomotive up on a pry bar while a worker on a mini ladder loosens the axle nut with an open-end wrench; the second crew steadies the body with straps. Metal clinks.
 [5-8s] A small crane lifts the bent axle out. From the right the second crew carries in a new straight axle with its wheel, held next to the old one for a clear comparison.
 [8-10.5s] Workers press the new axle into its bearing with a brass drift and a small hammer, then seat the washer and tighten the nut with a ratchet and socket while others hold the body. Ratchet clicks.
@@ -107,7 +107,7 @@ Photorealistic tilt-shift macro video, 9:16, 15 s, 6 quick cuts, slow smooth cam
 CREW: in EVERY shot two active crews of workers aged 20-50, men and women, mixed origins (light, olive, brown, dark skin), EACH crew itself mixed (never one crew of one group), the two crews working side by side; one acts, the other guides or steadies. ORANGE coveralls, WHITE hard hats. Tools are true-to-life scale models (a drill or hammer about a forearm long); heavy parts move with hoists or carts. Nobody frozen, constant natural movement.
 Follow the shot list literally, add nothing. Exactly one ukulele in every shot, same orientation. Keys, buttons, markings exactly like the real object, never invented. New part shown before fitting. Initial damage repaired by the end.
 
-[0-2s] Macro on the spruce top of a ukulele: a long crack runs from the sound hole to the lower edge, the four nylon strings and the bridge untouched. A worker lays a small ruler beside the crack, the second crew points at it.
+[0-2s] Macro on the spruce top of a ukulele: a long crack runs from the sound hole to the lower edge, the four nylon strings and the bridge untouched. A worker lays a ruler beside the crack, the second crew points.
 [2-5s] Workers slide a thin spatula loaded with yellow wood glue (carpenter's PVA) into the crack and press the edges together while the second crew holds the top flat. Soft squelch.
 [5-8s] Wooden cauls go across the crack and padded small C-clamps are tightened on them, a thin bead of yellow wood glue squeezing out along the seam; a worker wipes it with a damp cloth. Clamps click.
 [8-10.5s] Time cut, same angle: clamps removed, glue dry. A worker scrapes the dried glue bead with a cabinet scraper, then sands the seam along the grain with a sanding block while others brush the dust away.
