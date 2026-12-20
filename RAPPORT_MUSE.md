@@ -23,6 +23,7 @@ Fichier mis à jour automatiquement à partir des lignes `CREDITS`, `PRIX`, `RAT
 - ligne 34 : TEST version A ratée : objet central type télécommande à boutons, pas de lampe reconnaissable, shot list non suivie ; version B générée depuis l'image 2 choisie par Mathis
 - ligne 42 : TEST prix : images 2, clip 3 s 7,5 ; total 25 crédits (5 images dont 1 reprise référence, 2 clips)
 - ligne 43 : TEST image de fin Kling : oui (Start/End frame, utilisée plan 6) ; référence d'image acceptée (étape 2) ; durée minimale clip Kling 3 s ; référence équipe : 5 ouvriers au lieu de 6 aux 2 essais
+- ligne 45 : TEST 6 plans lampe : pas d'accès ChatGPT (aucune session connectée, conversation « Analyse des écouteurs » invérifiable), aucune image générée, 0 crédit Higgsfield
 
 ## Tests (comparatif et plan par plan)
 
