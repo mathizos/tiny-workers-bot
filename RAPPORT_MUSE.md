@@ -22,7 +22,7 @@ Fichier mis à jour automatiquement à partir des lignes `CREDITS`, `PRIX`, `RAT
 - ligne 33 : TEST prix image : 2 crédits ; nombre d'images générées : 2
 - ligne 34 : TEST version A ratée : objet central type télécommande à boutons, pas de lampe reconnaissable, shot list non suivie ; version B générée depuis l'image 2 choisie par Mathis
 
-## Test comparatif (texte seul / image de départ)
+## Tests (comparatif et plan par plan)
 
 - ligne 30 : vidéo prompt texte seul — [lien](https://d8j0ntlcm91z4.cloudfront.net/user_3N1jeb0gxm3KQ5jhHPEgBAXaAxU/hf_20261220_022524_cc37ba0d-7076-44b2-bde3-68730f5d255f.mp4)
 - ligne 31 : image de départ (Nano Banana) — [lien](https://d8j0ntlcm91z4.cloudfront.net/user_3N1jeb0gxm3KQ5jhHPEgBAXaAxU/hf_20261220_023312_1e5d2aa2-ef3f-4359-8e5a-5fc0e8a2a0a7.png)

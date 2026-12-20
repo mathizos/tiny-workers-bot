@@ -49,13 +49,14 @@ FICHES = ROOT / "data" / "fiches.json"
 TEMPS = ["0-2s", "2-5s", "5-8s", "8-10.5s", "10.5-12s", "12-15s"]
 LIMITE = 2500  # caractères max d'un prompt Kling
 
-STYLE = ("Photorealistic tilt-shift macro video, 9:16, 15 s, 6 quick cuts, slow smooth camera, shallow depth of field, soft cool light, "
-         "grey metal workbench. The real-size {obj} towers over tiny 2 cm workers; sizes never change.")
+STYLE = ("Photorealistic tilt-shift macro video, 9:16, 15 s, 6 fast cuts, dynamic camera with quick push-ins, shallow depth of field, "
+         "cool light, grey metal workbench. The real-size {obj} towers over tiny 2 cm workers, ALL of identical height, on the same plane "
+         "as the {obj}, none nearer the camera than it; sizes never change.")
 EQUIPE = ("CREW: in EVERY shot two active crews of workers aged 20-50, men and women, mixed origins (light, olive, brown, dark skin), "
-          "EACH crew itself mixed (never one crew of one group), the two crews working side by side; one acts, the other guides or steadies. ORANGE coveralls, WHITE hard hats. Tools are true-to-life "
-          "scale models (a drill or hammer about a forearm long); heavy parts move with hoists or carts. Nobody frozen, constant natural movement.")
-REGLE = ("Follow the shot list literally, add nothing. Exactly one {obj} in every shot, same orientation. Keys, buttons, markings exactly "
-         "like the real object, never invented. New part shown before fitting. Initial damage repaired by the end.")
+          "each crew itself mixed; one acts, the other guides. ORANGE coveralls, WHITE hard hats. True-to-life scale tools (a drill or "
+          "hammer about a forearm long); heavy parts move with hoists or carts. Fast, energetic pace: workers run, carry, react; nobody frozen.")
+REGLE = ("Follow the shot list literally, add nothing. Exactly one {obj} in every shot, same orientation. Buttons and markings exactly "
+         "like the real object, never invented. New part shown before fitting. Damage repaired by the end.")
 NEGATIF = ("NEGATIVE: human hands, nothing entering from outside, full-size people, giant workers, size changes, invented or gibberish "
            "letters, symbols or buttons, overlay text, logos, watermark, weapons, gore, deformed or frozen figurines.")
 
@@ -70,7 +71,7 @@ def build_prompt(fiche, objet):
     lines = [STYLE.format(obj=obj), EQUIPE, REGLE.format(obj=obj), ""]
     for t, plan in zip(TEMPS, fiche["plans"]):
         lines.append(f"[{t}] {plan[0].upper() + plan[1:]}")
-    lines += ["", f"SOUND: workshop ASMR, {fiche['son']}; quiet upbeat music, no copyrighted music.", NEGATIF]
+    lines += ["", f"SOUND: workshop ASMR, {fiche['son']}; upbeat music, no copyrighted music.", NEGATIF]
     texte = "\n".join(lines)
     if len(texte) > LIMITE:
         print(f"⚠ {objet} : prompt trop long ({len(texte)} caractères, limite {LIMITE}) : raccourcis la fiche.")
