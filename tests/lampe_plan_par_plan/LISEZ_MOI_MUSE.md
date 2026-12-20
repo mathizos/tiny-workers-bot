@@ -3,6 +3,8 @@
 But : vérifier que (1) le défaut est visible dès la 1re image, (2) tous les ouvriers ont la même taille, (3) la fin allume la lampe, (4) le rythme est vif. On ne teste que les plans 1 et 6, en clips de 3 s.
 Colle chaque fichier `.txt` tel quel, sans rien changer.
 
+**STOP après les images 1 à 4 : ne lance AUCUN clip avant que Mathis ait validé les images (voir consigne 10).**
+
 ## Étapes
 1. **Image 1** (`1_image_reference_equipe.txt`) : Nano Banana (Pro si possible), 9:16. Contrôle : 6 ouvriers de même taille, hommes et femmes, origines variées, pièce posée à côté. **1 seule reprise permise.** → `TEST REF <url>`
 2. **Image 2** (`2_image_defaut_plan1.txt`) : même modèle, 9:16, avec l'image 1 en **image de référence** si Higgsfield le permet (sinon sans). Contrôle : la tête de la lampe est **affaissée sur le bloc de bois** et **un ressort cassé pend**, visibles au premier coup d'œil ; ouvriers de même taille. Jusqu'à 2 essais. → `TEST DEFAUT <url>`
