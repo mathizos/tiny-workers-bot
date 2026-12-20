@@ -53,3 +53,11 @@ Coût réel de chaque méthode (crédits) et nombre d'essais nécessaires à not
 - **Notes estimées (/70)** : A environ 28, B environ 40. B gagne largement sur le fond (bon objet, bon décor, équipe mixte), A seul réussit la fin.
 - **Décision provisoire** : l'image de départ règle le plus gros problème (objet reconnaissable), donc on la garde. Reste à régler la fin et les mains : prompt B plus court sur les plans 2 à 5 pour laisser 3 s à l'allumage, et si Higgsfield le permet, une **image de fin** (lampe allumée) en plus de l'image de départ. Un second test sur la manette 024 reste à faire avant de généraliser.
 - Crédits après le test : 321 (les 2 images ont coûté 2 crédits).
+
+## Test plan par plan sur la lampe (20-21 décembre) — résultat de Claude
+Coût réel 25 crédits (5 images dont une reprise, 2 clips de 3 s à 7,5). Solde : 296.
+- **Défaut visible dès la 1re image : réussi** (tête affaissée sur le bloc, ressort cassé qui pend), conservé pendant tout le clip plan 1.
+- **Taille des ouvriers : réussi** (5 à 6 ouvriers de même taille sur le même plan que la lampe, pièce de monnaie sur l'image de référence). Référence équipe à 5 ouvriers au lieu de 6.
+- **Fin : réussie.** Avec image de départ + image de fin Kling, la lampe s'allume à 1,5 s et la tête tient. Mais les ouvriers ne lèvent pas les bras.
+- **À corriger : ouvriers trop petits dans le cadre** (lampe très grande, équipe sur le socle), gestes peu lisibles, rythme encore calme, mixité peu visible à cette échelle.
+- **Méthode retenue : une image + un clip par plan, image de fin pour le dernier plan.** Cadrer plus serré sur les ouvriers pour la suite.
