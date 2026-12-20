@@ -1,6 +1,6 @@
 # Test comparatif : prompt texte seul ou image de départ (Nano Banana) ?
 
-**Statut : ACTIVÉ le 20 décembre** (consigne 7 de `CONSIGNES_MUSE.md`), à faire pendant la session n°2. Prompts v2 d'après l'analyse Astra.
+**Statut : RÉSULTATS REÇUS le 20 décembre (voir fin du fichier).** Activé le 20 décembre (consigne 7 de `CONSIGNES_MUSE.md`), à faire pendant la session n°2. Prompts v2 d'après l'analyse Astra.
 
 ## But
 Faire **la même vidéo deux fois** avec une seule différence, pour savoir si une image de départ rend la vidéo plus fidèle et moins aléatoire :
@@ -45,3 +45,11 @@ Coût réel de chaque méthode (crédits) et nombre d'essais nécessaires à not
 - B gagne d'au moins **5 points sur 70** : toutes les vidéos passent par l'image de départ, et Muse valide l'image avec Mathis avant de l'animer.
 - Écart plus faible : on garde le texte seul (moins cher, plus simple).
 - Ne pas conclure sur un seul test si le résultat est serré : refaire sur un 2e objet (la manette, 024).
+
+
+## Résultats (20 décembre) — analyse de Claude sur les images extraites des 2 vidéos
+- **A (texte seul)** : le 1er plan montre une télécommande à boutons, pas une lampe (confirmé par Muse) ; la lampe n'apparaît qu'à partir du plan 5, mais la fin marche (la lampe s'allume, flaque de lumière sur le bois, équipe qui lève les bras). Étapes vérin, clé, douille présentes mais l'objet change d'identité. **Non publiable.**
+- **B (image de départ)** : la lampe est reconnaissable dès la 1re image, ressorts, pivot, rondelle, clés plates et équipe mixte avec bandes réfléchissantes, fidèles à la fiche. Défauts : **mains humaines taille réelle visibles** de 13 à 15 s (bug à refuser), **aucune fin** (la lampe ne s'allume jamais, on reste sur le pivot), vérin déformé, clé un peu grande. **Non publiable telle quelle.**
+- **Notes estimées (/70)** : A environ 28, B environ 40. B gagne largement sur le fond (bon objet, bon décor, équipe mixte), A seul réussit la fin.
+- **Décision provisoire** : l'image de départ règle le plus gros problème (objet reconnaissable), donc on la garde. Reste à régler la fin et les mains : prompt B plus court sur les plans 2 à 5 pour laisser 3 s à l'allumage, et si Higgsfield le permet, une **image de fin** (lampe allumée) en plus de l'image de départ. Un second test sur la manette 024 reste à faire avant de généraliser.
+- Crédits après le test : 321 (les 2 images ont coûté 2 crédits).
