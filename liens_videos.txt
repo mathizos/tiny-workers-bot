@@ -33,3 +33,12 @@ TEST IMAGE https://d8j0ntlcm91z4.cloudfront.net/user_3N1jeb0gxm3KQ5jhHPEgBAXaAxU
 NOTE TEST prix image : 2 crédits ; nombre d'images générées : 2
 NOTE TEST version A ratée : objet central type télécommande à boutons, pas de lampe reconnaissable, shot list non suivie ; version B générée depuis l'image 2 choisie par Mathis
 CREDITS 321
+TEST REF https://d8j0ntlcm91z4.cloudfront.net/user_3N1jeb0gxm3KQ5jhHPEgBAXaAxU/hf_20261220_041933_70a9617f-1558-45f2-9465-16353d2819eb.png
+TEST DEFAUT https://d8j0ntlcm91z4.cloudfront.net/user_3N1jeb0gxm3KQ5jhHPEgBAXaAxU/hf_20261220_042108_af5787e7-44c9-46d6-8438-35127496ed8c.png
+TEST REPARE https://d8j0ntlcm91z4.cloudfront.net/user_3N1jeb0gxm3KQ5jhHPEgBAXaAxU/hf_20261220_042242_1f011f6f-0ce7-4240-b72e-cfd02a3c7db8.png
+TEST FIN https://d8j0ntlcm91z4.cloudfront.net/user_3N1jeb0gxm3KQ5jhHPEgBAXaAxU/hf_20261220_042505_e50d9dbb-8470-4526-ae72-141747537ade.png
+TEST PLAN1 https://d8j0ntlcm91z4.cloudfront.net/user_3N1jeb0gxm3KQ5jhHPEgBAXaAxU/hf_20261220_042724_2f2efadb-fd06-418a-b58b-89adb0e1a5e6.mp4
+TEST PLAN6 https://d8j0ntlcm91z4.cloudfront.net/user_3N1jeb0gxm3KQ5jhHPEgBAXaAxU/hf_20261220_043125_5655f809-1f64-44e3-a55c-13636d97b7c4.mp4
+NOTE TEST prix : images 2, clip 3 s 7,5 ; total 25 crédits (5 images dont 1 reprise référence, 2 clips)
+NOTE TEST image de fin Kling : oui (Start/End frame, utilisée plan 6) ; référence d'image acceptée (étape 2) ; durée minimale clip Kling 3 s ; référence équipe : 5 ouvriers au lieu de 6 aux 2 essais
+CREDITS 296
