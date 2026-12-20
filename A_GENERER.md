@@ -66,24 +66,6 @@ SOUND: workshop ASMR, metal clinks, ratchet clicks, file scraping, small hammer 
 NEGATIVE: human hands, nothing entering from outside, full-size people, giant workers, size changes, invented or gibberish letters, symbols or buttons, overlay text, logos, watermark, weapons, gore, deformed or frozen figurines.
 ```
 
-## 020 — Desk Lamp (repair)
-
-```
-Photorealistic tilt-shift macro video, 9:16, 15 s, 6 quick cuts, slow smooth camera, shallow depth of field, soft cool light, grey metal workbench. The real-size desk lamp towers over tiny 2 cm workers; sizes never change.
-CREW: in EVERY shot two active crews of workers aged 20-50, men and women, mixed origins (light, olive, brown, dark skin), EACH crew itself mixed (never one crew of one group), the two crews working side by side; one acts, the other guides or steadies. ORANGE coveralls, WHITE hard hats. Tools are true-to-life scale models (a drill or hammer about a forearm long); heavy parts move with hoists or carts. Nobody frozen, constant natural movement.
-Follow the shot list literally, add nothing. Exactly one desk lamp in every shot, same orientation. Keys, buttons, markings exactly like the real object, never invented. New part shown before fitting. Initial damage repaired by the end.
-
-[0-2s] Macro on a switched-off articulated black desk lamp: its head droops past a fixed wooden block. Rack focus to the gap behind the washer on the loose metal tilt pivot; a worker points at the gap. Creak.
-[2-5s] A crew raises a padded screw jack under the lamp shade until the head is level while the second crew guides the rim by hand. Thread squeak.
-[5-8s] Close side angle: a worker seats an open-end wrench on the left hex bolt head and holds it still while a guide aligns the washer on the opposite side. Metallic tick.
-[8-10.5s] From the nut side, a worker turns a six-point socket on a ratchet clockwise in short strokes while the wrench holds the bolt; the washer seats flat. Distinct clicks.
-[10.5-12s] Both tools are removed and the jack is lowered: daylight shows between the pad and the shade, which stays up on its own. Crews wheel the jack away.
-[12-15s] Same angle as shot 1: a worker clicks the original switch, the bulb lights; a worker tilts the shade slightly with a guide line and releases it, the head holds. A warm pool of light on the wood block, both crews wave in the beam.
-
-SOUND: workshop ASMR, creaks, thread squeak, wrench ticks, ratchet clicks, switch click, soft warm bulb buzz at the end; quiet upbeat music, no copyrighted music.
-NEGATIVE: human hands, nothing entering from outside, full-size people, giant workers, size changes, invented or gibberish letters, symbols or buttons, overlay text, logos, watermark, weapons, gore, deformed or frozen figurines.
-```
-
 ## 021 — Headphones (repair)
 
 ```
@@ -153,6 +135,24 @@ Follow the shot list literally, add nothing. Exactly one game controller in ever
 [12-15s] Overhead again: a worker pulls the left stick sideways with a soft line and releases it twice, each time it springs back to center with the cap firmly attached. Both crews reel in the line and raise their arms. Two soft taps.
 
 SOUND: workshop ASMR, dry brushing, quiet pop, crisp magnetic snap, two soft taps at the end; quiet upbeat music, no copyrighted music.
+NEGATIVE: human hands, nothing entering from outside, full-size people, giant workers, size changes, invented or gibberish letters, symbols or buttons, overlay text, logos, watermark, weapons, gore, deformed or frozen figurines.
+```
+
+## 025 — Cast Iron Pan (cleaning)
+
+```
+Photorealistic tilt-shift macro video, 9:16, 15 s, 6 quick cuts, slow smooth camera, shallow depth of field, soft cool light, grey metal workbench. The real-size cast iron pan towers over tiny 2 cm workers; sizes never change.
+CREW: in EVERY shot two active crews of workers aged 20-50, men and women, mixed origins (light, olive, brown, dark skin), EACH crew itself mixed (never one crew of one group), the two crews working side by side; one acts, the other guides or steadies. ORANGE coveralls, WHITE hard hats. Tools are true-to-life scale models (a drill or hammer about a forearm long); heavy parts move with hoists or carts. Nobody frozen, constant natural movement.
+Follow the shot list literally, add nothing. Exactly one cast iron pan in every shot, same orientation. Keys, buttons, markings exactly like the real object, never invented. New part shown before fitting. Initial damage repaired by the end.
+
+[0-2s] Macro on a cast iron pan, handle on the right, covered in orange rust patches and a burnt black crust; a worker scrapes a clean streak with a scraper while the second crew points at the damage. Scraping sound.
+[2-5s] A worker strips a section with an angle grinder fitted with a wire cup brush, a small shower of orange dust and metal sparks, a clear line between bare grey metal and rust; the second crew holds safety screens.
+[5-8s] Workers scrub the bare metal with steel-wool pads while others pour soapy water from a bucket and a mini pressure washer rinses the foam away. Water splashing.
+[8-10.5s] Same angle: two workers dry the pan with cloths and a heat gun until the iron is dull grey and bone dry, thin wisps of steam rising. Heat gun hum.
+[10.5-12s] Workers spread a thin layer of cooking oil over the pan with brushes and wipe off the excess with cloths, the surface turning darker and shinier. Soft brushing.
+[12-15s] Same angle as shot 1: the pan is deep black with a satin shine, no rust left. A few water drops fall and bead and sizzle, steam rising; both crews cheer, arms raised.
+
+SOUND: workshop ASMR, scraper rasp, angle grinder, water splashing, heat gun hum, oil brushing, a final sizzle; quiet upbeat music, no copyrighted music.
 NEGATIVE: human hands, nothing entering from outside, full-size people, giant workers, size changes, invented or gibberish letters, symbols or buttons, overlay text, logos, watermark, weapons, gore, deformed or frozen figurines.
 ```
 
