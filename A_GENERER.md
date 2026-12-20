@@ -32,7 +32,7 @@ Une fois générée : ajouter une ligne `NNN lien-direct.mp4` à la fin de [lien
 
 ```
 Photorealistic tilt-shift macro video, 9:16, 15 s, 6 quick cuts, slow smooth camera, shallow depth of field, soft cool light, grey metal workbench. The real-size coffee maker towers over tiny 2 cm workers; sizes never change.
-CREW: in EVERY shot two active crews of workers aged 20-50, men and women, mixed origins (light, olive, brown, dark skin), never one uniform group; one crew acts, the other guides or steadies. ORANGE coveralls, WHITE hard hats. Tools are true-to-life scale models (a drill or hammer about a forearm long); heavy parts move with hoists or carts. Nobody frozen, constant natural movement.
+CREW: in EVERY shot two active crews of workers aged 20-50, men and women, mixed origins (light, olive, brown, dark skin), EACH crew itself mixed (never one crew of one group), the two crews working side by side; one acts, the other guides or steadies. ORANGE coveralls, WHITE hard hats. Tools are true-to-life scale models (a drill or hammer about a forearm long); heavy parts move with hoists or carts. Nobody frozen, constant natural movement.
 Follow the shot list literally, add nothing. Exactly one coffee maker in every shot, same orientation. Keys, buttons, markings exactly like the real object, never invented. New part shown before fitting. Initial damage repaired by the end.
 
 [0-2s] Macro on an unplugged drip coffee maker: a branching crack under the spout of the cold empty glass carafe, black handle on the right. A worker sweeps an inspection light over the crack, the second crew points at it.
@@ -50,7 +50,7 @@ NEGATIVE: human hands, nothing entering from outside, full-size people, giant wo
 
 ```
 Photorealistic tilt-shift macro video, 9:16, 15 s, 6 quick cuts, slow smooth camera, shallow depth of field, soft cool light, grey metal workbench. The real-size toy train towers over tiny 2 cm workers; sizes never change.
-CREW: in EVERY shot two active crews of workers aged 20-50, men and women, mixed origins (light, olive, brown, dark skin), never one uniform group; one crew acts, the other guides or steadies. ORANGE coveralls, WHITE hard hats. Tools are true-to-life scale models (a drill or hammer about a forearm long); heavy parts move with hoists or carts. Nobody frozen, constant natural movement.
+CREW: in EVERY shot two active crews of workers aged 20-50, men and women, mixed origins (light, olive, brown, dark skin), EACH crew itself mixed (never one crew of one group), the two crews working side by side; one acts, the other guides or steadies. ORANGE coveralls, WHITE hard hats. Tools are true-to-life scale models (a drill or hammer about a forearm long); heavy parts move with hoists or carts. Nobody frozen, constant natural movement.
 Follow the shot list literally, add nothing. Exactly one toy train in every shot, same orientation. Keys, buttons, markings exactly like the real object, never invented. New part shown before fitting. Initial damage repaired by the end.
 
 [0-2s] Macro on a red toy steam locomotive derailed beside its track: the front wheel is bent outward on its axle and a coupling hook is snapped. A worker points at the wheel while the second crew carries a rail section.
@@ -68,7 +68,7 @@ NEGATIVE: human hands, nothing entering from outside, full-size people, giant wo
 
 ```
 Photorealistic tilt-shift macro video, 9:16, 15 s, 6 quick cuts, slow smooth camera, shallow depth of field, soft cool light, grey metal workbench. The real-size desk lamp towers over tiny 2 cm workers; sizes never change.
-CREW: in EVERY shot two active crews of workers aged 20-50, men and women, mixed origins (light, olive, brown, dark skin), never one uniform group; one crew acts, the other guides or steadies. ORANGE coveralls, WHITE hard hats. Tools are true-to-life scale models (a drill or hammer about a forearm long); heavy parts move with hoists or carts. Nobody frozen, constant natural movement.
+CREW: in EVERY shot two active crews of workers aged 20-50, men and women, mixed origins (light, olive, brown, dark skin), EACH crew itself mixed (never one crew of one group), the two crews working side by side; one acts, the other guides or steadies. ORANGE coveralls, WHITE hard hats. Tools are true-to-life scale models (a drill or hammer about a forearm long); heavy parts move with hoists or carts. Nobody frozen, constant natural movement.
 Follow the shot list literally, add nothing. Exactly one desk lamp in every shot, same orientation. Keys, buttons, markings exactly like the real object, never invented. New part shown before fitting. Initial damage repaired by the end.
 
 [0-2s] Macro on a switched-off articulated black desk lamp: its head droops past a fixed wooden block. Rack focus to the gap behind the washer on the loose metal tilt pivot; a worker points at the gap. Creak.
@@ -86,7 +86,7 @@ NEGATIVE: human hands, nothing entering from outside, full-size people, giant wo
 
 ```
 Photorealistic tilt-shift macro video, 9:16, 15 s, 6 quick cuts, slow smooth camera, shallow depth of field, soft cool light, grey metal workbench. The real-size headphones towers over tiny 2 cm workers; sizes never change.
-CREW: in EVERY shot two active crews of workers aged 20-50, men and women, mixed origins (light, olive, brown, dark skin), never one uniform group; one crew acts, the other guides or steadies. ORANGE coveralls, WHITE hard hats. Tools are true-to-life scale models (a drill or hammer about a forearm long); heavy parts move with hoists or carts. Nobody frozen, constant natural movement.
+CREW: in EVERY shot two active crews of workers aged 20-50, men and women, mixed origins (light, olive, brown, dark skin), EACH crew itself mixed (never one crew of one group), the two crews working side by side; one acts, the other guides or steadies. ORANGE coveralls, WHITE hard hats. Tools are true-to-life scale models (a drill or hammer about a forearm long); heavy parts move with hoists or carts. Nobody frozen, constant natural movement.
 Follow the shot list literally, add nothing. Exactly one headphones in every shot, same orientation. Keys, buttons, markings exactly like the real object, never invented. New part shown before fitting. Initial damage repaired by the end.
 
 [0-2s] Macro on black over-ear headphones lying on the bench: the left leatherette ear pad is torn open with grey foam spilling out, the right pad intact for reference. A worker lifts the flap, the second crew points at it.
@@ -104,7 +104,7 @@ NEGATIVE: human hands, nothing entering from outside, full-size people, giant wo
 
 ```
 Photorealistic tilt-shift macro video, 9:16, 15 s, 6 quick cuts, slow smooth camera, shallow depth of field, soft cool light, grey metal workbench. The real-size ukulele towers over tiny 2 cm workers; sizes never change.
-CREW: in EVERY shot two active crews of workers aged 20-50, men and women, mixed origins (light, olive, brown, dark skin), never one uniform group; one crew acts, the other guides or steadies. ORANGE coveralls, WHITE hard hats. Tools are true-to-life scale models (a drill or hammer about a forearm long); heavy parts move with hoists or carts. Nobody frozen, constant natural movement.
+CREW: in EVERY shot two active crews of workers aged 20-50, men and women, mixed origins (light, olive, brown, dark skin), EACH crew itself mixed (never one crew of one group), the two crews working side by side; one acts, the other guides or steadies. ORANGE coveralls, WHITE hard hats. Tools are true-to-life scale models (a drill or hammer about a forearm long); heavy parts move with hoists or carts. Nobody frozen, constant natural movement.
 Follow the shot list literally, add nothing. Exactly one ukulele in every shot, same orientation. Keys, buttons, markings exactly like the real object, never invented. New part shown before fitting. Initial damage repaired by the end.
 
 [0-2s] Macro on the spruce top of a ukulele: a long crack runs from the sound hole to the lower edge, the four nylon strings and the bridge untouched. A worker lays a small ruler beside the crack, the second crew points at it.
@@ -122,7 +122,7 @@ NEGATIVE: human hands, nothing entering from outside, full-size people, giant wo
 
 ```
 Photorealistic tilt-shift macro video, 9:16, 15 s, 6 quick cuts, slow smooth camera, shallow depth of field, soft cool light, grey metal workbench. The real-size toaster towers over tiny 2 cm workers; sizes never change.
-CREW: in EVERY shot two active crews of workers aged 20-50, men and women, mixed origins (light, olive, brown, dark skin), never one uniform group; one crew acts, the other guides or steadies. ORANGE coveralls, WHITE hard hats. Tools are true-to-life scale models (a drill or hammer about a forearm long); heavy parts move with hoists or carts. Nobody frozen, constant natural movement.
+CREW: in EVERY shot two active crews of workers aged 20-50, men and women, mixed origins (light, olive, brown, dark skin), EACH crew itself mixed (never one crew of one group), the two crews working side by side; one acts, the other guides or steadies. ORANGE coveralls, WHITE hard hats. Tools are true-to-life scale models (a drill or hammer about a forearm long); heavy parts move with hoists or carts. Nobody frozen, constant natural movement.
 Follow the shot list literally, add nothing. Exactly one toaster in every shot, same orientation. Keys, buttons, markings exactly like the real object, never invented. New part shown before fitting. Initial damage repaired by the end.
 
 [0-2s] Macro on a cold unplugged two-slot toaster: the cracked black plastic lever grip slides outward on its flat metal tab under a gentle tug. The plug lies on the bench. Plastic rattle.
@@ -140,7 +140,7 @@ NEGATIVE: human hands, nothing entering from outside, full-size people, giant wo
 
 ```
 Photorealistic tilt-shift macro video, 9:16, 15 s, 6 quick cuts, slow smooth camera, shallow depth of field, soft cool light, grey metal workbench. The real-size game controller towers over tiny 2 cm workers; sizes never change.
-CREW: in EVERY shot two active crews of workers aged 20-50, men and women, mixed origins (light, olive, brown, dark skin), never one uniform group; one crew acts, the other guides or steadies. ORANGE coveralls, WHITE hard hats. Tools are true-to-life scale models (a drill or hammer about a forearm long); heavy parts move with hoists or carts. Nobody frozen, constant natural movement.
+CREW: in EVERY shot two active crews of workers aged 20-50, men and women, mixed origins (light, olive, brown, dark skin), EACH crew itself mixed (never one crew of one group), the two crews working side by side; one acts, the other guides or steadies. ORANGE coveralls, WHITE hard hats. Tools are true-to-life scale models (a drill or hammer about a forearm long); heavy parts move with hoists or carts. Nobody frozen, constant natural movement.
 Follow the shot list literally, add nothing. Exactly one game controller in every shot, same orientation. Keys, buttons, markings exactly like the real object, never invented. New part shown before fitting. Initial damage repaired by the end.
 
 [0-2s] Overhead macro on a powered-off game controller: a magnifier reveals a torn rubber edge on the left thumbstick cap, the intact right stick beside it for comparison. D-pad and buttons keep their real layout and symbols.

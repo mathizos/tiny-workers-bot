@@ -52,7 +52,7 @@ LIMITE = 2500  # caractères max d'un prompt Kling
 STYLE = ("Photorealistic tilt-shift macro video, 9:16, 15 s, 6 quick cuts, slow smooth camera, shallow depth of field, soft cool light, "
          "grey metal workbench. The real-size {obj} towers over tiny 2 cm workers; sizes never change.")
 EQUIPE = ("CREW: in EVERY shot two active crews of workers aged 20-50, men and women, mixed origins (light, olive, brown, dark skin), "
-          "never one uniform group; one crew acts, the other guides or steadies. ORANGE coveralls, WHITE hard hats. Tools are true-to-life "
+          "EACH crew itself mixed (never one crew of one group), the two crews working side by side; one acts, the other guides or steadies. ORANGE coveralls, WHITE hard hats. Tools are true-to-life "
           "scale models (a drill or hammer about a forearm long); heavy parts move with hoists or carts. Nobody frozen, constant natural movement.")
 REGLE = ("Follow the shot list literally, add nothing. Exactly one {obj} in every shot, same orientation. Keys, buttons, markings exactly "
          "like the real object, never invented. New part shown before fitting. Initial damage repaired by the end.")
