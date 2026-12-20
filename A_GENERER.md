@@ -24,6 +24,7 @@
 >    - Ne publie rien d'autre : pas de post, de story ni de message privé, et ne touche pas à Buffer.
 > 6. **Rapport** à la fin de `liens_videos.txt`, dans le même commit que tes liens : `CREDITS`, `PRIX`, `NNN RATE raison`, `NOTE …`, plus `NOTE COMMENTAIRES n réponses Instagram, m réponses TikTok`.
 > 7. **TEST COMPARATIF sur la lampe 020, pendant la session n°2** : lis `TEST_COMPARATIF.md` et suis-le à la lettre. En résumé : **A** = vidéo texte seul avec `reels/020/prompt_video.txt` (c'est aussi le Reel 020, une seule génération) ; **B** = 2 images Nano Banana (9:16) avec `reels/020/prompt_image.txt`, tu gardes la meilleure, puis Kling 3.0 image vers vidéo avec cette image en première image et **le même prompt que A** (une seule génération). Rapporte `TEST TEXTE`, `TEST PHOTO`, `TEST IMAGE`, `NOTE TEST prix image` et `CREDITS`. Ces 2 vidéos comptent dans les 5 générations de la session.
+> 8. **Session n°2 limitée au test de la lampe (décision de Mathis, 20 déc.)** : génère **uniquement** la version A (Reel 020) et la version B du test, soit 2 vidéos + 2 images (~75 crédits + images). **Ne génère aucune autre vidéo** (018, 019, 021 à 025 attendent une autre session) ; garde les 3 générations restantes. Fais quand même les commentaires et le rapport.
 
 Fichier mis à jour automatiquement. Réglages Higgsfield pour chaque vidéo : **Kling 3.0 · 9:16 · 15 s · 1080p · son activé**.
 
