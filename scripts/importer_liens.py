@@ -9,6 +9,9 @@ Lignes comprises (une par ligne, ajoutées à la fin du fichier) :
   PRIX 38                 crédits pour une vidéo de 15 s en 1080p
   NOTE texte libre        message pour Claude
   LOGO https://…png       proposition de photo de profil
+  TEST TEXTE https://…    vidéo du test comparatif faite avec le prompt texte seul   (n'affecte aucun Reel)
+  TEST PHOTO https://…    image de départ (Nano Banana) du test comparatif
+  TEST IMAGE https://…    vidéo du test comparatif animée depuis l'image de départ
 Tout est idempotent : on peut relancer sans effet de bord."""
 import json
 import os
@@ -21,6 +24,7 @@ LINE = re.compile(r"^\s*(\d{1,3})([ABab]?)\s+(https://\S+)\s*$")
 RATE = re.compile(r"^\s*(\d{1,3})\s+RAT[EÉ]\b\s*(.*)$", re.I)
 KV = re.compile(r"^\s*(CREDITS|CRÉDITS|PRIX)\s+(\d+)\b\s*(.*)$", re.I)
 NOTE = re.compile(r"^\s*NOTE\s*:?\s*(.+)$", re.I)
+TEST = re.compile(r"^\s*TEST\s+(TEXTE|PHOTO|IMAGE)\s+(https://\S+)\s*(.*)$", re.I)
 LOGO = re.compile(r"^\s*LOGO\s*(\d*)\s+(https://\S+)\s*(.*)$", re.I)
 SEUIL_CREDITS = 200
 
@@ -38,7 +42,7 @@ def main():
     path = ROOT / "liens_videos.txt"
     if not path.exists():
         return
-    added, errors, notes, rates, logos = 0, [], [], [], []
+    added, errors, notes, rates, logos, tests = 0, [], [], [], [], []
     credits = prix = None
     for n, raw in enumerate(path.read_text(encoding="utf-8").splitlines(), 1):
         if not raw.strip() or raw.lstrip().startswith("#"):
@@ -48,6 +52,9 @@ def main():
                 prix = (int(m.group(2)), n)
             else:
                 credits = (int(m.group(2)), n)
+            continue
+        if m := TEST.match(raw):
+            tests.append((n, m.group(1).upper(), m.group(2), m.group(3).strip()))
             continue
         if m := LOGO.match(raw):
             logos.append((n, m.group(2), m.group(3).strip()))
@@ -96,6 +103,10 @@ def main():
         out.append(f"- **Prix d'une vidéo** : {prix[0]} crédits (ligne {prix[1]})")
     out += ["", "## Reels ratés", ""] + ([f"- ligne {n} : **{num}** {obj} — {why}" for n, num, obj, why in rates] or ["(aucun)"])
     out += ["", "## Notes de Muse", ""] + ([f"- ligne {n} : {t}" for n, t in notes] or ["(aucune)"])
+    if tests:
+        noms = {"TEXTE": "vidéo prompt texte seul", "PHOTO": "image de départ (Nano Banana)", "IMAGE": "vidéo animée depuis l'image"}
+        out += ["", "## Test comparatif (texte seul / image de départ)", ""]
+        out += [f"- ligne {n} : {noms[k]} — [lien]({u})" + (f" — {c}" if c else "") for n, k, u, c in tests]
     if logos:
         out += ["", "## Propositions de logo (à choisir par Mathis)", ""]
         out += [f"- ligne {n} : [image]({u})" + (f" — {c}" if c else "") for n, u, c in logos]

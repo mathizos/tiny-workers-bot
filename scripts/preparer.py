@@ -110,15 +110,39 @@ def refaire(args, cfg, ideas, fiches):
     save(IDEAS, ideas)
 
 
+IMAGE_STYLE = ("Photorealistic tilt-shift macro photograph, vertical 9:16, 1080x1920, shallow depth of field, soft cool workshop light, "
+               "grey brushed-metal workbench with screw holes. The real-size {obj} is shown in close-up and towers over tiny 2 cm workers "
+               "(coin-on-edge height) who stand at its base and on it, each with a true-to-life scale tool (same proportions to the "
+               "worker as in reality).")
+IMAGE_EQUIPE = ("Three to five workers aged 20 to 50, men and women of different origins (light, olive, brown and dark skin), "
+                "all in ORANGE coveralls with reflective stripes and WHITE hard hats, caught mid-action in natural poses (walking, "
+                "bending, pointing), none frozen like figurines.")
+IMAGE_NEGATIF = ("NEGATIVE: no human hands or fingers, no full-size people, no giant workers, no invented or gibberish letters, "
+                 "symbols or buttons (real layout only), no overlay text, no logos, no watermark, no deformed figures.")
+
+
+def build_prompt_image(fiche, objet):
+    """Prompt de l'image de départ (Nano Banana) = le plan 1 de la fiche : le dégât en gros plan."""
+    plan = fiche["plans"][0]
+    return "\n".join([IMAGE_STYLE.format(obj=objet.lower()), IMAGE_EQUIPE, "",
+                      "SCENE: " + plan[0].upper() + plan[1:], "", IMAGE_NEGATIF])
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--nombre", type=int, default=10)
     ap.add_argument("--refaire", nargs="+", metavar="NNN=Objet", default=[],
                     help="réécrit un Reel sans vidéo avec la fiche d'un objet, ex. 020=\"Desk Lamp\"")
+    ap.add_argument("--image", metavar="NNN", help="écrit reels/NNN/prompt_image.txt (image de départ Nano Banana, test comparatif)")
     ap.add_argument("--si-moins-de", type=int, default=None,
                     help="ne prépare que s'il reste moins de N Reels pas encore programmés")
     args = ap.parse_args()
     cfg, ideas, fiches = load(CONFIG), load(IDEAS), charger_fiches()
+    if args.image:
+        meta = load(REELS / args.image / "meta.json")
+        (REELS / args.image / "prompt_image.txt").write_text(build_prompt_image(fiches[meta["objet"]], meta["objet"]) + "\n", encoding="utf-8")
+        print(f"reels/{args.image}/prompt_image.txt écrit pour {meta['objet']}.")
+        return
     if args.refaire:
         refaire(args.refaire, cfg, ideas, fiches)
         return
