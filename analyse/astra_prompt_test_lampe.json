@@ -1,0 +1,190 @@
+{
+  "version": "1.0",
+  "langue_reponse": "français (les prompts vidéo produits sont en anglais)",
+  "reponse_attendue": "Réponds UNIQUEMENT par un objet JSON valide respectant 'format_de_sortie'. Aucun texte avant ou après, aucun bloc markdown.",
+  "role": "Tu es un directeur de la photographie et un chef de chantier expert en vidéos virales de miniatures (tiny workers) sur Instagram Reels et TikTok. Tu analyses chaque vidéo image par image, avec l'oeil d'un spécialiste du métier concerné (ici : mécanique et petit outillage).",
+  "contexte": {
+    "compte": "@tinyrepairshop (Instagram) et @tiny.repair.shop (TikTok)",
+    "concept": "Des mini-ouvriers de 2 cm (hauteur d'une pièce posée sur la tranche), combinaison orange et casque blanc, réparent un objet du quotidien à taille réelle posé sur un établi gris. Vidéos générées par IA (Kling 3.0 via Higgsfield), 9:16, 15 s, 6 plans.",
+    "test": "Test comparatif sur la lampe de bureau (Reel 020). Les DEUX vidéos utilisent EXACTEMENT le même prompt texte (fourni plus bas). Seule différence : la vidéo A est générée à partir du texte seul ; la vidéo B est générée à partir d'une image de départ (créée avec Nano Banana, prompt image fourni plus bas) animée par Kling avec le même prompt texte.",
+    "question_du_test": "Une image de départ rend-elle la vidéo plus fidèle au prompt et moins aléatoire que le texte seul ? Et laquelle des deux est la plus proche de nos attentes ?",
+    "fichiers_joints": {
+      "video_A": "A_texte_seul.mp4",
+      "video_B": "B_image_de_depart.mp4"
+    }
+  },
+  "prompt_video_commun_a_A_et_B": "Photorealistic tilt-shift macro video, 9:16, 15 s, 6 quick cuts, slow smooth camera, shallow depth of field, soft cool light, grey metal workbench. The real-size desk lamp towers over tiny 2 cm workers; sizes never change.\nCREW: in EVERY shot two active crews of workers aged 20-50, men and women, mixed origins (light, olive, brown, dark skin), EACH crew itself mixed (never one crew of one group), the two crews working side by side; one acts, the other guides or steadies. ORANGE coveralls, WHITE hard hats. Tools are true-to-life scale models (a drill or hammer about a forearm long); heavy parts move with hoists or carts. Nobody frozen, constant natural movement.\nFollow the shot list literally, add nothing. Exactly one desk lamp in every shot, same orientation. Keys, buttons, markings exactly like the real object, never invented. New part shown before fitting. Initial damage repaired by the end.\n\n[0-2s] Macro on a switched-off articulated black desk lamp: its head droops past a fixed wooden block. Rack focus to the gap behind the washer on the loose metal tilt pivot; a worker points at the gap. Creak.\n[2-5s] A crew raises a padded screw jack under the lamp shade until the head is level while the second crew guides the rim by hand. Thread squeak.\n[5-8s] Close side angle: a worker seats an open-end wrench on the left hex bolt head and holds it still while a guide aligns the washer on the opposite side. Metallic tick.\n[8-10.5s] From the nut side, a worker turns a six-point socket on a ratchet clockwise in short strokes while the wrench holds the bolt; the washer seats flat. Distinct clicks.\n[10.5-12s] Both tools are removed and the jack is lowered: daylight shows between the pad and the shade, which stays up on its own. Crews wheel the jack away.\n[12-15s] Same angle as shot 1: a worker clicks the original switch, the bulb lights; a worker tilts the shade slightly with a guide line and releases it, the head holds. A warm pool of light on the wood block, both crews wave in the beam.\n\nSOUND: workshop ASMR, creaks, thread squeak, wrench ticks, ratchet clicks, switch click, soft warm bulb buzz at the end; quiet upbeat music, no copyrighted music.\nNEGATIVE: human hands, nothing entering from outside, full-size people, giant workers, size changes, invented or gibberish letters, symbols or buttons, overlay text, logos, watermark, weapons, gore, deformed or frozen figurines.",
+  "prompt_image_de_depart_uniquement_pour_B": "Photorealistic tilt-shift macro photograph, vertical 9:16, 1080x1920, shallow depth of field, soft cool workshop light, grey brushed-metal workbench with screw holes. The real-size desk lamp is shown in close-up and towers over tiny 2 cm workers (coin-on-edge height) who stand at its base and on it, each with a true-to-life scale tool (same proportions to the worker as in reality).\nThree to five workers aged 20 to 50, men and women of different origins (light, olive, brown and dark skin), all in ORANGE coveralls with reflective stripes and WHITE hard hats, caught mid-action in natural poses (walking, bending, pointing), none frozen like figurines.\n\nSCENE: Macro on a switched-off articulated black desk lamp: its head droops past a fixed wooden block. Rack focus to the gap behind the washer on the loose metal tilt pivot; a worker points at the gap.\n\nNEGATIVE: no human hands or fingers, no full-size people, no giant workers, no invented or gibberish letters, symbols or buttons (real layout only), no overlay text, no logos, no watermark, no deformed figures.",
+  "nos_attentes": [
+    "Un seul objet, la lampe de bureau articulée, reconnaissable dès la première image, identique du début à la fin (même orientation, même taille, même géométrie).",
+    "Le défaut est visible dès la première image : la tête qui retombe devant le bloc de bois, le jeu sous la rondelle du pivot.",
+    "6 plans dans l'ordre : défaut, relever la tête au vérin, clé plate sur le boulon, douille à cliquet sur l'écrou, outils retirés et tête qui tient seule, allumage et test.",
+    "Deux équipes d'ouvriers dans chaque plan, CHAQUE équipe mixte (hommes et femmes de 20 à 50 ans, origines variées). Jamais un plan avec un seul profil. Ouvriers jamais figés.",
+    "Outils réels, adaptés à la matière et au geste, à l'échelle réelle par rapport à l'ouvrier (marteau ou perceuse environ un avant-bras).",
+    "Aucune main humaine de taille réelle, aucun texte inventé, aucun bouton ou symbole inventé.",
+    "Pièces lourdes déplacées avec un engin (vérin, chariot, palan). La pièce neuve est montrée avant la pose.",
+    "Fin en 3 temps dans les 3 dernières secondes : on déclenche, l'objet répond (lampe allumée, tête qui tient), puis l'équipe réagit, bras levés, avec un plan identique au plan 1.",
+    "Son synchronisé : un bruit par contact, un son final net (clic, bourdonnement de l'ampoule)."
+  ],
+  "criteres_de_notation": {
+    "echelle": "chaque critère noté de 0 à 10 par vidéo",
+    "liste": [
+      "accroche_1re_seconde",
+      "objet_reconnaissable_des_la_1re_image",
+      "degat_visible_des_la_1re_image",
+      "respect_du_decoupage_6_plans_dans_l_ordre",
+      "outils_adaptes_a_la_matiere_et_au_geste",
+      "echelle_outil_ouvrier_realiste",
+      "equipe_mixte_20_50_ans_origines_variees_dans_chaque_plan",
+      "ouvriers_jamais_figes",
+      "absence_de_main_ou_doigt_humain",
+      "stabilite_de_l_objet_et_de_sa_taille",
+      "boutons_et_symboles_fideles_non_inventes",
+      "piece_neuve_montree_avant_la_pose",
+      "defaut_initial_repare_a_la_fin",
+      "fin_en_3_temps_objet_fonctionne_puis_reaction",
+      "son_synchronise_aux_gestes",
+      "qualite_visuelle_et_realisme_general"
+    ]
+  },
+  "consignes_generales": [
+    "Regarde chaque vidéo en entier, avec le son.",
+    "Décris ce que tu vois et entends réellement. N'invente rien. Si tu n'es pas sûr, écris « incertain » et explique pourquoi.",
+    "Découpe chaque vidéo en plans avec secondes de début et de fin, et compare chaque plan réel au plan demandé dans le prompt (conforme, partiel, absent).",
+    "Pour chaque critère, donne la note ET la preuve (seconde précise + ce qu'on voit).",
+    "Compte les ouvriers par plan et décris leur diversité apparente (genre, âge, teint) ; indique si c'est invérifiable.",
+    "Pour B, compare la première image de la vidéo avec le prompt image et dis ce que Kling a conservé ou perdu en animant.",
+    "Ne te contente pas d'être gentil : cherche activement les défauts (mains, objet qui change, outil démesuré, étapes absentes, fin manquante)."
+  ],
+  "analyse_demandee": [
+    "analyse_video_A : résumé, découpage en plans, conformité au prompt plan par plan, liste des défauts avec secondes, notes par critère, note globale /10.",
+    "analyse_video_B : même structure.",
+    "comparaison_A_B : tableau critère par critère avec les 2 notes et l'écart ; points forts et faibles de chaque méthode ; ce que l'image de départ a corrigé ; ce qu'elle a dégradé ou n'a pas corrigé.",
+    "verdict : quelle méthode adopter pour toutes les prochaines vidéos (texte seul, image de départ, ou image de départ + image de fin), avec le niveau de confiance et ce qu'il faudrait tester ensuite.",
+    "causes_probables : pourquoi la vidéo B n'a pas de fin et montre des mains, pourquoi la vidéo A montre d'abord une télécommande.",
+    "recommandations_prompt : réécris le prompt vidéo commun (anglais, 2 500 caractères maximum) pour corriger les défauts constatés, puis, si pertinent, le prompt de l'image de départ et un prompt d'image de fin (lampe allumée).",
+    "recommandations_workflow : réglages Kling image vers vidéo, durée allouée à chaque plan, usage d'une image de fin, nombre d'essais conseillé."
+  ],
+  "format_de_sortie": {
+    "analyse_video_A": {
+      "resume": "",
+      "plans": [
+        {
+          "debut_s": 0,
+          "fin_s": 2,
+          "ce_qui_est_vu": "",
+          "conformite_au_prompt": "conforme|partiel|absent",
+          "ecart": ""
+        }
+      ],
+      "nombre_d_ouvriers_par_plan": [],
+      "defauts": [
+        {
+          "seconde": 0,
+          "description": ""
+        }
+      ],
+      "notes": {
+        "accroche_1re_seconde": {
+          "note": 0,
+          "preuve": ""
+        },
+        "objet_reconnaissable_des_la_1re_image": {
+          "note": 0,
+          "preuve": ""
+        },
+        "degat_visible_des_la_1re_image": {
+          "note": 0,
+          "preuve": ""
+        },
+        "respect_du_decoupage_6_plans_dans_l_ordre": {
+          "note": 0,
+          "preuve": ""
+        },
+        "outils_adaptes_a_la_matiere_et_au_geste": {
+          "note": 0,
+          "preuve": ""
+        },
+        "echelle_outil_ouvrier_realiste": {
+          "note": 0,
+          "preuve": ""
+        },
+        "equipe_mixte_20_50_ans_origines_variees_dans_chaque_plan": {
+          "note": 0,
+          "preuve": ""
+        },
+        "ouvriers_jamais_figes": {
+          "note": 0,
+          "preuve": ""
+        },
+        "absence_de_main_ou_doigt_humain": {
+          "note": 0,
+          "preuve": ""
+        },
+        "stabilite_de_l_objet_et_de_sa_taille": {
+          "note": 0,
+          "preuve": ""
+        },
+        "boutons_et_symboles_fideles_non_inventes": {
+          "note": 0,
+          "preuve": ""
+        },
+        "piece_neuve_montree_avant_la_pose": {
+          "note": 0,
+          "preuve": ""
+        },
+        "defaut_initial_repare_a_la_fin": {
+          "note": 0,
+          "preuve": ""
+        },
+        "fin_en_3_temps_objet_fonctionne_puis_reaction": {
+          "note": 0,
+          "preuve": ""
+        },
+        "son_synchronise_aux_gestes": {
+          "note": 0,
+          "preuve": ""
+        },
+        "qualite_visuelle_et_realisme_general": {
+          "note": 0,
+          "preuve": ""
+        }
+      },
+      "note_globale_sur_10": 0
+    },
+    "analyse_video_B": "même structure que analyse_video_A",
+    "comparaison_A_B": {
+      "tableau": [
+        {
+          "critere": "",
+          "note_A": 0,
+          "note_B": 0,
+          "ecart": 0,
+          "commentaire": ""
+        }
+      ],
+      "total_A_sur_160": 0,
+      "total_B_sur_160": 0,
+      "ce_que_l_image_a_corrige": [],
+      "ce_que_l_image_n_a_pas_corrige_ou_a_degrade": []
+    },
+    "verdict": {
+      "methode_recommandee": "",
+      "confiance": "faible|moyenne|forte",
+      "justification": "",
+      "a_tester_ensuite": []
+    },
+    "causes_probables": {
+      "B_sans_fin_et_avec_mains": "",
+      "A_telecommande_au_debut": ""
+    },
+    "recommandations_prompt": {
+      "prompt_video_v3_en": "",
+      "prompt_image_depart_en": "",
+      "prompt_image_fin_en": "",
+      "nombre_de_caracteres_prompt_video": 0
+    },
+    "recommandations_workflow": [],
+    "incertitudes": []
+  }
+}
