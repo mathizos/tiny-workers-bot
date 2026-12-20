@@ -1,0 +1,498 @@
+{
+  "analyse_video_A": {
+    "resume": "Six plans et un allumage, mais une ouverture ambiguë et une intervention sur le support.",
+    "plans": [
+      {
+        "plan": 1,
+        "debut_s": 0,
+        "fin_s": 1.967,
+        "ce_qui_est_vu": "Deux ouvriers sous un boîtier noir incliné contre le bloc. Fond musical léger.",
+        "conformite_au_prompt": "absent",
+        "ecart": "Silhouette de télécommande, pas de pivot ni de chute."
+      },
+      {
+        "plan": 2,
+        "debut_s": 1.967,
+        "fin_s": 4.967,
+        "ce_qui_est_vu": "Deux ouvriers guident le dessous de la tête qui descend vers un support fileté puis remonte. Grincement et chocs.",
+        "conformite_au_prompt": "partiel",
+        "ecart": "Aucune manivelle actionnée, patin incertain."
+      },
+      {
+        "plan": 3,
+        "debut_s": 4.967,
+        "fin_s": 7.933,
+        "ce_qui_est_vu": "Clé plate verticale à gauche, outil tubulaire sur le haut du support à droite. Tics métalliques.",
+        "conformite_au_prompt": "partiel",
+        "ecart": "La clé ne bloque aucune tête hexagonale au pivot de lampe."
+      },
+      {
+        "plan": 4,
+        "debut_s": 7.933,
+        "fin_s": 10.633,
+        "ce_qui_est_vu": "Une tige entre dans un bloc métallique sur socle rond. Raclements, puis retrait.",
+        "conformite_au_prompt": "absent",
+        "ecart": "Aucune liaison visible avec la lampe. Douille six pans et serrage simultané incertains."
+      },
+      {
+        "plan": 5,
+        "debut_s": 10.633,
+        "fin_s": 12.933,
+        "ce_qui_est_vu": "Le socle est évacué sous la tête suspendue. Bruit de roulement.",
+        "conformite_au_prompt": "partiel",
+        "ecart": "Espace visible, mais pas de descente continue du vérin ni de roulettes identifiables."
+      },
+      {
+        "plan": 6,
+        "debut_s": 12.933,
+        "fin_s": 15.033,
+        "ce_qui_est_vu": "Un ouvrier près de la charnière, quatre au sol. Clic puis lumière chaude sur le bois.",
+        "conformite_au_prompt": "partiel",
+        "ecart": "Bras déjà levés avant la lumière. Pas de ligne de guidage, cadrage différent."
+      }
+    ],
+    "nombre_d_ouvriers_par_plan": [
+      {
+        "plan": 1,
+        "observations": "2, teints peu lisibles",
+        "diversite": "Genre, âge et origines invérifiables. Le teint dépend de la lumière."
+      },
+      {
+        "plan": 2,
+        "observations": "2, tailles inégales",
+        "diversite": "Genre, âge et origines invérifiables. Le teint dépend de la lumière."
+      },
+      {
+        "plan": 3,
+        "observations": "3 dont un nettement plus grand, teints apparemment différents",
+        "diversite": "Genre, âge et origines invérifiables. Le teint dépend de la lumière."
+      },
+      {
+        "plan": 4,
+        "observations": "1 corps partiel et un bras orange opposé, probablement 2",
+        "diversite": "Genre, âge et origines invérifiables. Le teint dépend de la lumière."
+      },
+      {
+        "plan": 5,
+        "observations": "2 puis 0 dans le cadre",
+        "diversite": "Genre, âge et origines invérifiables. Le teint dépend de la lumière."
+      },
+      {
+        "plan": 6,
+        "observations": "5 dont deux binômes au sol",
+        "diversite": "Genre, âge et origines invérifiables. Le teint dépend de la lumière."
+      }
+    ],
+    "defauts": [
+      {
+        "seconde": 0,
+        "description": "Silhouette de télécommande, pas de pivot ni de chute."
+      },
+      {
+        "seconde": 1.967,
+        "description": "Aucune manivelle actionnée, patin incertain."
+      },
+      {
+        "seconde": 4.967,
+        "description": "La clé ne bloque aucune tête hexagonale au pivot de lampe."
+      },
+      {
+        "seconde": 7.933,
+        "description": "Aucune liaison visible avec la lampe. Douille six pans et serrage simultané incertains."
+      },
+      {
+        "seconde": 10.633,
+        "description": "Espace visible, mais pas de descente continue du vérin ni de roulettes identifiables."
+      },
+      {
+        "seconde": 12.933,
+        "description": "Bras déjà levés avant la lumière. Pas de ligne de guidage, cadrage différent."
+      }
+    ],
+    "notes": {
+      "accroche_1re_seconde": {
+        "note": 4,
+        "preuve": "0,000 s. L’écart de taille attire mais l’objet est ambigu."
+      },
+      "objet_reconnaissable_des_la_1re_image": {
+        "note": 2,
+        "preuve": "0,000 s. Rangée de touches en oblique, aucun bras visible."
+      },
+      "degat_visible_des_la_1re_image": {
+        "note": 2,
+        "preuve": "0,500 s. Objet appuyé sur le bois, pas de jeu identifiable."
+      },
+      "respect_du_decoupage_6_plans_dans_l_ordre": {
+        "note": 8,
+        "preuve": "1,967, 4,967, 7,933, 10,633 et 12,933 s. Six plans dans l’ordre général, dernier plan retardé de 0,933 s."
+      },
+      "outils_adaptes_a_la_matiere_et_au_geste": {
+        "note": 4,
+        "preuve": "6,400 s. La clé plate reste à gauche tandis que l’autre outil agit sous la tête, sur le support."
+      },
+      "echelle_outil_ouvrier_realiste": {
+        "note": 2,
+        "preuve": "6,400 s. Clé plate plus haute que son porteur."
+      },
+      "equipe_mixte_20_50_ans_origines_variees_dans_chaque_plan": {
+        "note": 3,
+        "preuve": "0,000 s. Deux ouvriers seulement. À 13,000 s deux binômes deviennent visibles."
+      },
+      "ouvriers_jamais_figes": {
+        "note": 6,
+        "preuve": "6,500–7,500 s. Le personnage central reste presque immobile. À 11,500 s les porteurs sortent."
+      },
+      "absence_de_main_ou_doigt_humain": {
+        "note": 10,
+        "preuve": "9,233 s. La main isolée de gauche est reliée à une manche orange. Aucune intrusion grandeur nature certaine."
+      },
+      "stabilite_de_l_objet_et_de_sa_taille": {
+        "note": 3,
+        "preuve": "0,000 puis 13,000 s. Boîtier à touches puis tête ovale éclairante. À 8,500 s la lampe est hors champ."
+      },
+      "boutons_et_symboles_fideles_non_inventes": {
+        "note": 2,
+        "preuve": "0,000 s. Marquages blancs déformés sur plusieurs touches, fonction incertaine."
+      },
+      "piece_neuve_montree_avant_la_pose": {
+        "note": 5,
+        "preuve": "5,500 s. Outil rapporté, aucune pièce neuve identifiable. Critère neutre."
+      },
+      "defaut_initial_repare_a_la_fin": {
+        "note": 5,
+        "preuve": "11,500 s. Tête sans support, mais pivot haut jamais montré resserré."
+      },
+      "fin_en_3_temps_objet_fonctionne_puis_reaction": {
+        "note": 6,
+        "preuve": "13,633 s. Des bras sont déjà levés. À 14,133 s la lumière apparaît et reste visible 0,900 s."
+      },
+      "son_synchronise_aux_gestes": {
+        "note": 7,
+        "preuve": "13,808 s. Fort transitoire de clic environ 0,325 s avant la lumière. Bourdonnement final incertain."
+      },
+      "qualite_visuelle_et_realisme_general": {
+        "note": 7,
+        "preuve": "14,500 s. Reflet chaud crédible sur le métal et le bois, malgré les ruptures d’échelle à 6,400 s."
+      }
+    },
+    "note_globale_sur_10": 4.75
+  },
+  "analyse_video_B": {
+    "resume": "Meilleure identification, mais quatre plans et aucun test. Le montage suit le pivot du pied.",
+    "plans": [
+      {
+        "plan": 1,
+        "debut_s": 0,
+        "fin_s": 2.967,
+        "ce_qui_est_vu": "Lampe articulée entière éteinte. Un ouvrier désigne le pivot bas, un autre marche, le troisième travaille près du pied. Petits pas et chocs.",
+        "conformite_au_prompt": "partiel",
+        "ecart": "La tête reste au-dessus du bloc. Rondelle au sol, aucun jeu lisible au pivot haut."
+      },
+      {
+        "plan": 2,
+        "debut_s": 2.967,
+        "fin_s": 7.233,
+        "ce_qui_est_vu": "Des ouvriers soutiennent un anneau noir sur une tige filetée. Gros claquements puis frottements.",
+        "conformite_au_prompt": "partiel",
+        "ecart": "Le plateau descend dans le cadre. Aucun contact suivi avec la tête ni relevage démontré."
+      },
+      {
+        "plan": 3,
+        "debut_s": 7.233,
+        "fin_s": 11.633,
+        "ce_qui_est_vu": "Une clé mixte arrive par sa fourche sur une articulation à ressort près du pied. Le collègue touche une pièce ronde. Tics métalliques.",
+        "conformite_au_prompt": "partiel",
+        "ecart": "Mauvais pivot. Tête hexagonale et alignement de la rondelle incertains."
+      },
+      {
+        "plan": 4,
+        "debut_s": 11.633,
+        "fin_s": 15.033,
+        "ce_qui_est_vu": "Une grande clé à tête ronde oscille sur un axe fileté près du socle. Frottements répétés.",
+        "conformite_au_prompt": "partiel",
+        "ecart": "Douille six pans et contre-clé invisibles. Aucun retrait ni test avant la dernière image."
+      }
+    ],
+    "nombre_d_ouvriers_par_plan": [
+      {
+        "plan": 1,
+        "observations": "3, teints difficiles à distinguer",
+        "diversite": "Genre, âge et origines invérifiables. Le teint dépend de la lumière."
+      },
+      {
+        "plan": 2,
+        "observations": "3 clairement visibles, éventuel quatrième masqué, teints clairs et foncés",
+        "diversite": "Genre, âge et origines invérifiables. Le teint dépend de la lumière."
+      },
+      {
+        "plan": 3,
+        "observations": "2, un teint clair et un foncé",
+        "diversite": "Genre, âge et origines invérifiables. Le teint dépend de la lumière."
+      },
+      {
+        "plan": 4,
+        "observations": "1 au pivot et un second partiellement cadré par intermittence, teints contrastés",
+        "diversite": "Genre, âge et origines invérifiables. Le teint dépend de la lumière."
+      }
+    ],
+    "defauts": [
+      {
+        "seconde": 0,
+        "description": "La tête reste au-dessus du bloc. Rondelle au sol, aucun jeu lisible au pivot haut."
+      },
+      {
+        "seconde": 2.967,
+        "description": "Le plateau descend dans le cadre. Aucun contact suivi avec la tête ni relevage démontré."
+      },
+      {
+        "seconde": 7.233,
+        "description": "Mauvais pivot. Tête hexagonale et alignement de la rondelle incertains."
+      },
+      {
+        "seconde": 11.633,
+        "description": "Douille six pans et contre-clé invisibles. Aucun retrait ni test avant la dernière image."
+      }
+    ],
+    "notes": {
+      "accroche_1re_seconde": {
+        "note": 8,
+        "preuve": "0,000 s. Silhouette et ouvriers immédiatement compréhensibles."
+      },
+      "objet_reconnaissable_des_la_1re_image": {
+        "note": 10,
+        "preuve": "0,000 s. Socle, bras à ressorts, câble et abat-jour visibles ensemble."
+      },
+      "degat_visible_des_la_1re_image": {
+        "note": 2,
+        "preuve": "0,000–2,933 s. Pas de chute lisible. Le geste désigne le bas du bras."
+      },
+      "respect_du_decoupage_6_plans_dans_l_ordre": {
+        "note": 4,
+        "preuve": "2,967, 7,233 et 11,633 s. Quatre plans. Les étapes 5 et 6 manquent."
+      },
+      "outils_adaptes_a_la_matiere_et_au_geste": {
+        "note": 6,
+        "preuve": "9,233 s. Fourche amenée sur le pivot inférieur. À 12,000 s une clé agit sur un axe, prise six pans incertaine."
+      },
+      "echelle_outil_ouvrier_realiste": {
+        "note": 4,
+        "preuve": "9,233 s. Clé manipulable à deux mains. À 12,000 s le manche sort du cadre."
+      },
+      "equipe_mixte_20_50_ans_origines_variees_dans_chaque_plan": {
+        "note": 4,
+        "preuve": "9,233 s. Deux personnes de teints différents. Deux équipes mixtes non démontrées."
+      },
+      "ouvriers_jamais_figes": {
+        "note": 5,
+        "preuve": "4,000–6,500 s. Les bras restent presque dans la même position. Le marcheur de 0,500 s est animé."
+      },
+      "absence_de_main_ou_doigt_humain": {
+        "note": 8,
+        "preuve": "11,667 et 13,300 s. Grosses mains floues reliées aux manches orange et à un porteur casqué. Taille humaine incertaine."
+      },
+      "stabilite_de_l_objet_et_de_sa_taille": {
+        "note": 6,
+        "preuve": "0,000 et 9,233 s. Ressorts reconnaissables. À 12,000 s l’axe dépasse fortement et la tête est hors champ."
+      },
+      "boutons_et_symboles_fideles_non_inventes": {
+        "note": 7,
+        "preuve": "0,000 s. Aucun clavier parasite. À 15,000 s aucun interrupteur identifiable pour vérifier sa fidélité."
+      },
+      "piece_neuve_montree_avant_la_pose": {
+        "note": 5,
+        "preuve": "0,000 s. Rondelle libre au sol, impossible de la suivre jusqu’à 9,233 s. Critère neutre."
+      },
+      "defaut_initial_repare_a_la_fin": {
+        "note": 1,
+        "preuve": "15,000 s. Le serrage continue, tenue autonome invérifiable."
+      },
+      "fin_en_3_temps_objet_fonctionne_puis_reaction": {
+        "note": 0,
+        "preuve": "12,000–15,000 s. Aucun déclenchement, faisceau ni réaction finale."
+      },
+      "son_synchronise_aux_gestes": {
+        "note": 6,
+        "preuve": "3,000 s. Chocs rythmés. À 12,500 s le va-et-vient produit un frottement, sans clics de cliquet distincts."
+      },
+      "qualite_visuelle_et_realisme_general": {
+        "note": 8,
+        "preuve": "0,000 s. Métal, ressorts et profondeur convaincants. À 13,300 s les mains floues occultent le geste."
+      }
+    },
+    "note_globale_sur_10": 5.25,
+    "plans_demandes_absents": [
+      {
+        "plan": 5,
+        "intervalle_s": [
+          10.5,
+          12
+        ],
+        "conformite_au_prompt": "absent",
+        "ecart": "La clé est encore en place."
+      },
+      {
+        "plan": 6,
+        "intervalle_s": [
+          12,
+          15
+        ],
+        "conformite_au_prompt": "absent",
+        "ecart": "La clé est toujours en mouvement."
+      }
+    ],
+    "image_de_depart": "À 0 s, trois ouvriers orange à casques blancs, établi gris percé, lumière froide, lampe noire et bois conformes. La rondelle est au sol et le geste vise le pied. Le mouvement de marche est conservé jusqu’à la première coupe. À 2,967 s la tête et le bloc sortent du cadre. La photo source manque pour attribuer ces différences à Kling."
+  },
+  "comparaison_A_B": {
+    "tableau": [
+      {
+        "critere": "accroche_1re_seconde",
+        "note_A": 4,
+        "note_B": 8,
+        "ecart": 4,
+        "commentaire": "B situe le sujet."
+      },
+      {
+        "critere": "objet_reconnaissable_des_la_1re_image",
+        "note_A": 2,
+        "note_B": 10,
+        "ecart": 8,
+        "commentaire": "B montre la lampe entière."
+      },
+      {
+        "critere": "degat_visible_des_la_1re_image",
+        "note_A": 2,
+        "note_B": 2,
+        "ecart": 0,
+        "commentaire": "Jeu invisible dans les deux."
+      },
+      {
+        "critere": "respect_du_decoupage_6_plans_dans_l_ordre",
+        "note_A": 8,
+        "note_B": 4,
+        "ecart": -4,
+        "commentaire": "A respecte mieux le rythme."
+      },
+      {
+        "critere": "outils_adaptes_a_la_matiere_et_au_geste",
+        "note_A": 4,
+        "note_B": 6,
+        "ecart": 2,
+        "commentaire": "B rejoint une articulation, trop basse."
+      },
+      {
+        "critere": "echelle_outil_ouvrier_realiste",
+        "note_A": 2,
+        "note_B": 4,
+        "ecart": 2,
+        "commentaire": "A présente la plus forte disproportion."
+      },
+      {
+        "critere": "equipe_mixte_20_50_ans_origines_variees_dans_chaque_plan",
+        "note_A": 3,
+        "note_B": 4,
+        "ecart": 1,
+        "commentaire": "Deux équipes mixtes non vérifiables."
+      },
+      {
+        "critere": "ouvriers_jamais_figes",
+        "note_A": 6,
+        "note_B": 5,
+        "ecart": -1,
+        "commentaire": "A varie davantage les gestes."
+      },
+      {
+        "critere": "absence_de_main_ou_doigt_humain",
+        "note_A": 10,
+        "note_B": 8,
+        "ecart": -2,
+        "commentaire": "B crée une ambiguïté d’échelle."
+      },
+      {
+        "critere": "stabilite_de_l_objet_et_de_sa_taille",
+        "note_A": 3,
+        "note_B": 6,
+        "ecart": 3,
+        "commentaire": "B conserve le bras à ressorts."
+      },
+      {
+        "critere": "boutons_et_symboles_fideles_non_inventes",
+        "note_A": 2,
+        "note_B": 7,
+        "ecart": 5,
+        "commentaire": "B évite les touches parasites."
+      },
+      {
+        "critere": "piece_neuve_montree_avant_la_pose",
+        "note_A": 5,
+        "note_B": 5,
+        "ecart": 0,
+        "commentaire": "Aucun remplacement prescrit."
+      },
+      {
+        "critere": "defaut_initial_repare_a_la_fin",
+        "note_A": 5,
+        "note_B": 1,
+        "ecart": -4,
+        "commentaire": "A montre une tenue apparente."
+      },
+      {
+        "critere": "fin_en_3_temps_objet_fonctionne_puis_reaction",
+        "note_A": 6,
+        "note_B": 0,
+        "ecart": -6,
+        "commentaire": "A seule s’allume."
+      },
+      {
+        "critere": "son_synchronise_aux_gestes",
+        "note_A": 7,
+        "note_B": 6,
+        "ecart": -1,
+        "commentaire": "A possède un clic final décalé."
+      },
+      {
+        "critere": "qualite_visuelle_et_realisme_general",
+        "note_A": 7,
+        "note_B": 8,
+        "ecart": 1,
+        "commentaire": "B offre la meilleure ouverture."
+      }
+    ],
+    "total_A_sur_160": 76,
+    "total_B_sur_160": 84,
+    "ce_que_l_image_a_corrige": [
+      "Sur cette paire, identification de la lampe et disparition du clavier parasite."
+    ],
+    "ce_que_l_image_n_a_pas_corrige_ou_a_degrade": [
+      "Défaut invisible, mauvaise articulation, outils disproportionnés, seulement quatre plans et absence de fin dans B."
+    ]
+  },
+  "verdict": {
+    "methode_recommandee": "Image de départ et image de fin dérivée du même cadre, avec validation séparée des six plans. Aucun rendu publiable tel quel.",
+    "confiance": "moyenne",
+    "justification": "B gagne 8 points mais perd le test final. Un rendu par méthode ne mesure pas la variabilité.",
+    "a_tester_ensuite": [
+      "Comparer trois variantes du même prompt V3, texte seul, départ seul et départ avec fin. Cinq essais par variante. Mesurer le taux de réussite et la dispersion."
+    ]
+  },
+  "causes_probables": {
+    "B_sans_fin_et_avec_mains": "Le quatrième plan commence à 11,633 s au lieu de 8 s. Le dernier gros plan exclut l’opérateur et amplifie les mains. La commande de guidage manuel peut accentuer ce cadrage.",
+    "A_telecommande_au_debut": "Le cadrage macro et les mentions de touches et de marquages ont pu favoriser un boîtier à boutons. Identité de télécommande incertaine."
+  },
+  "recommandations_prompt": {
+    "prompt_video_v3_en": "Vertical 9:16, 15 seconds, exactly six shots and five hard cuts. Photoreal macro, cool soft light, grey perforated steel bench. ONE black spring-arm desk lamp throughout. Round base left, domed shade right over a fixed oak block. Lock geometry and screen direction. Only the upper hinge between shade and arm needs tightening. Existing through-bolt, flat washer and hex nut. No replacement parts. Keep lower pivots untouched.\nEvery shot shows two active pairs of 2 cm adults, each a woman and a man aged 20-50 with varied backgrounds and skin tones. Orange coveralls, white hard hats. One pair operates, one guides. Show whole operators on stable platforms, sleeves connected to wrists, tools entirely in frame, handles one worker forearm long. No offscreen operators, oversized hands, floating tools, lettering, logos or extra controls. Keep contact sharp.\n0-2s Side view. Lamp OFF. The shade slips downward past the top edge of the oak block. A guide points to the visible gap behind the washer at the shade hinge. Creak.\n2-5s Keep shade and hinge visible. Two workers turn a screw jack crank. Its padded saddle rises under the rim and lifts it level. Guides steady the rim. Thread squeak.\n5-8s At that same upper hinge, one pair seats an open-end wrench on the far hex bolt head and holds it. Near pair centers the existing washer under the nut. Metallic tick.\n8-10.5s Near side. A six-point socket fits over the nut. Two short clockwise ratchet strokes while the far wrench stays fixed. Washer gap closes. Two clicks.\n10.5-12s Both tools clear. Lower the jack. Hold a visible air gap below the rim. The shade stays level.\n12-15s Match the opening view. At 12.3s a worker presses the single plain base rocker. Click and warm light on oak. A guide gives the rim a small tilt with a cord and releases it. Cord hangs slack, shade holds. Only then both pairs wave. End lit and steady. Soft hum, quiet upbeat instrumental beneath close workshop sounds.",
+    "prompt_image_depart_en": "Vertical 9:16 photoreal macro. A single black spring-arm desk lamp, base left, drooping unlit domed shade right, rim below the top edge of a fixed oak block. Visible gap beneath the washer on the upper shade hinge. One plain rocker on the base. Cool light on grey drilled steel. Two active pairs of 2 cm workers, each a woman and a man aged 20-50 with varied skin tones, orange coveralls and white hard hats. One points to the upper washer from a platform, guides prepare a lowered padded jack. Entire bodies visible. No text, logos or external hands.",
+    "prompt_image_fin_en": "Edit the approved start image. Keep identical camera, scale, lamp, springs, base, rocker, oak block and four workers. Rotate only the shade at its upper hinge until level. Washer flush, jack withdrawn, no support touching the rim. Switch on. Warm light pools on oak. Both pairs wave below the beam. No text, logos or external hands.",
+    "nombre_de_caracteres_prompt_video": 1950
+  },
+  "recommandations_workflow": [
+    "Kling 3.0, vertical 9:16, 15 s, son actif. Répartir 2, 3, 3, 2,5, 1,5 et 3 s au montage.",
+    "Si les deux images et le découpage ne se combinent pas dans le mode choisi, produire les plans séparément et recouper. Valider la fin en premier.",
+    "Éliminer tout rendu sans défaut lisible, sans serrage au pivot haut, sans dégagement du support ou sans allumage avant réaction.",
+    "Documentation https://higgsfield.ai/kling"
+  ],
+  "incertitudes": [
+    "451 vignettes par vidéo à 30 i/s, agrandissements ciblés, pistes audio écoutées en entier séparément. Les bornes de fin sont exclusives.",
+    "Le TXT correspond au prompt du JSON. Paramètres et image source non joints.",
+    "Écart B moins A. Note globale égale au total divisé par 16. Pièce neuve neutralisée à 5 pour chaque version, aucun remplacement prévu. La note de mixité mesure la visibilité des équipes, pas les origines."
+  ]
+}
