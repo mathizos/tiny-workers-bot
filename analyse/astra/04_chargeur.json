@@ -1,0 +1,333 @@
+{
+  "analyses": [
+    {
+      "acces": "Piste sonore écoutée en entier. Images fixes horodatées sur toute la durée, généralement deux par seconde et plus rapprochées à la fin. Pas de visionnage continu synchronisé.",
+      "identite": {
+        "nom_de_la_video": "video_concurrent_4",
+        "fichier": "RPReplay_Final1797724023.mp4",
+        "compte": "@miniworld2812",
+        "objet": "Bloc d’alimentation externe probable. La prise secteur, le câble et la carte à bobine cuivrée orientent vers un chargeur. Aucune cellule de batterie identifiable. Usage pour ordinateur portable incertain.",
+        "type": "Réparation électronique et restauration esthétique",
+        "durée_totale_s": 12.395,
+        "nombre_de_plans": 4
+      },
+      "chronometrage": "Temps depuis le début du fichier. Grille Instagram silencieuse jusqu’à environ 2,35 s, exclue des quatre plans. Coupes estimées à environ 0,25 s près. Les repères des gestes indiquent les fenêtres observées.",
+      "tableau_outil_matiere_geste": [
+        {
+          "plan": 1,
+          "repères_s": "3,5–5",
+          "outil": "Mini-grue et sangles",
+          "matière": "Couvercle noir, plastique incertain",
+          "geste": "Soulever le couvercle après la découpe",
+          "est-ce adapté ?": "oui",
+          "justification": "Le levage rend la séparation visible.",
+          "échelle": "Grue plausible à cette échelle, appui sur la pièce à lever peu convaincant."
+        },
+        {
+          "plan": 1,
+          "repères_s": "4–4,5",
+          "outil": "Scie à disque circulaire, modèle incertain",
+          "matière": "Coque noire, composition incertaine",
+          "geste": "Attaquer le dessus près du coin fissuré",
+          "est-ce adapté ?": "incertain",
+          "justification": "Le disque est visible. La profondeur de coupe et le dégagement sous la coque restent inconnus. La gerbe d’étincelles cadre mal avec du plastique seul.",
+          "échelle": "Non, disque très grand pour un outil portatif."
+        },
+        {
+          "plan": 1,
+          "repères_s": "4–4,5",
+          "outil": "Outils bleus portatifs, type incertain",
+          "matière": "Joint latéral",
+          "geste": "Intervenir sur le joint à droite, geste exact incertain",
+          "est-ce adapté ?": "incertain",
+          "justification": "Les embouts sont masqués. Impossible de confirmer une deuxième scie.",
+          "échelle": "Incertain, prise en main peu visible."
+        },
+        {
+          "plan": 2,
+          "repères_s": "5,5–6,5",
+          "outil": "Crochet de grue",
+          "matière": "Cylindre noir endommagé, condensateur probable",
+          "geste": "Extraire le cylindre couché",
+          "est-ce adapté ?": "incertain",
+          "justification": "Le composant disparaît après le levage. La libération de ses connexions reste invisible.",
+          "échelle": "Crochet imposant pour la carte."
+        },
+        {
+          "plan": 2,
+          "repères_s": "5,5–7,5",
+          "outil": "Fers à souder à manche bleu et fils fins",
+          "matière": "Carte électronique, alliage du fil incertain",
+          "geste": "Approcher les pointes et les fils de la zone centrale",
+          "est-ce adapté ?": "oui",
+          "justification": "Le fer convient au brasage électronique. Le point de contact reste masqué et les étincelles évoquent une soudure à l’arc. Étain incertain.",
+          "échelle": "Non, les deux fers dépassent largement la taille des ouvriers."
+        },
+        {
+          "plan": 3,
+          "repères_s": "8–8,5",
+          "outil": "Visseuses probables, embouts incertains",
+          "matière": "Fixations du boîtier",
+          "geste": "Intervenir sur la face avant, sens de rotation incertain",
+          "est-ce adapté ?": "incertain",
+          "justification": "Aucun serrage complet visible. Les grosses têtes hexagonales disparaissent.",
+          "échelle": "Incertain, embouts peu lisibles."
+        },
+        {
+          "plan": 3,
+          "repères_s": "8,5–10,5",
+          "outil": "Ponceuses à plateau rond, mouvement orbital incertain",
+          "matière": "Dessus du boîtier",
+          "geste": "Déplacer les plateaux à plat",
+          "est-ce adapté ?": "incertain",
+          "justification": "Le geste évoque un surfaçage. Abrasif et matière inconnus.",
+          "échelle": "Non, les plateaux approchent la hauteur d’un ouvrier."
+        },
+        {
+          "plan": 3,
+          "repères_s": "8,5–10",
+          "outil": "Spatules",
+          "matière": "Produit gris, mastic incertain",
+          "geste": "Étaler le produit sur l’angle avant",
+          "est-ce adapté ?": "oui",
+          "justification": "Une lame plate convient pour combler et lisser un défaut local.",
+          "échelle": "Incertain, lames partiellement cachées."
+        },
+        {
+          "plan": 3,
+          "repères_s": "8,5–10,5",
+          "outil": "Pistolet à godet supérieur, aérographe incertain",
+          "matière": "Revêtement pulvérisé, peinture incertaine",
+          "geste": "Diriger un brouillard depuis la droite vers la coque",
+          "est-ce adapté ?": "incertain",
+          "justification": "La pulvérisation est lisible mais le ponçage simultané risque de déposer de la poussière sur la finition.",
+          "échelle": "Incertain, outil partiellement hors champ."
+        },
+        {
+          "plan": 4,
+          "repères_s": "11,028–12,395",
+          "outil": "Voyant vert intégré",
+          "matière": "Boîtier fermé",
+          "geste": "Le voyant passe de l’état éteint à l’état allumé",
+          "est-ce adapté ?": "oui",
+          "justification": "Bon indicateur visuel de mise sous tension. Aucune charge d’ordinateur démontrée.",
+          "échelle": "Sans objet."
+        }
+      ],
+      "accroche_0_a_2_secondes": {
+        "ce_qu_on_voit": "Le fichier commence sur la grille Instagram. Dans la première seconde du Reel, le coin fendu et les fils de couleur apparents près de la prise sont visibles avant l’arrivée de l’équipe.",
+        "le_probleme_est_visible_des_la_1ere_image": "Oui pour le Reel, non pour la capture.",
+        "elements_qui_donnent_envie_de_rester": [
+          "Le câble abîmé au premier plan permet de comprendre la panne supposée sans texte.",
+          "La petite équipe arrive devant un bloc énorme à son échelle."
+        ]
+      },
+      "plans": [
+        {
+          "plan": 1,
+          "debut_s": 2.35,
+          "fin_s": 5.25,
+          "action_des_ouvriers": "Les premiers ouvriers arrivent avec du matériel. Un ouvrier tient une feuille blanche devant le bloc. À gauche un disque attaque la coque, à droite une équipe travaille au joint. La grue jaune soulève le dessus.",
+          "outils": [
+            {
+              "nom_precis": "Mini-grue et sangles",
+              "materiau_travaille": "Couvercle noir, plastique incertain",
+              "outil_adapte_au_materiau": "oui",
+              "taille_outil_par_rapport_a_l_ouvrier": "Grue plausible à cette échelle, appui sur la pièce à lever peu convaincant."
+            },
+            {
+              "nom_precis": "Scie à disque circulaire, modèle incertain",
+              "materiau_travaille": "Coque noire, composition incertaine",
+              "outil_adapte_au_materiau": "incertain",
+              "taille_outil_par_rapport_a_l_ouvrier": "Non, disque très grand pour un outil portatif."
+            },
+            {
+              "nom_precis": "Outils bleus portatifs, type incertain",
+              "materiau_travaille": "Joint latéral",
+              "outil_adapte_au_materiau": "incertain",
+              "taille_outil_par_rapport_a_l_ouvrier": "Incertain, prise en main peu visible."
+            }
+          ],
+          "materiaux_utilises": [
+            "Couvercle noir, plastique incertain",
+            "Coque noire, composition incertaine",
+            "Joint latéral"
+          ],
+          "mouvement_de_camera": "Vue oblique en plongée, bloc en diagonale, câble au premier plan.",
+          "echelle_et_profondeur_de_champ": "Ouvriers miniatures, netteté concentrée sur la zone d’action, arrière-plan moins net.",
+          "lumiere_et_decor": "Établi en bois brun marqué, éclairage chaud et reflets sur le noir.",
+          "nombre_d_ouvriers_visibles": "Environ 10 à 12 au pic",
+          "ouvriers_toujours_en_mouvement": "incertain, les images espacées permettent de suivre les groupes mais pas chaque figurant en continu.",
+          "diversite_de_l_equipe": "Tenues orange et casques jaunes dominants. Âges, genres et carnations difficiles à distinguer à cette échelle.",
+          "son": "Pas rapides, clics, bruit de coupe puis claquement sur fond instrumental.",
+          "defauts_ou_incoherences": [
+            "La grue semble reposer sur le couvercle qu’elle soulève.",
+            "Le câble abîmé reste au premier plan sans intervention lisible."
+          ]
+        },
+        {
+          "plan": 2,
+          "debut_s": 5.25,
+          "fin_s": 7.75,
+          "action_des_ouvriers": "Une équipe entoure le cylindre noir couché. Le crochet le soulève. Deux ouvriers portent des masques sombres. Les fers convergent au centre de la carte. Fumée puis flash blanc vers 7 s et étincelles vers 7,5 s.",
+          "outils": [
+            {
+              "nom_precis": "Crochet de grue",
+              "materiau_travaille": "Cylindre noir endommagé, condensateur probable",
+              "outil_adapte_au_materiau": "incertain",
+              "taille_outil_par_rapport_a_l_ouvrier": "Crochet imposant pour la carte."
+            },
+            {
+              "nom_precis": "Fers à souder à manche bleu et fils fins",
+              "materiau_travaille": "Carte électronique, alliage du fil incertain",
+              "outil_adapte_au_materiau": "oui",
+              "taille_outil_par_rapport_a_l_ouvrier": "Non, les deux fers dépassent largement la taille des ouvriers."
+            }
+          ],
+          "materiaux_utilises": [
+            "Cylindre noir endommagé, condensateur probable",
+            "Carte électronique, alliage du fil incertain"
+          ],
+          "mouvement_de_camera": "Très gros plan sur la carte verte. Bobine cuivrée, bloc jaune et cylindres noirs donnent du relief.",
+          "echelle_et_profondeur_de_champ": "Ouvriers miniatures, netteté concentrée sur la zone d’action, arrière-plan moins net.",
+          "lumiere_et_decor": "Reflets sur le cuivre, éclair bref au centre de la carte.",
+          "nombre_d_ouvriers_visibles": "Au moins 4",
+          "ouvriers_toujours_en_mouvement": "incertain, les images espacées permettent de suivre les groupes mais pas chaque figurant en continu.",
+          "diversite_de_l_equipe": "Tenues orange et casques jaunes dominants. Âges, genres et carnations difficiles à distinguer à cette échelle.",
+          "son": "Grésillements et souffle bref sur la musique, claquement marqué vers 7,8 s à la transition.",
+          "defauts_ou_incoherences": [
+            "Aucun composant neuf identique clairement suivi jusqu’à sa pose.",
+            "Le flash masque le résultat du brasage."
+          ]
+        },
+        {
+          "plan": 3,
+          "debut_s": 7.75,
+          "fin_s": 10.75,
+          "action_des_ouvriers": "La coque est déjà fermée. Des ouvriers interviennent à l’avant, deux plateaux puis un seul parcourent le dessus. Deux spatules travaillent l’angle gris pendant qu’un brouillard arrive de droite.",
+          "outils": [
+            {
+              "nom_precis": "Visseuses probables, embouts incertains",
+              "materiau_travaille": "Fixations du boîtier",
+              "outil_adapte_au_materiau": "incertain",
+              "taille_outil_par_rapport_a_l_ouvrier": "Incertain, embouts peu lisibles."
+            },
+            {
+              "nom_precis": "Ponceuses à plateau rond, mouvement orbital incertain",
+              "materiau_travaille": "Dessus du boîtier",
+              "outil_adapte_au_materiau": "incertain",
+              "taille_outil_par_rapport_a_l_ouvrier": "Non, les plateaux approchent la hauteur d’un ouvrier."
+            },
+            {
+              "nom_precis": "Spatules",
+              "materiau_travaille": "Produit gris, mastic incertain",
+              "outil_adapte_au_materiau": "oui",
+              "taille_outil_par_rapport_a_l_ouvrier": "Incertain, lames partiellement cachées."
+            },
+            {
+              "nom_precis": "Pistolet à godet supérieur, aérographe incertain",
+              "materiau_travaille": "Revêtement pulvérisé, peinture incertaine",
+              "outil_adapte_au_materiau": "incertain",
+              "taille_outil_par_rapport_a_l_ouvrier": "Incertain, outil partiellement hors champ."
+            }
+          ],
+          "materiaux_utilises": [
+            "Fixations du boîtier",
+            "Dessus du boîtier",
+            "Produit gris, mastic incertain",
+            "Revêtement pulvérisé, peinture incertaine"
+          ],
+          "mouvement_de_camera": "Vue d’ensemble en trois quarts, échafaudage et grue en arrière-plan.",
+          "echelle_et_profondeur_de_champ": "Ouvriers miniatures, netteté concentrée sur la zone d’action, arrière-plan moins net.",
+          "lumiere_et_decor": "Établi en bois brun marqué, éclairage chaud et reflets sur le noir.",
+          "nombre_d_ouvriers_visibles": "incertain",
+          "ouvriers_toujours_en_mouvement": "incertain, les images espacées permettent de suivre les groupes mais pas chaque figurant en continu.",
+          "diversite_de_l_equipe": "Tenues orange et casques jaunes dominants. Âges, genres et carnations difficiles à distinguer à cette échelle.",
+          "son": "Bourdonnement mécanique et souffle sur la musique.",
+          "defauts_ou_incoherences": [
+            "Fermeture élidée.",
+            "Les fixations disparaissent sans retrait visible.",
+            "Ponçage et pulvérisation se chevauchent."
+          ]
+        },
+        {
+          "plan": 4,
+          "debut_s": 10.75,
+          "fin_s": 12.395,
+          "action_des_ouvriers": "Le bloc noir brillant apparaît avec une étiquette latérale. Le voyant s’allume près de l’angle supérieur. Les ouvriers lèvent les bras.",
+          "outils": [
+            {
+              "nom_precis": "Voyant vert intégré",
+              "materiau_travaille": "Boîtier fermé",
+              "outil_adapte_au_materiau": "oui",
+              "taille_outil_par_rapport_a_l_ouvrier": "Sans objet."
+            }
+          ],
+          "materiaux_utilises": [
+            "Boîtier fermé"
+          ],
+          "mouvement_de_camera": "Vue oblique du bloc entier, voyant bien détaché sur le noir.",
+          "echelle_et_profondeur_de_champ": "Ouvriers miniatures, netteté concentrée sur la zone d’action, arrière-plan moins net.",
+          "lumiere_et_decor": "Établi en bois brun marqué, éclairage chaud et reflets sur le noir.",
+          "nombre_d_ouvriers_visibles": "Environ 8",
+          "ouvriers_toujours_en_mouvement": "incertain, les images espacées permettent de suivre les groupes mais pas chaque figurant en continu.",
+          "diversite_de_l_equipe": "Tenues orange et casques jaunes dominants. Âges, genres et carnations difficiles à distinguer à cette échelle.",
+          "son": "Notes électroniques, clic, tintement et acclamations.",
+          "defauts_ou_incoherences": [
+            "Aucun appareil en charge visible.",
+            "L’étiquette a changé de face."
+          ]
+        }
+      ],
+      "etapes_de_reparation": {
+        "ordre_des_etapes": [
+          "Présentation des dégâts",
+          "Découpe et levage",
+          "Extraction d’un composant",
+          "Brasage apparent",
+          "Boîtier déjà refermé",
+          "Finition",
+          "Allumage du voyant"
+        ],
+        "ordre_realiste": "Partiellement. L’accès précède l’intervention sur la carte, mais le diagnostic et le remontage ne sont pas montrés. La pulvérisation commence alors que le ponçage continue.",
+        "la_reparation_est_credible_pour_un_professionnel": "Non dans son ensemble. Le défaut le plus lisible au départ est le câble dénudé. Le montage suit ensuite un composant interne sans montrer ce qui relie les deux défauts ni le devenir du câble.",
+        "elements_ajoutes_pour_une_vraie_reparation": "Fil fin et produit gris visibles. Nature du fil, du produit et présence d’un condensateur neuf identique à celui retiré, verdict incertain."
+      },
+      "fin_de_video": {
+        "duree_de_la_revelation_s": 1.645,
+        "duree_estimee": true,
+        "derniere_image_voyant_eteint_s": 11.028,
+        "premiere_image_voyant_vert_s": 11.167,
+        "l_objet_fonctionne": "Voyant vert confirmé pendant au moins 1,228 s. Fonction de charge incertaine.",
+        "effet_satisfaisant": "Le boîtier est déjà propre quand le voyant est encore éteint. Le passage au vert offre une deuxième récompense, renforcée par le tintement et les bras levés."
+      },
+      "texte_et_symboles_sur_l_objet": "Petits marquages techniques blancs, symbole ressemblant à CE, lecture incertaine. Étiquette sur le dessus au départ puis sur le côté à la fin.",
+      "points_forts": [
+        "Le couvercle qui se soulève montre immédiatement le résultat de la découpe.",
+        "La disparition du cylindre rend le retrait lisible.",
+        "Le changement d’état du voyant se lit même sans le son."
+      ],
+      "points_faibles": [
+        "Deuxième scie non confirmée et adéquation de la découpe incertaine.",
+        "Fers disproportionnés et étincelles peu crédibles.",
+        "La réparation du défaut initial reste hors champ."
+      ],
+      "note_sur_10": {
+        "accroche": 9,
+        "realisme_des_outils": 5,
+        "credibilite_de_la_reparation": 4,
+        "mouvement_des_ouvriers": 8,
+        "fin_satisfaisante": 9,
+        "global": 7
+      }
+    }
+  ],
+  "comparaison_finale": null,
+  "fiches_prompt": null,
+  "questions_ou_incertitudes": [
+    "Modèle et usage du bloc",
+    "Nature de la coque et deuxième scie",
+    "Composition du fil de brasage",
+    "Remplacement du composant et réparation du câble"
+  ]
+}

@@ -1,0 +1,345 @@
+{
+  "analyses": [
+    {
+      "identite": {
+        "nom_de_la_video": "video_concurrent_3 — Tiny Workers & A Broken Guitar",
+        "compte": "@miniworld2812",
+        "fichier": "RPReplay_Final1797723980.mp4",
+        "objet": "Guitare acoustique à six cordes, finition dégradée sunburst",
+        "type": "Restauration de la table d’harmonie et remise en finition",
+        "duree_totale_capture_s": 11.12,
+        "duree_totale_reel_estimee_s": 10,
+        "nombre_de_plans": 4
+      },
+      "methode": {
+        "acces": "Piste audio écoutée sur toute la capture disponible. Images horodatées réparties sur toute la durée et vérifications rapprochées. Pas de lecture visuelle continue.",
+        "temps": "Origine estimée à 0,88 s dans la capture pendant l’ouverture Instagram. La première boucle se termine entre 10,80 et 10,90 s. Les temps des gestes sont approximatifs. Les deux fondus sont découpés à leur milieu estimé."
+      },
+      "verdict_principal": "La pièce de bois clair est visible en mouvement avant la pose. Les rabots sont reconnaissables par la semelle, les poignées et les copeaux. Le contreplaqué reste incertain. Le défaut initial est surtout une fissure et la vidéo ne montre pas une cavité correspondant au panneau ajouté.",
+      "tableau_prioritaire_outils_matieres_gestes": [
+        {
+          "plan": 1,
+          "temps_reel_s": "0,5–2,2",
+          "outil": "Pinces à longs manches, type incertain",
+          "matiere": "Cordes et chevalet",
+          "geste": "Intervenir près des chevilles et du manche. Les cordes se soulèvent puis disparaissent.",
+          "est_ce_adapte": "Incertain",
+          "echelle": "Grandes pour un seul opérateur",
+          "analyse_specialiste": "Montrer la détente aux mécaniques puis l’extraction des chevilles. La coupe des cordes reste incertaine."
+        },
+        {
+          "plan": 1,
+          "temps_reel_s": "1,9–3,2",
+          "outil": "Niveau à bulle jaune",
+          "matiere": "Table d’harmonie",
+          "geste": "Repose à gauche du chevalet, sans lecture visible.",
+          "est_ce_adapte": "Incertain",
+          "echelle": "Long mais transportable",
+          "analyse_specialiste": "Un niveau mesure l’horizontalité. Une règle de contrôle et des cales d’épaisseur renseigneraient mieux sur le désaffleurement."
+        },
+        {
+          "plan": 1,
+          "temps_reel_s": "2,4–3,2",
+          "outil": "Flacon gris à bec fin, fonction incertaine",
+          "matiere": "Bois près de la rosace",
+          "geste": "Incliner le bec vers la table.",
+          "est_ce_adapte": "Incertain",
+          "echelle": "Presque aussi long que le torse et les jambes réunis",
+          "analyse_specialiste": "Aucun filet de colle continu identifiable. Préciser le dépôt sur les chants à assembler."
+        },
+        {
+          "plan": 1,
+          "temps_reel_s": "2,4–3,3",
+          "outil": "Manutention à plusieurs, sans machine visible",
+          "matiere": "Panneau clair veiné, contreplaqué incertain",
+          "geste": "Présenter la pièce sur chant puis à plat et la descendre devant le chevalet.",
+          "est_ce_adapte": "Oui pour la manutention, assemblage incertain",
+          "echelle": "Pièce collective cohérente",
+          "analyse_specialiste": "La pièce recouvre une zone encore présente. Aucune ouverture de forme correspondante ne précède la pose. Le joint en surface ne prouve pas des plis superposés."
+        },
+        {
+          "plan": 1,
+          "temps_reel_s": "3,4–5,0",
+          "outil": "Serre-joints en C à vis",
+          "matiere": "Pourtour de la caisse et panneau clair",
+          "geste": "Les presses apparaissent en périphérie et des ouvriers manipulent les vis.",
+          "est_ce_adapte": "Oui sous conditions",
+          "echelle": "Grandes presses qui enjambent le bord",
+          "analyse_specialiste": "Les cales de protection et le soutien intérieur restent invisibles. Un serrage au bord seul ne prouve pas la mise en pression du joint central."
+        },
+        {
+          "plan": 1,
+          "temps_reel_s": "3,5–5,0",
+          "outil": "Rabots à main à semelle longue, modèle incertain",
+          "matiere": "Pièce claire sur la table",
+          "geste": "Pousser à deux mains, semelle au contact. Des copeaux apparaissent près des outils.",
+          "est_ce_adapte": "Oui pour affleurer une surépaisseur, sous conditions",
+          "echelle": "Surdimensionnés, certains approchent la hauteur d’un ouvrier",
+          "analyse_specialiste": "Les passes viennent des deux côtés et ne suivent pas toujours le fil. Pour une table mince, montrer un petit rabot finement réglé sur la seule surépaisseur, puis un racloir."
+        },
+        {
+          "plan": 2,
+          "temps_reel_s": "5,0–6,1",
+          "outil": "Petits outils manuels, embouts incertains",
+          "matiere": "Rosace et éléments frettés",
+          "geste": "Travailler autour de l’ouverture et sur les barres métalliques.",
+          "est_ce_adapte": "Incertain",
+          "echelle": "Petits outils tenus en main",
+          "analyse_specialiste": "Impossible de confirmer une pose de frettes. Une deuxième touche apparaît côté chevalet."
+        },
+        {
+          "plan": 3,
+          "temps_reel_s": "6,2–7,3",
+          "outil": "Pistolet de pulvérisation à godet supérieur et flexible",
+          "matiere": "Table en bois, produit incertain",
+          "geste": "Balayer la table avec une brume visible qui passe devant l’ouverture.",
+          "est_ce_adapte": "Oui pour une finition, protection insuffisamment montrée",
+          "echelle": "Lance longue mais opérateur visible",
+          "analyse_specialiste": "Le dégradé apparaît en partie au fondu. Teinte et vernis restent indiscernables. Masquer la rosace ouverte, la touche et la zone de collage du chevalet."
+        },
+        {
+          "plan": 3,
+          "temps_reel_s": "6,3–7,1",
+          "outil": "Chiffons bleu et blanc",
+          "matiere": "Touche et haut de caisse",
+          "geste": "Essuyer près de la jonction du manche.",
+          "est_ce_adapte": "Oui sur une surface propre et sèche",
+          "echelle": "Plausible",
+          "analyse_specialiste": "Séparer dépoussiérage et pulvérisation."
+        },
+        {
+          "plan": 4,
+          "temps_reel_s": "7,2–8,8",
+          "outil": "Tampons et chiffons clairs, fibre incertaine",
+          "matiere": "Table dégradée et plaque de protection",
+          "geste": "Frotter par petites passes autour du chevalet et du manche.",
+          "est_ce_adapte": "Oui après durcissement de la finition",
+          "echelle": "Plausible pour deux mains",
+          "analyse_specialiste": "Le temps de séchage est élidé. Les cordes gênent déjà certains gestes."
+        },
+        {
+          "plan": 4,
+          "temps_reel_s": "8,5–9,1",
+          "outil": "Fil clair ou corde, identification incertaine",
+          "matiere": "Chevalet et cordes",
+          "geste": "Un élément tendu traverse la table vers la droite puis disparaît.",
+          "est_ce_adapte": "Incertain",
+          "echelle": "Longueur plausible pour une corde",
+          "analyse_specialiste": "La mise en tension et le pincement final ne sont pas assez lisibles pour les certifier."
+        }
+      ],
+      "accroche_0_a_2_secondes": {
+        "ce_qu_on_voit": "Guitare couchée dans l’axe de la caméra. Une longue fente remonte du bord inférieur vers le chevalet. Des éclats entourent la rosace et le vernis est usé. Des équipes montent par les côtés.",
+        "le_probleme_est_visible_des_la_premiere_image": "Oui pour la fissure. Une grande perte de matière reste incertaine.",
+        "elements_qui_donnent_envie_de_rester": [
+          "La fente part du bord le plus proche du spectateur.",
+          "Les éclats clairs contrastent avec le brun.",
+          "Les échelles donnent immédiatement l’échelle du chantier."
+        ]
+      },
+      "plans": [
+        {
+          "plan": 1,
+          "titre": "Dépose apparente des cordes, ajout de bois et rabotage",
+          "debut_s": 0,
+          "fin_s": 5,
+          "debut_fichier_s": 0.88,
+          "fin_fichier_s": 5.88,
+          "action_des_ouvriers": [
+            "0,00–0,60 s — Vue du dégât et arrivée des équipes.",
+            "0,60–2,20 s — Deux ouvriers travaillent au chevalet, d’autres près du manche. Les cordes se soulèvent et disparaissent. Une équipe prépare le matériel au sol.",
+            "2,20–3,30 s — Une pièce claire bascule près de la rosace. À 3,68 s du fichier, elle est suspendue au-dessus du chevalet. À 4,00 s, elle repose devant lui.",
+            "3,30–5,00 s — Des presses apparaissent au bord. Plusieurs ouvriers poussent des rabots autour du chevalet. Des copeaux s’accumulent."
+          ],
+          "outils": [
+            "Pinces à longs manches, type incertain",
+            "Niveau à bulle jaune",
+            "Flacon gris à bec fin, fonction incertaine",
+            "Manutention à plusieurs, sans machine visible",
+            "Serre-joints en C à vis",
+            "Rabots à main à semelle longue, modèle incertain"
+          ],
+          "materiaux_utilises": [
+            "Cordes et chevalet",
+            "Table d’harmonie",
+            "Bois près de la rosace",
+            "Panneau clair veiné, contreplaqué incertain",
+            "Pourtour de la caisse et panneau clair",
+            "Pièce claire sur la table"
+          ],
+          "mouvement_de_camera": "Plongée oblique dans l’axe du manche, rapprochement progressif. Coupe entre 5,863 et 5,913 s du fichier.",
+          "echelle_et_profondeur_de_champ": "Chevalet et ouvriers centraux nets, tête et avant-plan flous.",
+          "lumiere_et_decor": "Atelier chaud, établi marqué, échelles jaunes et outils latéraux.",
+          "nombre_d_ouvriers_visibles": "De 0 à environ 12–16",
+          "ouvriers_toujours_en_mouvement": "Nombreux déplacements. Certains observateurs au sol restent presque fixes.",
+          "diversite_de_l_equipe": "Gilets orange dominants, quelques jaunes, casques jaunes.",
+          "son": "Clics espacés, chocs secs puis rafales de craquements et de raclements. Attribution de chaque bruit incertaine.",
+          "defauts_ou_incoherences": [
+            "Le panneau semble s’étendre au-delà de sa surface initiale.",
+            "Le chevalet reste en place pendant le rabotage.",
+            "Une fente demeure visible entre les pièces claires."
+          ]
+        },
+        {
+          "plan": 2,
+          "titre": "Travail autour de la rosace",
+          "debut_s": 5,
+          "fin_s": 6.12,
+          "debut_fichier_s": 5.88,
+          "fin_fichier_s": 7,
+          "action_des_ouvriers": [
+            "Les ouvriers latéraux interviennent sur le pourtour de la rosace. Une équipe travaille au premier plan sur une partie frettée et une autre à l’arrière. Une palette de petits éléments est posée à gauche."
+          ],
+          "outils": [
+            "Petits outils manuels, embouts incertains"
+          ],
+          "materiaux_utilises": [
+            "Rosace et éléments frettés"
+          ],
+          "mouvement_de_camera": "Changement d’axe brusque, gros plan en plongée. Fondu autour de 7,00 s du fichier.",
+          "echelle_et_profondeur_de_champ": "Rosace nette entre deux éléments frettés, premier plan flou.",
+          "lumiere_et_decor": "Table entièrement claire, outils rouges flous sur l’établi.",
+          "nombre_d_ouvriers_visibles": "Environ 9–11",
+          "ouvriers_toujours_en_mouvement": "Mouvements de bras visibles, quelques personnages arrière peu mobiles.",
+          "diversite_de_l_equipe": "Gilets orange et jaune répartis sur les deux côtés.",
+          "son": "Crépitements rapides puis début d’un souffle continu. Aucun marteau précis identifiable au son.",
+          "defauts_ou_incoherences": [
+            "À 6,41 s du fichier, deux touches frettées se font face de part et d’autre de la rosace.",
+            "Le chevalet disparaît. Le passage à une table entièrement claire est élidé."
+          ]
+        },
+        {
+          "plan": 3,
+          "titre": "Pulvérisation sur le bois clair",
+          "debut_s": 6.12,
+          "fin_s": 7.12,
+          "debut_fichier_s": 7,
+          "fin_fichier_s": 8,
+          "action_des_ouvriers": [
+            "À gauche, un opérateur équipé d’un masque dirige un pistolet vers la table. Deux ouvriers essuient le haut de la caisse et la touche. Un autre embout apparaît à droite pendant le fondu, opérateur incertain."
+          ],
+          "outils": [
+            "Pistolet de pulvérisation à godet supérieur et flexible",
+            "Chiffons bleu et blanc"
+          ],
+          "materiaux_utilises": [
+            "Table en bois, produit incertain",
+            "Touche et haut de caisse"
+          ],
+          "mouvement_de_camera": "Retour à l’axe initial. Fondu suivant autour de 8,00 s du fichier.",
+          "echelle_et_profondeur_de_champ": "Table centrale dégagée, buse et brouillard distincts.",
+          "lumiere_et_decor": "Bois blond ambré sous un éclairage chaud.",
+          "nombre_d_ouvriers_visibles": "3 clairement visibles hors fondu",
+          "ouvriers_toujours_en_mouvement": "Les trois exécutent un geste visible.",
+          "diversite_de_l_equipe": "Opérateur masqué au premier plan, deux ouvriers en orange derrière.",
+          "son": "Souffle soutenu très présent, cohérent avec la pulvérisation.",
+          "defauts_ou_incoherences": [
+            "Aucun masquage visible de l’ouverture.",
+            "Le chevalet est revenu.",
+            "La progression exacte de la teinte est masquée par le fondu."
+          ]
+        },
+        {
+          "plan": 4,
+          "titre": "Essuyage, retour des cordes et accord final",
+          "debut_s": 7.12,
+          "fin_s": 10,
+          "debut_fichier_s": 8,
+          "fin_fichier_s": 10.88,
+          "action_des_ouvriers": [
+            "7,12–8,10 s — Les équipes frottent la table autour du chevalet et du manche. Les cordes et la plaque de protection apparaissent.",
+            "8,10–9,00 s — Une équipe travaille au chevalet, une autre près des mécaniques. Les ouvriers quittent la caisse.",
+            "9,00–10,00 s — Des bras se lèvent au premier plan. Un accord résonne et un éclat lumineux apparaît sur la droite."
+          ],
+          "outils": [
+            "Tampons et chiffons clairs, fibre incertaine",
+            "Fil clair ou corde, identification incertaine"
+          ],
+          "materiaux_utilises": [
+            "Table dégradée et plaque de protection",
+            "Chevalet et cordes"
+          ],
+          "mouvement_de_camera": "Élargissement progressif dans l’axe du manche, sans coupe nette avant la boucle.",
+          "echelle_et_profondeur_de_champ": "La guitare occupe le centre, équipes réparties sur les bords.",
+          "lumiere_et_decor": "Centre ambré, pourtour brun foncé, reflet lumineux ponctuel.",
+          "nombre_d_ouvriers_visibles": "Environ 9–14 selon l’instant",
+          "ouvriers_toujours_en_mouvement": "Essuyage puis retrait et gestes de célébration. Quelques poses maintenues.",
+          "diversite_de_l_equipe": "Gilets orange et jaunes, groupes au pied et à la tête de la guitare.",
+          "son": "Fin du souffle, bref cliquetis mécanique puis accord de guitare très net vers 9,9–10,0 s du fichier. Pas de parole intelligible ni de musique continue.",
+          "defauts_ou_incoherences": [
+            "Pose des cordes et fixation de la plaque de protection non détaillées.",
+            "Aucun pincement attribuable avec certitude à un ouvrier."
+          ]
+        }
+      ],
+      "etapes_de_reparation": {
+        "ordre_des_etapes": [
+          "Fissure exposée",
+          "Retrait apparent des cordes",
+          "Apport de bois",
+          "Serrage périphérique",
+          "Rabotage",
+          "Travail autour de la rosace",
+          "Pulvérisation",
+          "Essuyage et retour des cordes",
+          "Accord final"
+        ],
+        "ordre_realiste": "La séquence apport, serrage, affleurage puis finition se comprend bien. Le film omet la préparation du joint, la prise de la colle et le remontage précis.",
+        "la_reparation_est_credible_pour_un_professionnel": "Partiellement. Une fissure dont les lèvres se rejoignent ne justifie pas à elle seule un large doublage. Ajouter une plaque sur une table intacte change sa masse et sa rigidité. Pour un manque réel, montrer une pièce ajustée à la lacune, de structure et de fil compatibles.",
+        "elements_ajoutes_pour_une_vraie_reparation": [
+          "Pièce claire veinée",
+          "Serre-joints périphériques temporaires",
+          "Plaque de protection mouchetée près de la rosace",
+          "Cordes visibles en fin de vidéo, remplacement incertain"
+        ]
+      },
+      "fin_de_video": {
+        "duree_de_la_revelation_s": 1,
+        "l_objet_fonctionne": "Un accord est audible. Le lien entre un geste visible et cet accord reste incertain. La justesse et la tenue mécanique ne sont pas démontrées.",
+        "effet_satisfaisant": "L’accord est spécifique à l’objet. Le contraste sonore avec les raclements et le souffle rend la fin immédiatement compréhensible."
+      },
+      "texte_et_symboles_sur_l_objet": "Rosace décorative, repères ronds de touche, six chevilles au chevalet et plaque de protection mouchetée plausibles en fin de vidéo. Aucun logo lisible. La duplication temporaire de la touche est incohérente.",
+      "points_forts": [
+        "Pièce visible avant sa pose",
+        "Presses et copeaux qui rendent le geste lisible",
+        "Contraste du bois brut avec la finition",
+        "Accord final reconnaissable"
+      ],
+      "points_faibles": [
+        "Nature du panneau impossible à confirmer",
+        "Absence de cavité ajustée",
+        "Rabots disproportionnés",
+        "Duplication de la touche",
+        "Test sonore sans geste clair"
+      ],
+      "note_sur_10": {
+        "accroche": 8.5,
+        "realisme_des_outils": 8.5,
+        "adequation_outil_matiere": 7,
+        "echelle_des_outils": 6,
+        "credibilite_de_la_reparation": 5.5,
+        "mouvement_des_ouvriers": 8.5,
+        "composition_et_photographie": 9,
+        "coherence_entre_les_plans": 5,
+        "son": 9,
+        "fin_satisfaisante": 8.5,
+        "efficacite_narrative": 9,
+        "global": 7.5
+      },
+      "extraits_de_prompt_en_anglais": [
+        "Show a small missing section of the spruce soundboard below the bridge. Keep the cavity clearly visible before two workers lower a matching spruce insert with parallel grain into the opening.",
+        "One worker applies a thin line of wood glue to the mating edges. A second worker tightens padded clamps against a supported caul. Cut forward after curing.",
+        "A worker pushes a forearm-length miniature block plane along the grain of the slightly proud insert. One fine curled shaving exits the throat. The surrounding soundboard remains untouched.",
+        "Keep exactly one fretboard above the soundhole and one six-pin bridge below it in every shot.",
+        "A miniature technician pulls a pick across all six strings. Show the strings vibrating exactly as a clear guitar chord rings out. No human hands, text or logos."
+      ]
+    }
+  ],
+  "comparaison_finale": null,
+  "fiches_prompt": null,
+  "questions_ou_incertitudes": [
+    "Le chant du panneau ne révèle pas de plis distincts. Contreplaqué, essence, colle et produit de finition incertains.",
+    "Effectifs estimés. Âges, genres et origines non déterminables de manière fiable sur les quatre plans.",
+    "Notes éditoriales sans données de rétention."
+  ]
+}

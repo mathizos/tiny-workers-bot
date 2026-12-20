@@ -1,0 +1,343 @@
+{
+  "analyses": [
+    {
+      "identite": {
+        "nom_de_la_video": "video_concurrent_1 — Tiny Workers & Damaged Earbuds",
+        "compte": "@miniworld2812",
+        "fichier": "RPReplay_Final1797723939.mp4",
+        "objet": "Écouteur intra-auriculaire sans fil noir",
+        "type": "Réparation et restauration esthétique",
+        "duree_totale_capture_s": 13.11,
+        "debut_du_reel_dans_la_capture_s": 3.23,
+        "duree_utile_observee_s": 9.88,
+        "nombre_de_plans": 3,
+        "nombre_de_sequences_narratives": 6
+      },
+      "methode": "Piste audio écoutée intégralement. Images horodatées sur toute la durée, avec examen ciblé jusqu’à 60 images/s. Les temps sont relatifs au Reel sauf mention du fichier. Les limites des plans correspondent au milieu estimé des fondus.",
+      "verdict_principal": "Le chantier est lisible et la LED confirme la mise sous tension. La reconnexion interne reste invisible. Plusieurs outils reconnaissables sont employés sur une matière inadaptée.",
+      "tableau_prioritaire_outils_matieres_gestes": [
+        {
+          "id": 1,
+          "debut_s": 0.3,
+          "fin_s": 2.3,
+          "outil": "Camion-grue avec élingues",
+          "matiere": "Grille à mailles d'apparence métallique",
+          "geste": "Lever et transporter la grille neuve",
+          "est_ce_adapte": "Oui",
+          "echelle": "Cohérente pour un engin collectif",
+          "analyse_specialiste": "La pièce dépasse la capacité de manutention d'un seul ouvrier."
+        },
+        {
+          "id": 2,
+          "debut_s": 0.4,
+          "fin_s": 4.4,
+          "outil": "Nacelle à ciseaux",
+          "matiere": "Flanc de la coque",
+          "geste": "Élever les ouvriers à hauteur de la fissure",
+          "est_ce_adapte": "Oui",
+          "echelle": "Plateforme et garde-corps proportionnés",
+          "analyse_specialiste": "L'accès en hauteur est justifié."
+        },
+        {
+          "id": 3,
+          "debut_s": 0.9,
+          "fin_s": 4.4,
+          "outil": "Échafaudage avec échelle",
+          "matiere": "Face circulaire abîmée",
+          "geste": "Maintenir un poste de travail face à la grille",
+          "est_ce_adapte": "Oui",
+          "echelle": "Cohérente",
+          "analyse_specialiste": "Le support explique comment l'ouvrier atteint la grille."
+        },
+        {
+          "id": 4,
+          "debut_s": 1.8,
+          "fin_s": 4.5,
+          "outil": "Lances à flamme bleue, type exact incertain",
+          "matiere": "Coque noire, plastique probable",
+          "geste": "Diriger les flammes vers les fissures",
+          "est_ce_adapte": "Non",
+          "echelle": "Certaines lances dépassent la longueur d'un bras",
+          "analyse_specialiste": "Risque de déformation de la coque. Montrer plutôt le remplacement de la coque avec une spatule en nylon."
+        },
+        {
+          "id": 5,
+          "debut_s": 2.5,
+          "fin_s": 4.5,
+          "outil": "Pointe produisant des étincelles, outil incertain",
+          "matiere": "Jonction fissurée",
+          "geste": "Appliquer la pointe contre la fissure",
+          "est_ce_adapte": "Incertain",
+          "echelle": "Incertain",
+          "analyse_specialiste": "Les étincelles ne permettent pas d'identifier un fer à souder. Pour une reconnexion, cadrer la panne fine, le fil et la pastille du circuit."
+        },
+        {
+          "id": 6,
+          "debut_s": 3,
+          "fin_s": 4.5,
+          "outil": "Brucelles métalliques",
+          "matiere": "Grille et fils adjacents",
+          "geste": "Guider la pièce suspendue",
+          "est_ce_adapte": "Oui pour le guidage",
+          "echelle": "Surdimensionnées, opérateur invisible",
+          "analyse_specialiste": "Préférer des brucelles tenues par un ouvrier ou une pince sur bras mécanique visible."
+        },
+        {
+          "id": 7,
+          "debut_s": 3.3,
+          "fin_s": 4.5,
+          "outil": "Bras articulé, fixation exacte incertaine",
+          "matiere": "Grille de remplacement",
+          "geste": "Accompagner la descente",
+          "est_ce_adapte": "Oui en principe",
+          "echelle": "Crédible pour un appareil collectif",
+          "analyse_specialiste": "La descente rend le remplacement compréhensible. La fixation finale reste incertaine."
+        },
+        {
+          "id": 8,
+          "debut_s": 4.9,
+          "fin_s": 6.7,
+          "outil": "Deux polisseuses rotatives",
+          "matiere": "Coque noire satinée",
+          "geste": "Appliquer les disques à plat",
+          "est_ce_adapte": "Oui sous conditions",
+          "echelle": "Grandes machines tenues à deux mains",
+          "analyse_specialiste": "Tampon et vitesse inconnus. Un abrasif trop agressif altérerait le fini mat."
+        },
+        {
+          "id": 9,
+          "debut_s": 5,
+          "fin_s": 6.8,
+          "outil": "Aérographe à godet supérieur, modèle incertain",
+          "matiere": "Coque noire et liquide incertain",
+          "geste": "Pulvériser une brume",
+          "est_ce_adapte": "Incertain",
+          "echelle": "Surdimensionné, opérateur hors cadre",
+          "analyse_specialiste": "Si le produit est une peinture, séparer pulvérisation et essuyage."
+        },
+        {
+          "id": 10,
+          "debut_s": 5,
+          "fin_s": 6.8,
+          "outil": "Chiffons bleus, fibre incertaine",
+          "matiere": "Coque et extrémité réfléchissante",
+          "geste": "Essuyer à deux mains en mouvements alternatifs",
+          "est_ce_adapte": "Oui",
+          "echelle": "Bonne",
+          "analyse_specialiste": "Geste très lisible. Préciser un chiffon non pelucheux dans le prompt."
+        },
+        {
+          "id": 11,
+          "debut_s": 7.1,
+          "fin_s": 7.9,
+          "outil": "Câbles jaunes et sondes, connecteur exact incertain",
+          "matiere": "Pastilles dorées",
+          "geste": "Établir le contact puis retirer les sondes",
+          "est_ce_adapte": "Oui en principe",
+          "echelle": "Câbles épais mais lisibles",
+          "analyse_specialiste": "La source et le brochage restent inconnus. Montrer un banc de test avec contacts à ressort."
+        }
+      ],
+      "accroche_0_a_2_secondes": {
+        "ce_qu_on_voit": "Écouteur seul sur un établi rayé, coque fissurée, grille dégradée et fil pendant. Les engins jaunes arrivent après environ 0,3 s.",
+        "le_probleme_est_visible_des_la_premiere_image": "Oui, dès la première image du Reel.",
+        "elements_qui_donnent_envie_de_rester": [
+          "Objet familier très abîmé",
+          "Contraste entre le noir et le jaune",
+          "Arrivée rapide des équipes",
+          "Curiosité sur la possibilité de le restaurer"
+        ]
+      },
+      "plans": [
+        {
+          "plan": 1,
+          "titre": "Dégât, installation et réparation",
+          "debut_s": 0,
+          "fin_s": 4.72,
+          "debut_fichier_s": 3.23,
+          "fin_fichier_s": 7.95,
+          "action_des_ouvriers": [
+            "0,00–0,30 s — Présentation de l'écouteur seul.",
+            "0,30–1,50 s — Arrivée des véhicules et installation des plateformes.",
+            "1,50–2,70 s — La grue apporte la grille. Les ouvriers se répartissent à gauche sur la nacelle et à droite sur l'échafaudage.",
+            "2,70–4,72 s — Au sommet, un ouvrier masqué applique une pointe. Deux ouvriers au sol dirigent des flammes vers la coque. Les brucelles guident la grille. Une équipe déplace une pièce sur palette."
+          ],
+          "outils": [
+            "Camion-grue avec élingues",
+            "Nacelle à ciseaux",
+            "Échafaudage avec échelle",
+            "Lances à flamme bleue, type exact incertain",
+            "Pointe produisant des étincelles, outil incertain",
+            "Brucelles métalliques",
+            "Bras articulé, fixation exacte incertaine"
+          ],
+          "materiaux_utilises": [
+            "Grille à mailles d'apparence métallique",
+            "Flanc de la coque",
+            "Face circulaire abîmée",
+            "Coque noire, plastique probable",
+            "Jonction fissurée",
+            "Grille et fils adjacents",
+            "Grille de remplacement"
+          ],
+          "mouvement_de_camera": "Macro en légère plongée, rapprochement progressif. Fondu vers 4,50–4,92 s.",
+          "echelle_et_profondeur_de_champ": "Sujet central net, véhicules et premier plan partiellement flous.",
+          "lumiere_et_decor": "Établi anthracite rayé, débris, éclairage doux et projecteurs blancs.",
+          "nombre_d_ouvriers_visibles": "0 puis environ 8 à 12",
+          "ouvriers_toujours_en_mouvement": "Majoritairement mobiles. Certains ouvriers du fond restent presque immobiles.",
+          "diversite_de_l_equipe": "Gilets orange, vêtements bleus, casques orange ou jaunes.",
+          "son": "Grondement fort, impacts métalliques et crépitements. Attribution précise des impacts incertaine.",
+          "defauts_ou_incoherences": [
+            "Flammes sur la coque.",
+            "Retrait de l'ancienne grille et reconnexion des fils non visibles.",
+            "Position de la nouvelle grille ambiguë.",
+            "Circuit vert posé sur l'établi sans réintégration visible."
+          ]
+        },
+        {
+          "plan": 2,
+          "titre": "Finition",
+          "debut_s": 4.72,
+          "fin_s": 6.92,
+          "debut_fichier_s": 7.95,
+          "fin_fichier_s": 10.15,
+          "action_des_ouvriers": [
+            "Deux ouvriers polissent le sommet. Deux autres essuient les côtés depuis les plateformes. Deux nettoient la tige au sol. Un ouvrier traverse le premier plan. Le pulvérisateur entre à droite."
+          ],
+          "outils": [
+            "Deux polisseuses rotatives",
+            "Aérographe à godet supérieur, modèle incertain",
+            "Chiffons bleus, fibre incertaine"
+          ],
+          "materiaux_utilises": [
+            "Coque noire satinée",
+            "Coque noire et liquide incertain",
+            "Coque et extrémité réfléchissante"
+          ],
+          "mouvement_de_camera": "Macro centrée, léger rapprochement. Fondu vers 6,60–7,12 s.",
+          "echelle_et_profondeur_de_champ": "Zones de travail nettes, arrière-plan flou.",
+          "lumiere_et_decor": "Reflets doux sur la coque, véhicules jaunes en périphérie.",
+          "nombre_d_ouvriers_visibles": "Environ 7 à 8",
+          "ouvriers_toujours_en_mouvement": "Six gestes de nettoyage lisibles. Un ouvrier près des câbles reste relativement statique.",
+          "diversite_de_l_equipe": "Uniformes homogènes, équipes réparties sur trois niveaux.",
+          "son": "Souffle prolongé et frottement mécanique soutenu, bien associés à la pulvérisation.",
+          "defauts_ou_incoherences": [
+            "La coque est déjà reconstruite après le fondu.",
+            "Produit pulvérisé inconnu.",
+            "Polissage et essuyage simultanés à la pulvérisation.",
+            "Géométrie modifiée."
+          ]
+        },
+        {
+          "plan": 3,
+          "titre": "Test et révélation",
+          "debut_s": 6.92,
+          "fin_s": 9.88,
+          "debut_fichier_s": 10.15,
+          "fin_fichier_s": 13.11,
+          "action_des_ouvriers": [
+            "6,92–7,21 s — Écouteur vertical, voyants éteints, sondes aux contacts.",
+            "7,21–7,23 s — L'anneau et le point cyan s'allument.",
+            "7,23–7,90 s — Retrait des câbles, bras levés.",
+            "7,90–9,88 s — Les véhicules repartent et les voyants restent allumés."
+          ],
+          "outils": [
+            "Câbles jaunes et sondes, connecteur exact incertain"
+          ],
+          "materiaux_utilises": [
+            "Pastilles dorées"
+          ],
+          "mouvement_de_camera": "Présentation frontale avec léger élargissement apparent.",
+          "echelle_et_profondeur_de_champ": "L'écouteur domine le cadre au-dessus des équipes.",
+          "lumiere_et_decor": "Fond lumineux flou, contraste cyan sur noir.",
+          "nombre_d_ouvriers_visibles": "Environ 6 à 8",
+          "ouvriers_toujours_en_mouvement": "Les opérateurs retirent les sondes. Plusieurs personnages conservent ensuite leur pose.",
+          "diversite_de_l_equipe": "Gilets jaunes et orange, équipes de chaque côté.",
+          "son": "Fond mécanique plus distant, déclic et signal électronique aigu au moment du test.",
+          "defauts_ou_incoherences": [
+            "Redressement hors champ.",
+            "Source électrique invisible.",
+            "Fonctionnement du haut-parleur non démontré."
+          ]
+        }
+      ],
+      "etapes_de_reparation": {
+        "ordre_des_etapes": [
+          "Diagnostic visuel",
+          "Démontage non montré",
+          "Apport d'une grille neuve",
+          "Intervention électrique incertaine",
+          "Assemblage masqué par le fondu",
+          "Finition",
+          "Test lumineux"
+        ],
+        "ordre_realiste": "Partiellement. La progression générale est logique mais plusieurs opérations essentielles manquent.",
+        "la_reparation_est_credible_pour_un_professionnel": "Partiellement. La manutention et le nettoyage sont convaincants. Les flammes et les étincelles sur la coque le sont peu.",
+        "elements_ajoutes_pour_une_vraie_reparation": [
+          "Grille neuve",
+          "Pièce circulaire sur palette, rôle incertain"
+        ],
+        "ordre_recommande": [
+          "Isoler la batterie avant toute intervention sur le circuit.",
+          "Montrer la grille retirée avec des brucelles.",
+          "Cadrer le fil reconnecté sur la pastille avec une panne fine.",
+          "Installer la grille et la coque neuves.",
+          "Nettoyer au chiffon non pelucheux.",
+          "Tester les contacts et montrer le voyant."
+        ]
+      },
+      "fin_de_video": {
+        "duree_de_la_revelation_s": 2.96,
+        "part_du_reel_pct": 30,
+        "derniere_image_eteinte_fichier_s": 10.445,
+        "premiere_image_allumee_fichier_s": 10.462,
+        "duree_voyants_allumes_observee_s": 2.65,
+        "l_objet_fonctionne": "Mise sous tension visible. Restitution audio incertaine.",
+        "effet_satisfaisant": "Le contact précède l'allumage cyan et le bip. Les ouvriers lèvent les bras. La lumière persiste après le retrait des câbles."
+      },
+      "texte_et_symboles_sur_l_objet": "Aucun logo ni texte clairement identifiable. Anneau ovale, voyant, quatre contacts dorés et petit orifice. Fidélité à un modèle réel incertaine.",
+      "points_forts": [
+        "Dégât immédiatement lisible",
+        "Pièce neuve transportée",
+        "Équipes sur plusieurs niveaux",
+        "Bruitages distincts sans musique identifiable",
+        "Test suivi d'une réaction collective"
+      ],
+      "points_faibles": [
+        "Échelle des brucelles et de l'aérographe",
+        "Flammes inadaptées",
+        "Géométrie variable",
+        "Étapes internes masquées"
+      ],
+      "note_sur_10": {
+        "accroche": 9.5,
+        "realisme_des_outils": 8.5,
+        "adequation_outil_matiere": 5.5,
+        "echelle_des_outils": 6.5,
+        "credibilite_de_la_reparation": 5.5,
+        "mouvement_des_ouvriers": 8.5,
+        "composition_et_photographie": 9,
+        "coherence_entre_les_plans": 6,
+        "son": 9,
+        "fin_satisfaisante": 9.5,
+        "efficacite_narrative": 9,
+        "global": 8
+      },
+      "extraits_de_prompt_en_anglais": [
+        "A miniature crane lowers a replacement metal speaker mesh using three tensioned slings. Two workers guide it into the empty recess.",
+        "Keep the fine soldering iron tip, disconnected copper wire and PCB pad clearly visible in the same focal plane.",
+        "Two workers operate from the elevated platform while three ground workers transport components and manage cables.",
+        "Show the torn mesh being physically removed before the new mesh is installed.",
+        "The indicator is initially dark. Two technicians connect the charging probes. The cyan LED switches on with a crisp confirmation beep.",
+        "Hold the working earbud in frame for two seconds as technicians withdraw the probes, nearby workers raise their arms and vehicles slowly depart."
+      ]
+    }
+  ],
+  "comparaison_finale": null,
+  "fiches_prompt": null,
+  "questions_ou_incertitudes": [
+    "Âges, genres et origines incertains dans les trois plans. Les effectifs sont estimés.",
+    "Les notes sont des appréciations artistiques et techniques. Les causes des performances ne sont pas établies.",
+    "Comparaison et fiches réservées à la fin des huit analyses."
+  ]
+}

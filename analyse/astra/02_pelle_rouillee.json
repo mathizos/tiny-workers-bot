@@ -1,0 +1,296 @@
+{
+  "analyses": [
+    {
+      "identite": {
+        "nom_de_la_video": "video_concurrent_2 — Pelle rouillée",
+        "compte": "@miniworld2812",
+        "fichier": "RPReplay_Final1797723961.mp4",
+        "objet": "Pelle de jardin à manche en bois et lame métallique",
+        "type": "Restauration du métal et du bois",
+        "duree_totale_capture_s": 11.48,
+        "duree_totale_reel_estimee_s": 10,
+        "nombre_de_plans": 3
+      },
+      "methode": {
+        "acces": "Piste audio écoutée sur toute la capture disponible. Images horodatées échantillonnées sur toute la durée, avec examen rapproché des transitions. Pas de lecture visuelle continue.",
+        "temps": "Origine estimée à 1,23 s dans la capture après ouverture Instagram. Retour au début entre 11,20 et 11,25 s. Temps des gestes approximatifs. Deux cadrages principaux et trois plans narratifs, dont une révélation en mouvement sans coupe franche confirmée."
+      },
+      "verdict_principal": "La peinture au pistolet est convaincante grâce au brouillard orienté et à la progression du noir. Le meulage laisse du métal brillant. La réparation structurelle reste incertaine. La plaque semble déjà présente au départ et sa fixation complète est invisible.",
+      "tableau_prioritaire_outils_matieres_gestes": [
+        {
+          "plan": 1,
+          "temps_reel_s": "1.17–3.40",
+          "outil": "Lances à flamme bleue, modèle incertain",
+          "matiere": "Tôle rouillée autour de la plaque",
+          "geste": "Converger vers le centre de la lame",
+          "est_ce_adapte": "Incertain",
+          "echelle": "Lances longues, opérateurs visibles",
+          "analyse_specialiste": "La chaleur évoque une réparation, mais aucun cordon continu ni métal d'apport clairement visible. Ne pas identifier un procédé de soudage sur la seule lumière."
+        },
+        {
+          "plan": 1,
+          "temps_reel_s": "1.65–3.57",
+          "outil": "Collier segmenté, fonction exacte incertaine",
+          "matiere": "Douille métallique autour du manche",
+          "geste": "Deux ouvriers maintiennent les segments de part et d'autre",
+          "est_ce_adapte": "Incertain",
+          "echelle": "Accessoire collectif plausible",
+          "analyse_specialiste": "Un maintien est plausible. Aucun serrage ni remplacement du manche clairement montré."
+        },
+        {
+          "plan": 1,
+          "temps_reel_s": "1.65–5.35",
+          "outil": "Meuleuses d'angle, type de disque incertain",
+          "matiere": "Plaque et lame métalliques",
+          "geste": "Passer les disques sur le relief de la plaque et autour de la nervure",
+          "est_ce_adapte": "Oui pour nettoyer ou araser",
+          "echelle": "Grosses machines à deux mains, certaines atteignent la moitié de la taille de l'ouvrier",
+          "analyse_specialiste": "La bande brillante suit le passage des disques. Pour un prompt, distinguer brosse métallique pour la rouille et disque à lamelles pour araser un cordon."
+        },
+        {
+          "plan": 1,
+          "temps_reel_s": "3.57–5.35",
+          "outil": "Outil à main, embout incertain",
+          "matiere": "Douille corrodée",
+          "geste": "Travailler localement la surface parmi les débris",
+          "est_ce_adapte": "Incertain",
+          "echelle": "Tenu à hauteur du torse",
+          "analyse_specialiste": "Impossible de confirmer un burinage ou un brossage."
+        },
+        {
+          "plan": 1,
+          "temps_reel_s": "3.77–5.35",
+          "outil": "Cale rectangulaire, abrasif incertain",
+          "matiere": "Manche en bois",
+          "geste": "Une main humaine frotte le long du manche",
+          "est_ce_adapte": "Oui pour un ponçage si la cale est abrasive",
+          "echelle": "Non, main humaine grandeur nature",
+          "analyse_specialiste": "Le geste suit le bois, mais rompt l'illusion. Faire tenir une cale miniature par deux ouvriers."
+        },
+        {
+          "plan": 2,
+          "temps_reel_s": "5.37–6.77",
+          "outil": "Pistolets de pulvérisation avec flexibles, modèle incertain",
+          "matiere": "Lame et douille métalliques",
+          "geste": "Diriger un brouillard vers la nervure et la douille tandis que la surface noircit",
+          "est_ce_adapte": "Oui pour un revêtement sur métal préparé",
+          "echelle": "Prise en main plausible, lances assez longues",
+          "analyse_specialiste": "La peinture noire est probable. Composition, apprêt et séchage incertains. Le compresseur rouge est visible, son raccordement reste incertain."
+        },
+        {
+          "plan": 2,
+          "temps_reel_s": "5.37–7.37",
+          "outil": "Nacelle élévatrice à ciseaux",
+          "matiere": "Accès à la douille",
+          "geste": "Positionner un opérateur à hauteur de la zone à couvrir",
+          "est_ce_adapte": "Oui",
+          "echelle": "Plateforme proportionnée à un ouvrier",
+          "analyse_specialiste": "La nacelle évite une posture en porte-à-faux et laisse voir la buse."
+        },
+        {
+          "plan": 2,
+          "temps_reel_s": "5.37–7.87",
+          "outil": "Tampons ou chiffons jaunes, nature incertaine",
+          "matiere": "Manche en bois clair",
+          "geste": "Frotter le bois dans sa longueur",
+          "est_ce_adapte": "Oui pour essuyer",
+          "echelle": "Proportions plausibles",
+          "analyse_specialiste": "Le bois est déjà clair au changement de plan. Huile ou vernis incertain."
+        },
+        {
+          "plan": 2,
+          "temps_reel_s": "5.37–7.87",
+          "outil": "Tampon clair ou chiffon replié, incertain",
+          "matiere": "Bord argenté et douille noire",
+          "geste": "Passer le tampon sur le bord et la douille",
+          "est_ce_adapte": "Incertain",
+          "echelle": "Tenu à deux mains",
+          "analyse_specialiste": "Essuyer une peinture fraîche serait incohérent. Le bord clair ne démontre pas un affûtage."
+        }
+      ],
+      "accroche_0_a_2_secondes": {
+        "ce_qu_on_voit": "Lame piquée de rouille au premier plan, contour irrégulier soulevé au pied de la nervure et manche usé en diagonale. Les ouvriers arrivent des bords du cadre.",
+        "le_probleme_est_visible_des_la_premiere_image": "Oui pour la corrosion. Perforation incertaine.",
+        "elements_qui_donnent_envie_de_rester": [
+          "Rugosité très lisible",
+          "Échelle donnée par les premiers arrivants",
+          "Plusieurs équipes convergent sur le défaut central"
+        ]
+      },
+      "plans": [
+        {
+          "plan": 1,
+          "titre": "Installation, intervention sur la plaque et meulage",
+          "debut_s": 0,
+          "fin_s": 5.37,
+          "debut_fichier_s": 1.23,
+          "fin_fichier_s": 6.6,
+          "action_des_ouvriers": [
+            "0,00–1,17 s — Arrivée des engins et installation de l'échafaudage à gauche. Les équipes encerclent la lame.",
+            "1,17–1,77 s — Premières flammes. Deux ouvriers manipulent le collier sur la douille.",
+            "1,77–3,40 s — Les lances convergent sur la plaque. Éclair blanc et étincelles au centre. Un opérateur tient un disque au-dessus de la zone.",
+            "3,40–5,37 s — Plusieurs disques progressent sur la plaque. Le métal s'éclaircit. Une main humaine frotte le manche, très nette à 5,80 s du fichier."
+          ],
+          "outils": [
+            "Lances à flamme bleue, modèle incertain",
+            "Collier segmenté, fonction exacte incertaine",
+            "Meuleuses d'angle, type de disque incertain",
+            "Outil à main, embout incertain",
+            "Cale rectangulaire, abrasif incertain"
+          ],
+          "materiaux_utilises": [
+            "Métal oxydé",
+            "Plaque irrégulière",
+            "Bois usé"
+          ],
+          "mouvement_de_camera": "Plongée oblique macro, léger rapprochement. Dernière image du travail brut à 6,582 s du fichier.",
+          "echelle_et_profondeur_de_champ": "La lame occupe le bas gauche, la douille mène au manche en haut à droite. Engins flous au fond.",
+          "lumiere_et_decor": "Établi en bois percé et rayé, copeaux, projecteurs, enrouleur et compresseur rouge. Lumière chaude.",
+          "nombre_d_ouvriers_visibles": "De 0 à environ 10–14",
+          "ouvriers_toujours_en_mouvement": "Non. Ouvriers actifs sur la lame, observateurs presque immobiles au bord avant par moments.",
+          "diversite_de_l_equipe": "Gilets orange et jaunes, casques jaunes, quelques écrans faciaux sombres.",
+          "son": "Grondement, sifflement mécanique montant, crépitements puis frottements répétés très présents. Source précise de chaque son incertaine.",
+          "defauts_ou_incoherences": [
+            "Travail à chaud avant décapage complet.",
+            "Les outils convergent sans qu'un joint suivi soit visible.",
+            "Main humaine hors échelle.",
+            "Disparition du collier sans dépose lisible."
+          ]
+        },
+        {
+          "plan": 2,
+          "titre": "Pulvérisation et finition",
+          "debut_s": 5.37,
+          "fin_s": 8.37,
+          "debut_fichier_s": 6.6,
+          "fin_fichier_s": 9.6,
+          "action_des_ouvriers": [
+            "5,37–6,77 s — Première image de finition à 6,598 s du fichier. Des opérateurs au sol et en nacelle pulvérisent vers la lame et la douille. À droite, un ouvrier frotte le manche.",
+            "6,77–7,87 s — Le noir s'étend. Des ouvriers passent des tampons sur la douille et le bord clair. La nacelle s'éloigne.",
+            "7,87–8,37 s — Les équipes dégagent la lame. Un chariot et des outils restent autour."
+          ],
+          "outils": [
+            "Pistolets de pulvérisation avec flexibles, modèle incertain",
+            "Nacelle élévatrice à ciseaux",
+            "Tampons ou chiffons jaunes, nature incertaine",
+            "Tampon clair ou chiffon replié, incertain"
+          ],
+          "materiaux_utilises": [
+            "Revêtement noir probable",
+            "Métal",
+            "Bois clair"
+          ],
+          "mouvement_de_camera": "Même diagonale après une coupe nette. Cadrage rapproché stable.",
+          "echelle_et_profondeur_de_champ": "Buse, voile et surface traitée réunis dans le plan. Arrière-plan peu net.",
+          "lumiere_et_decor": "Bois chaud, manche éclairci, noir satiné et croissant métallique clair.",
+          "nombre_d_ouvriers_visibles": "Environ 6–9 puis moins",
+          "ouvriers_toujours_en_mouvement": "Les opérateurs balaient ou frottent. Les figurants du fond bougent peu par moments.",
+          "diversite_de_l_equipe": "Groupes répartis sur le manche, en nacelle et au tranchant, gilets orange et jaunes.",
+          "son": "Souffle de pulvérisation très distinct puis cliquetis et roulement pendant le retrait du matériel.",
+          "defauts_ou_incoherences": [
+            "La coupe masque la disparition de la rouille et l'éclaircissement du manche.",
+            "Aucun masquage du bord visible.",
+            "Essuyage proche des jets sans séchage montré."
+          ]
+        },
+        {
+          "plan": 3,
+          "titre": "Redressement et célébration",
+          "debut_s": 8.37,
+          "fin_s": 10,
+          "debut_fichier_s": 9.6,
+          "fin_fichier_s": 11.23,
+          "action_des_ouvriers": [
+            "8,37–8,77 s — La lame se redresse et la caméra accompagne le mouvement.",
+            "8,77–10,00 s — Les équipes lèvent les bras et agitent de petits drapeaux autour de la pelle dressée."
+          ],
+          "outils": [],
+          "materiaux_utilises": [
+            "Pelle restaurée, aucun apport visible"
+          ],
+          "mouvement_de_camera": "Passage à une vue frontale, recul pour montrer le manche. Limite narrative estimée.",
+          "echelle_et_profondeur_de_champ": "Silhouette centrale monumentale, ouvriers groupés au pied.",
+          "lumiere_et_decor": "Fond d'atelier flou, crochet suspendu à droite, contraste entre le noir et le bord brillant.",
+          "nombre_d_ouvriers_visibles": "Environ 12–16, certains masqués par l'interface",
+          "ouvriers_toujours_en_mouvement": "Bras et drapeaux mobiles, plusieurs corps restent en place.",
+          "diversite_de_l_equipe": "Deux groupes latéraux en orange et jaune.",
+          "son": "Courte ponctuation musicale puis acclamations. Pas de commentaire parlé intelligible.",
+          "defauts_ou_incoherences": [
+            "Mécanisme de levage invisible.",
+            "Aucune mise en charge du manche ni pénétration dans la terre."
+          ]
+        }
+      ],
+      "etapes_de_reparation": {
+        "ordre_des_etapes": [
+          "Corrosion et zone soulevée",
+          "Travail à chaud apparent",
+          "Meulage et frottement du bois",
+          "Coupe vers une pelle décapée",
+          "Pulvérisation et essuyage",
+          "Présentation verticale"
+        ],
+        "ordre_realiste": "Partiel. Le meulage après une éventuelle soudure et la peinture après préparation sont plausibles. Le nettoyage préalable du joint manque.",
+        "la_reparation_est_credible_pour_un_professionnel": "Le traitement de surface est lisible. Ni la tenue de la plaque ni la solidité du manche ne sont établies.",
+        "elements_ajoutes_pour_une_vraie_reparation": [
+          "Plaque apparente dès le début, apport neuf incertain",
+          "Collier provisoire possible",
+          "Revêtement noir probable"
+        ],
+        "ordre_recommande_pour_le_prompt": [
+          "Dégager la rouille autour du défaut avec une brosse métallique.",
+          "Montrer la découpe endommagée puis le positionnement d'une pièce d'acier ajustée et bridée.",
+          "Suivre la jonction avec une seule torche, puis araser le cordon au disque à lamelles.",
+          "Préparer séparément le manche avec une cale à poncer miniature.",
+          "Protéger le bois et le bord, puis pulvériser en passes régulières sur métal préparé. Montrer une ellipse de séchage.",
+          "Faire pénétrer la pelle dans la terre et soulever une motte."
+        ]
+      },
+      "fin_de_video": {
+        "duree_de_la_revelation_s": 1.63,
+        "l_objet_fonctionne": "Incertain. Présentation esthétique sans essai mécanique.",
+        "effet_satisfaisant": "Le bord argenté se détache du noir satiné et la position verticale permet de lire la silhouette entière. La foule ponctue la transformation."
+      },
+      "texte_et_symboles_sur_l_objet": "Aucun logo ni marquage lisible. Le texte Black steel garden shovels appartient à l'interface Instagram. La fixation ronde sur la douille est plausible.",
+      "points_forts": [
+        "La diagonale conserve les repères pendant les travaux.",
+        "Le métal brillant apparaît derrière les disques.",
+        "Le jet relie le geste au changement de couleur.",
+        "Le son distingue chaque phase."
+      ],
+      "points_faibles": [
+        "Main humaine",
+        "Pose de la plaque non montrée",
+        "Préparation et séchage escamotés",
+        "Absence de test mécanique"
+      ],
+      "note_sur_10": {
+        "accroche": 9,
+        "realisme_des_outils": 8,
+        "adequation_outil_matiere": 8,
+        "echelle_des_outils": 6,
+        "credibilite_de_la_reparation": 6.5,
+        "mouvement_des_ouvriers": 8,
+        "composition_et_photographie": 9,
+        "coherence_entre_les_plans": 7,
+        "son": 9,
+        "fin_satisfaisante": 8,
+        "efficacite_narrative": 9,
+        "global": 8
+      },
+      "extraits_de_prompt_en_anglais": [
+        "Show an empty opening in the blade before two workers lower a matching curved steel patch into it. Keep the joint visible.",
+        "A worker grips a miniature angle grinder with both hands. A narrow bright steel strip appears directly behind the flap disc as it moves along the raised weld.",
+        "Keep the spray gun, fan-shaped mist and advancing black coating in one frame. The worker moves parallel to the blade at a constant distance. The masked cutting edge stays silver.",
+        "After a drying time cut, a miniature winch tips the shovel into loose soil and lifts a compact clod. No human hands, text or logos."
+      ]
+    }
+  ],
+  "comparaison_finale": null,
+  "fiches_prompt": null,
+  "questions_ou_incertitudes": [
+    "Nuance du métal, procédé de soudage, nature des tampons et composition du revêtement incertains.",
+    "Effectifs estimés. Âges, genres et origines non déterminables de manière fiable dans les trois plans.",
+    "Notes éditoriales, sans données de rétention."
+  ]
+}
