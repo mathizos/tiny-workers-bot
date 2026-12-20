@@ -31,126 +31,126 @@ Une fois générée : ajouter une ligne `NNN lien-direct.mp4` à la fin de [lien
 ## 018 — Coffee Maker (repair)
 
 ```
-Photorealistic tilt-shift macro video, vertical 9:16, 15 s in 6 quick-cut shots, slow smooth camera, shallow depth of field, soft cool light, grey brushed-metal workbench. The real-size coffee maker towers over tiny 2 cm workers (coin-on-edge height); sizes never change.
-CREW: workers aged 20 to 50, men and women, of different origins (light, olive, brown and dark skin), several skin tones visible in every shot, never a uniform group. All in ORANGE coveralls with reflective stripes and WHITE hard hats. Every tool is a true-to-life scale model with the same proportions to the worker as in reality (a drill or hammer about a forearm long, a ladder taller than the worker). Nobody stands frozen: constant natural movement (walking, bending, gesturing, checking work); idle workers pace or carry things.
-Follow the shot list literally; add nothing else. Keys, buttons, switches and markings must look exactly like the real object (real layout, real symbols), never invented.
+Photorealistic tilt-shift macro video, 9:16, 15 s, 6 quick cuts, slow smooth camera, shallow depth of field, soft cool light, grey metal workbench. The real-size coffee maker towers over tiny 2 cm workers; sizes never change.
+CREW: in EVERY shot two active crews of workers aged 20-50, men and women, mixed origins (light, olive, brown, dark skin), never one uniform group; one crew acts, the other guides or steadies. ORANGE coveralls, WHITE hard hats. Tools are true-to-life scale models (a drill or hammer about a forearm long); heavy parts move with hoists or carts. Nobody frozen, constant natural movement.
+Follow the shot list literally, add nothing. Exactly one coffee maker in every shot, same orientation. Keys, buttons, markings exactly like the real object, never invented. New part shown before fitting. Initial damage repaired by the end.
 
-[0-2s] Macro close-up: the clear water tank of the broken coffee maker with a long crack leaking drops, and the snapped lid hinge. Two workers hurry in at the frame edges, one points at the crack.
-[2-5s] Crew sets up: a worker on a mini ladder unscrews the back panel with a cordless Phillips screwdriver, a crane hook is clipped to the tank handle.
-[5-8s] The mini crane lifts the cracked tank out while two workers steady it with ropes; a worker sponges the spilled water.
-[8-10.5s] The crane lowers a new clear tank into place; a worker runs a bead of silicone around the tank seat with a mini caulking gun, another smooths it with a plastic spatula.
-[10.5-12s] A worker drives a new hinge pin through the lid hinge with a small hammer and a pin punch held by a colleague; the lid swings shut smoothly.
-[12-15s] Crack gone, tank full of water. A worker flips the power switch, the green LED lights up, hot coffee drips into the glass jug and steam curls up; workers cheer, camera pulls back.
+[0-2s] Macro on an unplugged drip coffee maker: a branching crack under the spout of the cold empty glass carafe, black handle on the right. A worker sweeps an inspection light over the crack, the second crew points at it.
+[2-5s] Side view: a crew docks a padded lift cart flush with the cold warming plate and loops a strap around the carafe handle, sliding the whole cracked carafe onto the cart while the second crew steadies it. Soft scrape.
+[5-8s] The cracked carafe rolls out to the left on its cart while a second cart enters from the right carrying an intact matching carafe with its black lid; both are clearly visible for a moment. Wheels rattle.
+[8-10.5s] Track the new carafe sliding onto the plate under the brew basket on the strap; its lid presses up the spring-loaded drip stop while guides watch the gap. Soft click.
+[10.5-12s] Cut to the same coffee maker, water and grounds already loaded, carts cleared: a worker pushes the existing rocker switch and the amber indicator lights up. Click.
+[12-15s] Time cut, same angle as shot 1: dark coffee drips through the lid into the clear carafe, the level rising, the plate dry. Both crews point and cheer, arms raised.
 
-SOUND: workshop ASMR, cordless screwdriver whirr, hammer taps on metal, silicone gun clicks, water gurgling then coffee dripping, a soft happy beep at the end; quiet upbeat music, no copyrighted music.
-NEGATIVE: no human hands or fingers, nothing entering from outside the frame, no full-size people, no giant workers, no size changes, no invented or gibberish letters, symbols or buttons, no overlay text, no logos, watermark, weapons, gore, deformed or frozen figurine poses.
+SOUND: workshop ASMR, wheels rattling, strap scraping, soft click, switch click, then coffee dripping; quiet upbeat music, no copyrighted music.
+NEGATIVE: human hands, nothing entering from outside, full-size people, giant workers, size changes, invented or gibberish letters, symbols or buttons, overlay text, logos, watermark, weapons, gore, deformed or frozen figurines.
 ```
 
 ## 019 — Toy Train (repair)
 
 ```
-Photorealistic tilt-shift macro video, vertical 9:16, 15 s in 6 quick-cut shots, slow smooth camera, shallow depth of field, soft cool light, grey brushed-metal workbench. The real-size toy train towers over tiny 2 cm workers (coin-on-edge height); sizes never change.
-CREW: workers aged 20 to 50, men and women, of different origins (light, olive, brown and dark skin), several skin tones visible in every shot, never a uniform group. All in ORANGE coveralls with reflective stripes and WHITE hard hats. Every tool is a true-to-life scale model with the same proportions to the worker as in reality (a drill or hammer about a forearm long, a ladder taller than the worker). Nobody stands frozen: constant natural movement (walking, bending, gesturing, checking work); idle workers pace or carry things.
-Follow the shot list literally; add nothing else. Keys, buttons, switches and markings must look exactly like the real object (real layout, real symbols), never invented.
+Photorealistic tilt-shift macro video, 9:16, 15 s, 6 quick cuts, slow smooth camera, shallow depth of field, soft cool light, grey metal workbench. The real-size toy train towers over tiny 2 cm workers; sizes never change.
+CREW: in EVERY shot two active crews of workers aged 20-50, men and women, mixed origins (light, olive, brown, dark skin), never one uniform group; one crew acts, the other guides or steadies. ORANGE coveralls, WHITE hard hats. Tools are true-to-life scale models (a drill or hammer about a forearm long); heavy parts move with hoists or carts. Nobody frozen, constant natural movement.
+Follow the shot list literally, add nothing. Exactly one toy train in every shot, same orientation. Keys, buttons, markings exactly like the real object, never invented. New part shown before fitting. Initial damage repaired by the end.
 
-[0-2s] Macro close-up: a red toy steam locomotive derailed beside its track, the front wheel bent off its axle, the coupling hook snapped, red paint chipped. A worker runs in and points at the wheel.
-[2-5s] Crew arrives: two workers lever the locomotive up with a pry bar; another loosens the axle nut with an adjustable wrench.
-[5-8s] The mini crane lifts the bent axle out; a worker holds it next to a new straight axle to compare, then nods to the others.
-[8-10.5s] A worker presses the new axle and wheel in with a small hammer and a brass drift; another tightens the axle nut with a socket wrench.
-[10.5-12s] At the front, a worker files a new brass coupling hook to shape with a hand file, a second fixes it with two tiny screws using a screwdriver, a third dabs touch-up red paint with a fine brush.
-[12-15s] Locomotive back on the rails, wheel straight, paint perfect. The headlight turns on, white smoke puffs from the chimney and the train rolls forward along the track; workers wave and cheer, camera pulls back.
+[0-2s] Macro on a red toy steam locomotive derailed beside its track: the front wheel is bent outward on its axle and a coupling hook is snapped. A worker points at the wheel while the second crew carries a rail section.
+[2-5s] Two workers lever the locomotive up on a pry bar while a worker on a mini ladder loosens the axle nut with an open-end wrench; the second crew steadies the body with straps. Metal clinks.
+[5-8s] A small crane lifts the bent axle out. From the right the second crew carries in a new straight axle with its wheel, held next to the old one for a clear comparison.
+[8-10.5s] Workers press the new axle into its bearing with a brass drift and a small hammer, then seat the washer and tighten the nut with a ratchet and socket while others hold the body. Ratchet clicks.
+[10.5-12s] A worker files a new brass coupling hook with a hand file, a second fixes it with two tiny screws using a screwdriver, a third dabs touch-up red paint with a fine brush.
+[12-15s] Same angle as shot 1: the locomotive stands on the rails, wheel straight. The headlight turns on, a small puff of white smoke leaves the chimney and the train rolls forward; both crews wave, arms raised. Toy whistle.
 
-SOUND: workshop ASMR, metal clinks, wrench ratchet, file scraping, small hammer taps, a little toy-train whistle toot at the end; quiet upbeat music, no copyrighted music.
-NEGATIVE: no human hands or fingers, nothing entering from outside the frame, no full-size people, no giant workers, no size changes, no invented or gibberish letters, symbols or buttons, no overlay text, no logos, watermark, weapons, gore, deformed or frozen figurine poses.
+SOUND: workshop ASMR, metal clinks, ratchet clicks, file scraping, small hammer taps, a toy-train whistle toot at the end; quiet upbeat music, no copyrighted music.
+NEGATIVE: human hands, nothing entering from outside, full-size people, giant workers, size changes, invented or gibberish letters, symbols or buttons, overlay text, logos, watermark, weapons, gore, deformed or frozen figurines.
 ```
 
 ## 020 — Desk Lamp (repair)
 
 ```
-Photorealistic tilt-shift macro video, vertical 9:16, 15 s in 6 quick-cut shots, slow smooth camera, shallow depth of field, soft cool light, grey brushed-metal workbench. The real-size desk lamp towers over tiny 2 cm workers (coin-on-edge height); sizes never change.
-CREW: workers aged 20 to 50, men and women, of different origins (light, olive, brown and dark skin), several skin tones visible in every shot, never a uniform group. All in ORANGE coveralls with reflective stripes and WHITE hard hats. Every tool is a true-to-life scale model with the same proportions to the worker as in reality (a drill or hammer about a forearm long, a ladder taller than the worker). Nobody stands frozen: constant natural movement (walking, bending, gesturing, checking work); idle workers pace or carry things.
-Follow the shot list literally; add nothing else. Keys, buttons, switches and markings must look exactly like the real object (real layout, real symbols), never invented.
+Photorealistic tilt-shift macro video, 9:16, 15 s, 6 quick cuts, slow smooth camera, shallow depth of field, soft cool light, grey metal workbench. The real-size desk lamp towers over tiny 2 cm workers; sizes never change.
+CREW: in EVERY shot two active crews of workers aged 20-50, men and women, mixed origins (light, olive, brown, dark skin), never one uniform group; one crew acts, the other guides or steadies. ORANGE coveralls, WHITE hard hats. Tools are true-to-life scale models (a drill or hammer about a forearm long); heavy parts move with hoists or carts. Nobody frozen, constant natural movement.
+Follow the shot list literally, add nothing. Exactly one desk lamp in every shot, same orientation. Keys, buttons, markings exactly like the real object, never invented. New part shown before fitting. Initial damage repaired by the end.
 
-[0-2s] Macro close-up: the head of a black articulated desk lamp drooping down, the bulb blackened and burnt, one arm spring snapped and dangling, frayed wire visible. A worker hurries in, pointing up.
-[2-5s] Crew sets up: a ladder against the lamp arm, a worker loosens the pivot bolt with an open-end wrench while two others hold the drooping head up with a pole.
-[5-8s] Two workers hook a new steel spring onto the arm pins with needle-nose pliers, pulling it with a lever bar; the arm rises and holds.
-[8-10.5s] A worker strips the frayed wire with mini wire strippers, twists the copper ends together and slides on heat-shrink tubing; another shrinks it with a heat gun.
-[10.5-12s] A worker at the top of the ladder unscrews the burnt bulb and screws in a new clean bulb; another wipes the lampshade with a cloth.
-[12-15s] The lamp stands upright and steady. A worker flips the switch, the bulb glows warm gold and lights the whole workbench with long shadows of the workers; they cheer, camera pulls back.
+[0-2s] Macro on a switched-off articulated black desk lamp: its head droops past a fixed wooden block. Rack focus to the gap behind the washer on the loose metal tilt pivot; a worker points at the gap. Creak.
+[2-5s] A crew raises a padded screw jack under the lamp shade until the head is level while the second crew guides the rim by hand. Thread squeak.
+[5-8s] Close side angle: a worker seats an open-end wrench on the left hex bolt head and holds it still while a guide aligns the washer on the opposite side. Metallic tick.
+[8-10.5s] From the nut side, a worker turns a six-point socket on a ratchet clockwise in short strokes while the wrench holds the bolt; the washer seats flat. Distinct clicks.
+[10.5-12s] Both tools are removed and the jack is lowered: daylight shows between the pad and the shade, which stays up on its own. Crews wheel the jack away.
+[12-15s] Same angle as shot 1: a worker clicks the original switch, the bulb lights; a worker tilts the shade slightly with a guide line and releases it, the head holds. A warm pool of light on the wood block, both crews wave in the beam.
 
-SOUND: workshop ASMR, wrench clicks, spring twang, soft electrical hum, switch click, a warm bulb buzz at the end; quiet upbeat music, no copyrighted music.
-NEGATIVE: no human hands or fingers, nothing entering from outside the frame, no full-size people, no giant workers, no size changes, no invented or gibberish letters, symbols or buttons, no overlay text, no logos, watermark, weapons, gore, deformed or frozen figurine poses.
+SOUND: workshop ASMR, creaks, thread squeak, wrench ticks, ratchet clicks, switch click, soft warm bulb buzz at the end; quiet upbeat music, no copyrighted music.
+NEGATIVE: human hands, nothing entering from outside, full-size people, giant workers, size changes, invented or gibberish letters, symbols or buttons, overlay text, logos, watermark, weapons, gore, deformed or frozen figurines.
 ```
 
 ## 021 — Headphones (repair)
 
 ```
-Photorealistic tilt-shift macro video, vertical 9:16, 15 s in 6 quick-cut shots, slow smooth camera, shallow depth of field, soft cool light, grey brushed-metal workbench. The real-size headphones towers over tiny 2 cm workers (coin-on-edge height); sizes never change.
-CREW: workers aged 20 to 50, men and women, of different origins (light, olive, brown and dark skin), several skin tones visible in every shot, never a uniform group. All in ORANGE coveralls with reflective stripes and WHITE hard hats. Every tool is a true-to-life scale model with the same proportions to the worker as in reality (a drill or hammer about a forearm long, a ladder taller than the worker). Nobody stands frozen: constant natural movement (walking, bending, gesturing, checking work); idle workers pace or carry things.
-Follow the shot list literally; add nothing else. Keys, buttons, switches and markings must look exactly like the real object (real layout, real symbols), never invented.
+Photorealistic tilt-shift macro video, 9:16, 15 s, 6 quick cuts, slow smooth camera, shallow depth of field, soft cool light, grey metal workbench. The real-size headphones towers over tiny 2 cm workers; sizes never change.
+CREW: in EVERY shot two active crews of workers aged 20-50, men and women, mixed origins (light, olive, brown, dark skin), never one uniform group; one crew acts, the other guides or steadies. ORANGE coveralls, WHITE hard hats. Tools are true-to-life scale models (a drill or hammer about a forearm long); heavy parts move with hoists or carts. Nobody frozen, constant natural movement.
+Follow the shot list literally, add nothing. Exactly one headphones in every shot, same orientation. Keys, buttons, markings exactly like the real object, never invented. New part shown before fitting. Initial damage repaired by the end.
 
-[0-2s] Macro close-up: black over-ear headphones with a cracked headband hinge, a torn ear pad leaking foam and a loose cable. A worker rushes in and points at the crack.
-[2-5s] Crew sets up: a worker drills two pilot holes beside the crack with a hand drill while a colleague holds a small steel splint plate in place with a clamp.
-[5-8s] Workers screw the splint plate on with four small screws using screwdrivers, then spread epoxy into the crack with a spatula.
-[8-10.5s] Two workers peel the torn ear pad off with a plastic spatula; the crane lowers a new leather ear pad, a worker brushes contact glue around the rim and presses it on.
-[10.5-12s] A worker solders the loose wire back onto the speaker terminal with a soldering iron and tin solder wire, a wisp of solder smoke rising; another slides heat-shrink over the joint.
-[12-15s] Headphones whole and pristine. A blue LED ring pulses on, a faint ripple of light spreads across the workbench; workers cheer and sway to the music, camera pulls back.
+[0-2s] Macro on black over-ear headphones lying on the bench: the left leatherette ear pad is torn open with grey foam spilling out, the right pad intact for reference. A worker lifts the flap, the second crew points at it.
+[2-5s] Two workers slide plastic spudgers under the rim of the torn pad and peel it off the cup in one piece while the second crew steadies the cup with straps. Soft peeling sound.
+[5-8s] From the right a crew wheels in a new matching leatherette ear pad on a padded cart and holds it beside the bare cup (same oval shape and size) while others brush old glue off the rim with a nylon brush.
+[8-10.5s] A worker brushes contact adhesive evenly around the bare rim with a small brush; the second crew lowers the new pad into line with guide ropes. Brush sound.
+[10.5-12s] Workers walk around the rim pressing the new pad down with small hand rollers; time cut for the glue to set, the pad sits flush with no gap. Soft squeak of leatherette.
+[12-15s] Same angle as shot 1: both pads match, the cup is whole. The small power LED on the cup lights blue and a short warm bass note plays; both crews sway to it, arms raised.
 
-SOUND: workshop ASMR, hand drill whirr, screwdriver clicks, solder sizzle, soft rubbing of leather, a short warm bass note at the end; quiet upbeat music, no copyrighted music.
-NEGATIVE: no human hands or fingers, nothing entering from outside the frame, no full-size people, no giant workers, no size changes, no invented or gibberish letters, symbols or buttons, no overlay text, no logos, watermark, weapons, gore, deformed or frozen figurine poses.
+SOUND: workshop ASMR, spudger peeling, brushing, roller squeaks, then a short warm bass note at the end; quiet upbeat music, no copyrighted music.
+NEGATIVE: human hands, nothing entering from outside, full-size people, giant workers, size changes, invented or gibberish letters, symbols or buttons, overlay text, logos, watermark, weapons, gore, deformed or frozen figurines.
 ```
 
 ## 022 — Ukulele (repair)
 
 ```
-Photorealistic tilt-shift macro video, vertical 9:16, 15 s in 6 quick-cut shots, slow smooth camera, shallow depth of field, soft cool light, grey brushed-metal workbench. The real-size ukulele towers over tiny 2 cm workers (coin-on-edge height); sizes never change.
-CREW: workers aged 20 to 50, men and women, of different origins (light, olive, brown and dark skin), several skin tones visible in every shot, never a uniform group. All in ORANGE coveralls with reflective stripes and WHITE hard hats. Every tool is a true-to-life scale model with the same proportions to the worker as in reality (a drill or hammer about a forearm long, a ladder taller than the worker). Nobody stands frozen: constant natural movement (walking, bending, gesturing, checking work); idle workers pace or carry things.
-Follow the shot list literally; add nothing else. Keys, buttons, switches and markings must look exactly like the real object (real layout, real symbols), never invented.
+Photorealistic tilt-shift macro video, 9:16, 15 s, 6 quick cuts, slow smooth camera, shallow depth of field, soft cool light, grey metal workbench. The real-size ukulele towers over tiny 2 cm workers; sizes never change.
+CREW: in EVERY shot two active crews of workers aged 20-50, men and women, mixed origins (light, olive, brown, dark skin), never one uniform group; one crew acts, the other guides or steadies. ORANGE coveralls, WHITE hard hats. Tools are true-to-life scale models (a drill or hammer about a forearm long); heavy parts move with hoists or carts. Nobody frozen, constant natural movement.
+Follow the shot list literally, add nothing. Exactly one ukulele in every shot, same orientation. Keys, buttons, markings exactly like the real object, never invented. New part shown before fitting. Initial damage repaired by the end.
 
-[0-2s] Macro close-up: the spruce top of a ukulele with a long crack running from the sound hole to the edge, the bridge lifted off the body at one end. A worker walks into frame and points at the crack.
-[2-5s] Crew sets up: workers slide a thin spatula loaded with yellow wood glue (carpenter's PVA) into the crack, press it closed and clamp it with small C-clamps and wooden cauls.
-[5-8s] A worker with a headlamp climbs through the sound hole and glues a thin spruce patch across the crack with yellow wood glue and a brush while colleagues hold the top flat.
-[8-10.5s] Bridge re-glued: a worker brushes on yellow wood glue, two workers press the bridge down and fasten two C-clamps; excess glue wiped off with a damp cloth.
-[10.5-12s] Finishing: a worker scrapes off the dried glue with a cabinet scraper and sands with a sanding block; another sprays clear lacquer with a small spray gun.
-[12-15s] Ukulele flawless and glossy, crack gone. A worker strums the strings with a plectrum, the body vibrates gently with a warm golden glow; workers cheer, camera pulls back.
+[0-2s] Macro on the spruce top of a ukulele: a long crack runs from the sound hole to the lower edge, the four nylon strings and the bridge untouched. A worker lays a small ruler beside the crack, the second crew points at it.
+[2-5s] Workers slide a thin spatula loaded with yellow wood glue (carpenter's PVA) into the crack and press the edges together while the second crew holds the top flat. Soft squelch.
+[5-8s] Wooden cauls go across the crack and padded small C-clamps are tightened on them, a thin bead of yellow wood glue squeezing out along the seam; a worker wipes it with a damp cloth. Clamps click.
+[8-10.5s] Time cut, same angle: clamps removed, glue dry. A worker scrapes the dried glue bead with a cabinet scraper, then sands the seam along the grain with a sanding block while others brush the dust away.
+[10.5-12s] The strings are masked with tape. A worker sprays clear lacquer over the seam with a small spray gun, a fine visible mist, the wood turning glossy while the second crew shields the edges. Spray hiss.
+[12-15s] Same angle as shot 1: the crack is gone, the top glossy. A worker strums the strings with a plectrum, the body vibrates with a warm chord; both crews sway, arms raised.
 
-SOUND: workshop ASMR, wood scraping, clamps tightening, spray gun hiss, then a warm ukulele chord at the end; quiet upbeat music, no copyrighted music.
-NEGATIVE: no human hands or fingers, nothing entering from outside the frame, no full-size people, no giant workers, no size changes, no invented or gibberish letters, symbols or buttons, no overlay text, no logos, watermark, weapons, gore, deformed or frozen figurine poses.
+SOUND: workshop ASMR, glue squelch, clamp clicks, scraper, sanding, spray gun hiss, a warm ukulele chord at the end; quiet upbeat music, no copyrighted music.
+NEGATIVE: human hands, nothing entering from outside, full-size people, giant workers, size changes, invented or gibberish letters, symbols or buttons, overlay text, logos, watermark, weapons, gore, deformed or frozen figurines.
 ```
 
 ## 023 — Toaster (repair)
 
 ```
-Photorealistic tilt-shift macro video, vertical 9:16, 15 s in 6 quick-cut shots, slow smooth camera, shallow depth of field, soft cool light, grey brushed-metal workbench. The real-size toaster towers over tiny 2 cm workers (coin-on-edge height); sizes never change.
-CREW: workers aged 20 to 50, men and women, of different origins (light, olive, brown and dark skin), several skin tones visible in every shot, never a uniform group. All in ORANGE coveralls with reflective stripes and WHITE hard hats. Every tool is a true-to-life scale model with the same proportions to the worker as in reality (a drill or hammer about a forearm long, a ladder taller than the worker). Nobody stands frozen: constant natural movement (walking, bending, gesturing, checking work); idle workers pace or carry things.
-Follow the shot list literally; add nothing else. Keys, buttons, switches and markings must look exactly like the real object (real layout, real symbols), never invented.
+Photorealistic tilt-shift macro video, 9:16, 15 s, 6 quick cuts, slow smooth camera, shallow depth of field, soft cool light, grey metal workbench. The real-size toaster towers over tiny 2 cm workers; sizes never change.
+CREW: in EVERY shot two active crews of workers aged 20-50, men and women, mixed origins (light, olive, brown, dark skin), never one uniform group; one crew acts, the other guides or steadies. ORANGE coveralls, WHITE hard hats. Tools are true-to-life scale models (a drill or hammer about a forearm long); heavy parts move with hoists or carts. Nobody frozen, constant natural movement.
+Follow the shot list literally, add nothing. Exactly one toaster in every shot, same orientation. Keys, buttons, markings exactly like the real object, never invented. New part shown before fitting. Initial damage repaired by the end.
 
-[0-2s] Macro close-up: inside the slot of a chrome toaster, the heating element is blackened and snapped, the side panel dented, crumbs everywhere. A worker leans in with a flashlight.
-[2-5s] Crew sets up: two workers unscrew the side cover with nut drivers; a third pulls out the stuck crumb tray and sweeps the crumbs with a small brush.
-[5-8s] A worker taps the dent out from inside with a small body hammer while another braces the outside with a dolly block; two others pull the snapped element out with pliers.
-[8-10.5s] The crane lowers a new heating element into the slot; workers slide it in and fasten it with two tiny screws using screwdrivers.
-[10.5-12s] Workers polish the chrome side with polish paste and soft cloths, rubbing in circles until it mirrors the work lights.
-[12-15s] Toaster gleaming, dent gone. A worker pushes the lever down, the elements glow orange-red, two golden slices of toast pop up with a wisp of steam; workers cheer, camera pulls back.
+[0-2s] Macro on a cold unplugged two-slot toaster: the cracked black plastic lever grip slides outward on its flat metal tab under a gentle tug. The plug lies on the bench. Plastic rattle.
+[2-5s] A worker grips only the broken cap with padded pliers and pulls it horizontally toward the camera while the second crew steadies the toaster; the flat metal lever stays in its slot. Soft release.
+[5-8s] Workers brush the metal tab clean with a short nylon brush, chips falling into a tray. The tray leaves and a matching new grip arrives on a cart from the right. No tool enters the bread slots.
+[8-10.5s] Profile close-up: a height-adjustable cradle aligns the rectangular recess of the new grip with the flat tab while guides check the fit; the metal stem stays motionless.
+[10.5-12s] Push the new grip straight onto the tab with a padded block until seated, then retract the block to show a flush fit. Small click.
+[12-15s] Cut to the powered toaster with two bread slices loaded: a small rig presses the lever down and clears. Time cut to the end of the cycle: two golden slices and the lever pop up together with a clunk; both crews cheer, arms raised.
 
-SOUND: workshop ASMR, nut driver ratchet, small hammer taps on metal, cloth rubbing, the toaster lever clunk and a crisp pop at the end; quiet upbeat music, no copyrighted music.
-NEGATIVE: no human hands or fingers, nothing entering from outside the frame, no full-size people, no giant workers, no size changes, no invented or gibberish letters, symbols or buttons, no overlay text, no logos, watermark, weapons, gore, deformed or frozen figurine poses.
+SOUND: workshop ASMR, plastic rattle, soft release, nylon brushing, small click, a lever clunk and a crisp pop at the end; quiet upbeat music, no copyrighted music.
+NEGATIVE: human hands, nothing entering from outside, full-size people, giant workers, size changes, invented or gibberish letters, symbols or buttons, overlay text, logos, watermark, weapons, gore, deformed or frozen figurines.
 ```
 
 ## 024 — Game Controller (repair)
 
 ```
-Photorealistic tilt-shift macro video, vertical 9:16, 15 s in 6 quick-cut shots, slow smooth camera, shallow depth of field, soft cool light, grey brushed-metal workbench. The real-size game controller towers over tiny 2 cm workers (coin-on-edge height); sizes never change.
-CREW: workers aged 20 to 50, men and women, of different origins (light, olive, brown and dark skin), several skin tones visible in every shot, never a uniform group. All in ORANGE coveralls with reflective stripes and WHITE hard hats. Every tool is a true-to-life scale model with the same proportions to the worker as in reality (a drill or hammer about a forearm long, a ladder taller than the worker). Nobody stands frozen: constant natural movement (walking, bending, gesturing, checking work); idle workers pace or carry things.
-Follow the shot list literally; add nothing else. Keys, buttons, switches and markings must look exactly like the real object (real layout, real symbols), never invented.
+Photorealistic tilt-shift macro video, 9:16, 15 s, 6 quick cuts, slow smooth camera, shallow depth of field, soft cool light, grey metal workbench. The real-size game controller towers over tiny 2 cm workers; sizes never change.
+CREW: in EVERY shot two active crews of workers aged 20-50, men and women, mixed origins (light, olive, brown, dark skin), never one uniform group; one crew acts, the other guides or steadies. ORANGE coveralls, WHITE hard hats. Tools are true-to-life scale models (a drill or hammer about a forearm long); heavy parts move with hoists or carts. Nobody frozen, constant natural movement.
+Follow the shot list literally, add nothing. Exactly one game controller in every shot, same orientation. Keys, buttons, markings exactly like the real object, never invented. New part shown before fitting. Initial damage repaired by the end.
 
-[0-2s] Macro close-up: a white game controller with the standard four-button layout, a snapped thumbstick stump, a cracked shell and a missing button. A worker runs in and points at the stump.
-[2-5s] Two workers unscrew the back shell with mini Phillips screwdrivers while another pries the shell open with a plastic spudger; the green circuit board appears.
-[5-8s] On the board a worker melts the old thumbstick solder joints with a soldering iron while a colleague sucks the solder away with a desoldering pump; a small wisp of smoke rises.
-[8-10.5s] The crane lowers a new thumbstick onto the board; a worker solders its pins with the iron and tin solder wire while another holds it steady with tweezers.
-[10.5-12s] Workers press a new button in with their palms, fit the shell back on and tighten the screws; a worker wipes the shell with a cloth.
-[12-15s] Controller whole and pristine. A blue light bar glows and the controller gives a small vibration that makes the workers wobble and laugh; workers cheer, camera pulls back.
+[0-2s] Overhead macro on a powered-off game controller: a magnifier reveals a torn rubber edge on the left thumbstick cap, the intact right stick beside it for comparison. D-pad and buttons keep their real layout and symbols.
+[2-5s] Workers loop a soft sling beneath the rigid rim of the torn cap and a tiny hoist lifts the whole removable cap straight up with a quiet pop; the metal post stays in its socket.
+[5-8s] Side macro: workers sweep loose rubber crumbs outward from the bare seat with a small ESD brush into a catch tray, the bare post clearly visible. Dry brushing sound.
+[8-10.5s] A matching new black cap is lowered on the sling, its underside framed right above the post; the second crew holds two guide lines to keep it centered.
+[10.5-12s] The magnet pulls the cap into place with a crisp snap and the slack loop is slipped off; low angle shows both sticks at the same height.
+[12-15s] Overhead again: a worker pulls the left stick sideways with a soft line and releases it twice, each time it springs back to center with the cap firmly attached. Both crews reel in the line and raise their arms. Two soft taps.
 
-SOUND: workshop ASMR, screwdriver clicks, plastic snap of the shell, solder sizzle, a short buzzing vibration and a happy start-up chime at the end; quiet upbeat music, no copyrighted music.
-NEGATIVE: no human hands or fingers, nothing entering from outside the frame, no full-size people, no giant workers, no size changes, no invented or gibberish letters, symbols or buttons, no overlay text, no logos, watermark, weapons, gore, deformed or frozen figurine poses.
+SOUND: workshop ASMR, dry brushing, quiet pop, crisp magnetic snap, two soft taps at the end; quiet upbeat music, no copyrighted music.
+NEGATIVE: human hands, nothing entering from outside, full-size people, giant workers, size changes, invented or gibberish letters, symbols or buttons, overlay text, logos, watermark, weapons, gore, deformed or frozen figurines.
 ```
 

@@ -1,13 +1,13 @@
-Photorealistic tilt-shift macro video, vertical 9:16, 15 s in 6 quick-cut shots, slow smooth camera, shallow depth of field, soft cool light, grey brushed-metal workbench. The real-size desk lamp towers over tiny 2 cm workers (coin-on-edge height); sizes never change.
-CREW: workers aged 20 to 50, men and women, of different origins (light, olive, brown and dark skin), several skin tones visible in every shot, never a uniform group. All in ORANGE coveralls with reflective stripes and WHITE hard hats. Every tool is a true-to-life scale model with the same proportions to the worker as in reality (a drill or hammer about a forearm long, a ladder taller than the worker). Nobody stands frozen: constant natural movement (walking, bending, gesturing, checking work); idle workers pace or carry things.
-Follow the shot list literally; add nothing else. Keys, buttons, switches and markings must look exactly like the real object (real layout, real symbols), never invented.
+Photorealistic tilt-shift macro video, 9:16, 15 s, 6 quick cuts, slow smooth camera, shallow depth of field, soft cool light, grey metal workbench. The real-size desk lamp towers over tiny 2 cm workers; sizes never change.
+CREW: in EVERY shot two active crews of workers aged 20-50, men and women, mixed origins (light, olive, brown, dark skin), never one uniform group; one crew acts, the other guides or steadies. ORANGE coveralls, WHITE hard hats. Tools are true-to-life scale models (a drill or hammer about a forearm long); heavy parts move with hoists or carts. Nobody frozen, constant natural movement.
+Follow the shot list literally, add nothing. Exactly one desk lamp in every shot, same orientation. Keys, buttons, markings exactly like the real object, never invented. New part shown before fitting. Initial damage repaired by the end.
 
-[0-2s] Macro close-up: the head of a black articulated desk lamp drooping down, the bulb blackened and burnt, one arm spring snapped and dangling, frayed wire visible. A worker hurries in, pointing up.
-[2-5s] Crew sets up: a ladder against the lamp arm, a worker loosens the pivot bolt with an open-end wrench while two others hold the drooping head up with a pole.
-[5-8s] Two workers hook a new steel spring onto the arm pins with needle-nose pliers, pulling it with a lever bar; the arm rises and holds.
-[8-10.5s] A worker strips the frayed wire with mini wire strippers, twists the copper ends together and slides on heat-shrink tubing; another shrinks it with a heat gun.
-[10.5-12s] A worker at the top of the ladder unscrews the burnt bulb and screws in a new clean bulb; another wipes the lampshade with a cloth.
-[12-15s] The lamp stands upright and steady. A worker flips the switch, the bulb glows warm gold and lights the whole workbench with long shadows of the workers; they cheer, camera pulls back.
+[0-2s] Macro on a switched-off articulated black desk lamp: its head droops past a fixed wooden block. Rack focus to the gap behind the washer on the loose metal tilt pivot; a worker points at the gap. Creak.
+[2-5s] A crew raises a padded screw jack under the lamp shade until the head is level while the second crew guides the rim by hand. Thread squeak.
+[5-8s] Close side angle: a worker seats an open-end wrench on the left hex bolt head and holds it still while a guide aligns the washer on the opposite side. Metallic tick.
+[8-10.5s] From the nut side, a worker turns a six-point socket on a ratchet clockwise in short strokes while the wrench holds the bolt; the washer seats flat. Distinct clicks.
+[10.5-12s] Both tools are removed and the jack is lowered: daylight shows between the pad and the shade, which stays up on its own. Crews wheel the jack away.
+[12-15s] Same angle as shot 1: a worker clicks the original switch, the bulb lights; a worker tilts the shade slightly with a guide line and releases it, the head holds. A warm pool of light on the wood block, both crews wave in the beam.
 
-SOUND: workshop ASMR, wrench clicks, spring twang, soft electrical hum, switch click, a warm bulb buzz at the end; quiet upbeat music, no copyrighted music.
-NEGATIVE: no human hands or fingers, nothing entering from outside the frame, no full-size people, no giant workers, no size changes, no invented or gibberish letters, symbols or buttons, no overlay text, no logos, watermark, weapons, gore, deformed or frozen figurine poses.
+SOUND: workshop ASMR, creaks, thread squeak, wrench ticks, ratchet clicks, switch click, soft warm bulb buzz at the end; quiet upbeat music, no copyrighted music.
+NEGATIVE: human hands, nothing entering from outside, full-size people, giant workers, size changes, invented or gibberish letters, symbols or buttons, overlay text, logos, watermark, weapons, gore, deformed or frozen figurines.

@@ -49,19 +49,15 @@ FICHES = ROOT / "data" / "fiches.json"
 TEMPS = ["0-2s", "2-5s", "5-8s", "8-10.5s", "10.5-12s", "12-15s"]
 LIMITE = 2500  # caractères max d'un prompt Kling
 
-STYLE = ("Photorealistic tilt-shift macro video, vertical 9:16, 15 s in 6 quick-cut shots, slow smooth camera, shallow depth of field, "
-         "soft cool light, grey brushed-metal workbench. The real-size {obj} towers over tiny 2 cm workers (coin-on-edge height); "
-         "sizes never change.")
-EQUIPE = ("CREW: workers aged 20 to 50, men and women, of different origins (light, olive, brown and dark skin), "
-          "several skin tones visible in every shot, never a uniform group. "
-          "All in ORANGE coveralls with reflective stripes and WHITE hard hats. Every tool is a true-to-life scale model with the "
-          "same proportions to the worker as in reality (a drill or hammer about a forearm long, a ladder taller than the worker). "
-          "Nobody stands frozen: constant natural movement (walking, bending, gesturing, checking work); idle workers pace or carry things.")
-REGLE = ("Follow the shot list literally; add nothing else. Keys, buttons, switches and markings must look exactly like the real "
-         "object (real layout, real symbols), never invented.")
-NEGATIF = ("NEGATIVE: no human hands or fingers, nothing entering from outside the frame, no full-size people, no giant workers, "
-           "no size changes, no invented or gibberish letters, symbols or buttons, no overlay text, no logos, watermark, weapons, "
-           "gore, deformed or frozen figurine poses.")
+STYLE = ("Photorealistic tilt-shift macro video, 9:16, 15 s, 6 quick cuts, slow smooth camera, shallow depth of field, soft cool light, "
+         "grey metal workbench. The real-size {obj} towers over tiny 2 cm workers; sizes never change.")
+EQUIPE = ("CREW: in EVERY shot two active crews of workers aged 20-50, men and women, mixed origins (light, olive, brown, dark skin), "
+          "never one uniform group; one crew acts, the other guides or steadies. ORANGE coveralls, WHITE hard hats. Tools are true-to-life "
+          "scale models (a drill or hammer about a forearm long); heavy parts move with hoists or carts. Nobody frozen, constant natural movement.")
+REGLE = ("Follow the shot list literally, add nothing. Exactly one {obj} in every shot, same orientation. Keys, buttons, markings exactly "
+         "like the real object, never invented. New part shown before fitting. Initial damage repaired by the end.")
+NEGATIF = ("NEGATIVE: human hands, nothing entering from outside, full-size people, giant workers, size changes, invented or gibberish "
+           "letters, symbols or buttons, overlay text, logos, watermark, weapons, gore, deformed or frozen figurines.")
 
 
 def charger_fiches():
@@ -71,7 +67,7 @@ def charger_fiches():
 def build_prompt(fiche, objet):
     """Prompt complet (~2 300 caractères) pour Kling 3.0, 15 s, depuis la fiche de l'objet."""
     obj = objet.lower()
-    lines = [STYLE.format(obj=obj), EQUIPE, REGLE, ""]
+    lines = [STYLE.format(obj=obj), EQUIPE, REGLE.format(obj=obj), ""]
     for t, plan in zip(TEMPS, fiche["plans"]):
         lines.append(f"[{t}] {plan[0].upper() + plan[1:]}")
     lines += ["", f"SOUND: workshop ASMR, {fiche['son']}; quiet upbeat music, no copyrighted music.", NEGATIF]

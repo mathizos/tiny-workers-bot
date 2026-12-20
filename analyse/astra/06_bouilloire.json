@@ -1,0 +1,288 @@
+{
+  "analyses": [
+    {
+      "acces": "Piste sonore écoutée intégralement. Images fixes examinées toutes les 0,25 s, avec des vues complémentaires et les 12 dernières images consécutives. Pas de lecture continue synchronisée.",
+      "identite": {
+        "nom_de_la_video": "reel-002 (1).mp4",
+        "objet": "Bouilloire métallique à anse et couvercle",
+        "type": "Nettoyage extérieur",
+        "performance_signalee": "Bonne selon l’auteur",
+        "durée_totale_s": 10.041667,
+        "nombre_de_plans": 4
+      },
+      "chronometrage": "Analyse des changements de plan sur les 241 images à 24 images/s. Débuts aux images 0, 56, 119 et 180. Fins exclusives. Repères internes approximatifs.",
+      "son_global": "Bruitages au premier plan. Aucune musique ni parole clairement audible.",
+      "tableau_outil_matiere_geste": [
+        {
+          "plan": 1,
+          "repères_s": "0–2,333",
+          "outil": "Aucun outil identifiable",
+          "matière": "Bas de cuve métallique, dépôts bruns et trace claire verticale",
+          "geste": "Un ouvrier lève le bras vers la trace, les autres convergent",
+          "est-ce adapté ?": "oui",
+          "justification": "Le geste désigne la zone à traiter. Il ne permet pas d’identifier la nature des taches.",
+          "échelle": "Sans objet"
+        },
+        {
+          "plan": 2,
+          "repères_s": "2,333–4,958",
+          "outil": "Deux projecteurs orientables sur trépieds",
+          "matière": "Paroi métallique",
+          "geste": "Lever et orienter les lampes vers la cuve, éclairée vers 4 s",
+          "est-ce adapté ?": "oui",
+          "justification": "La lumière rasante fait ressortir les taches et la texture du métal.",
+          "échelle": "Pieds de chantier plausibles, têtes très larges par rapport aux porteurs."
+        },
+        {
+          "plan": 2,
+          "repères_s": "2,333–4,958",
+          "outil": "Appareil rouge sur roues, fonction incertaine",
+          "matière": "Flexible noir enroulé",
+          "geste": "Les ouvriers se placent autour du matériel et manipulent les boucles",
+          "est-ce adapté ?": "incertain",
+          "justification": "Aucun raccordement suivi jusqu’à la lance. Impossible de confirmer une pompe ou un compresseur.",
+          "échelle": "Volume plausible pour une machine mobile. Les boucles sont épaisses à côté des bras."
+        },
+        {
+          "plan": 2,
+          "repères_s": "2,333–4,958",
+          "outil": "Seau gris à anse",
+          "matière": "Contenu incertain",
+          "geste": "Posé au premier plan à droite, aucun transvasement visible",
+          "est-ce adapté ?": "incertain",
+          "justification": "Accessoire de nettoyage plausible, utilité non démontrée.",
+          "échelle": "Environ la moitié de la hauteur d’un ouvrier voisin, grand pour un seau à main."
+        },
+        {
+          "plan": 3,
+          "repères_s": "4,958–7,500",
+          "outil": "Lance de pulvérisation à poignée et buse en éventail, pression incertaine",
+          "matière": "Paroi métallique tachée, solution moussante blanche de composition incertaine",
+          "geste": "Diriger le jet vers le haut puis l’abaisser jusqu’au bord inférieur",
+          "est-ce adapté ?": "oui",
+          "justification": "Le dépôt de mousse suit la trajectoire du jet. Les bulles grossissent et la mousse coule sous son propre poids. Son efficacité sur une éventuelle corrosion reste inconnue.",
+          "échelle": "La lance dépasse la taille de son opérateur. Une lance longue est plausible, mais la poignée et le flexible semblent surdimensionnés."
+        },
+        {
+          "plan": 3,
+          "repères_s": "4,958–7,500",
+          "outil": "Seau vert",
+          "matière": "Contenu incertain",
+          "geste": "Les ouvriers se tiennent autour du seau",
+          "est-ce adapté ?": "incertain",
+          "justification": "Aucune prise de produit visible. Le seau gris précédent a disparu du cadre.",
+          "échelle": "Très grand par rapport aux ouvriers du premier plan."
+        },
+        {
+          "plan": 4,
+          "repères_s": "7,500–environ 9,5",
+          "outil": "Brosse rectangulaire à long manche clair et poils noirs",
+          "matière": "Métal brossé mouillé, matière et dureté des poils incertaines",
+          "geste": "Plaquer les poils, descendre par passes puis incliner la brosse pour atteindre le bord inférieur",
+          "est-ce adapté ?": "oui",
+          "justification": "Une brosse souple conviendrait au lavage. Le contact est lisible, mais la zone est déjà brillante au début du plan. Impossible de vérifier si la brosse enlève le dépôt brun.",
+          "échelle": "Le manche long permet d’atteindre le haut. La tête approche la longueur du torse et se manie difficilement à bout de bras."
+        },
+        {
+          "plan": 4,
+          "repères_s": "Vers 9,6–10,042",
+          "outil": "Buse noire de rinçage, modèle incertain",
+          "matière": "Paroi mouillée, liquide clair probablement de l’eau",
+          "geste": "Balayer la paroi de haut en bas avec un jet large depuis la gauche",
+          "est-ce adapté ?": "oui",
+          "justification": "Étape cohérente après le brossage. Le film se termine pendant le jet.",
+          "échelle": "Incertain, opérateur hors champ."
+        }
+      ],
+      "accroche_0_a_2_secondes": {
+        "ce_qu_on_voit": "Une ceinture de taches brunes couvre le bas de la bouilloire. Une traînée claire tranche sur le métal. Des ouvriers miniatures orange se dirigent vers elle.",
+        "le_probleme_est_visible_des_la_1ere_image": "oui",
+        "elements_qui_donnent_envie_de_rester": [
+          "Contraste entre le haut argenté et la base encrassée.",
+          "Le bras levé situe le défaut avant l’arrivée du matériel.",
+          "L’écart d’échelle se comprend dès les premiers pas."
+        ]
+      },
+      "plans": [
+        {
+          "plan": 1,
+          "debut_s": 0,
+          "fin_s": 2.333333,
+          "action_des_ouvriers": "Deux ouvriers arrivent de part et d’autre. Un troisième court depuis le premier plan. Le premier arrivé désigne la marque verticale, puis le groupe se rassemble au pied de la cuve.",
+          "outils": [],
+          "materiaux_utilises": [
+            "Métal d’aspect brossé, alliage incertain"
+          ],
+          "mouvement_de_camera": "Vue frontale presque fixe, légère plongée sur le plateau.",
+          "echelle_et_profondeur_de_champ": "Bouilloire presque entière, haut de l’anse coupé. Le flou du premier plan isole la base.",
+          "lumiere_et_decor": "Métal gris sur une table perforée, lumière diffuse froide.",
+          "nombre_d_ouvriers_visibles": "Environ 5 à la fin",
+          "ouvriers_toujours_en_mouvement": "Plusieurs marches et une course. L’ouvrier central reste un moment en place, bras levé.",
+          "diversite_de_l_equipe": "Combinaisons orange et casques blancs. Âges, genres et origines incertains à cette échelle.",
+          "son": "Petits pas secs espacés, puis bruits sourds.",
+          "defauts_ou_incoherences": [
+            "La trace claire attire le regard, mais son devenir est difficile à suivre après le changement d’angle."
+          ]
+        },
+        {
+          "plan": 2,
+          "debut_s": 2.333333,
+          "fin_s": 4.958333,
+          "action_des_ouvriers": "À gauche, le groupe s’affaire autour de l’appareil rouge. Au centre, des boucles noires apparaissent au sol. À droite et à gauche, les ouvriers lèvent les têtes des projecteurs. Deux faisceaux éclairent la cuve.",
+          "outils": [
+            {
+              "nom_precis": "Deux projecteurs orientables sur trépieds",
+              "materiau_travaille": "Paroi métallique",
+              "outil_adapte_au_materiau": "oui",
+              "taille_outil_par_rapport_a_l_ouvrier": "Pieds de chantier plausibles, têtes très larges par rapport aux porteurs."
+            },
+            {
+              "nom_precis": "Appareil rouge sur roues, fonction incertaine",
+              "materiau_travaille": "Flexible noir enroulé",
+              "outil_adapte_au_materiau": "incertain",
+              "taille_outil_par_rapport_a_l_ouvrier": "Volume plausible pour une machine mobile. Les boucles sont épaisses à côté des bras."
+            },
+            {
+              "nom_precis": "Seau gris à anse",
+              "materiau_travaille": "Contenu incertain",
+              "outil_adapte_au_materiau": "incertain",
+              "taille_outil_par_rapport_a_l_ouvrier": "Environ la moitié de la hauteur d’un ouvrier voisin, grand pour un seau à main."
+            }
+          ],
+          "materiaux_utilises": [
+            "Flexible noir, matière incertaine"
+          ],
+          "mouvement_de_camera": "Coupe vers la base de la cuve, angle oblique, cadre presque fixe.",
+          "echelle_et_profondeur_de_champ": "Matériel au point, ouvrier du fond flou. Le flanc occupe la droite du cadre.",
+          "lumiere_et_decor": "Deux reflets chauds apparaissent sur la surface grise et la table.",
+          "nombre_d_ouvriers_visibles": "Environ 6 à 7 selon l’instant",
+          "ouvriers_toujours_en_mouvement": "Non. La silhouette au fond à gauche reste presque immobile pendant le montage.",
+          "diversite_de_l_equipe": "Combinaisons orange et casques blancs. Âges, genres et origines incertains à cette échelle.",
+          "son": "Chocs, cliquetis, grincement aigu puis bruit léger de manipulation.",
+          "defauts_ou_incoherences": [
+            "Les supports se déploient très vite, sans assemblage lisible.",
+            "Le trajet du flexible entre l’appareil et la lance est perdu à la coupe."
+          ]
+        },
+        {
+          "plan": 3,
+          "debut_s": 4.958333,
+          "fin_s": 7.5,
+          "action_des_ouvriers": "À gauche, l’opérateur tient la lance à deux mains et abaisse le jet. Près du seau, un collègue lève le bras. Deux autres restent près de la cuve et à l’arrière. La mousse forme un arc puis descend jusqu’au plateau.",
+          "outils": [
+            {
+              "nom_precis": "Lance de pulvérisation à poignée et buse en éventail, pression incertaine",
+              "materiau_travaille": "Paroi métallique tachée, solution moussante blanche de composition incertaine",
+              "outil_adapte_au_materiau": "oui",
+              "taille_outil_par_rapport_a_l_ouvrier": "La lance dépasse la taille de son opérateur. Une lance longue est plausible, mais la poignée et le flexible semblent surdimensionnés."
+            },
+            {
+              "nom_precis": "Seau vert",
+              "materiau_travaille": "Contenu incertain",
+              "outil_adapte_au_materiau": "incertain",
+              "taille_outil_par_rapport_a_l_ouvrier": "Très grand par rapport aux ouvriers du premier plan."
+            }
+          ],
+          "materiaux_utilises": [
+            "Mousse blanche, produit incertain",
+            "Métal taché"
+          ],
+          "mouvement_de_camera": "Gros plan latéral fixe sur le jet et son point d’impact.",
+          "echelle_et_profondeur_de_champ": "Buse et bulles nettes, seau et ouvriers périphériques flous.",
+          "lumiere_et_decor": "Reflet froid sur la cuve, mousse blanche très visible sur les taches foncées.",
+          "nombre_d_ouvriers_visibles": "Environ 5",
+          "ouvriers_toujours_en_mouvement": "Non. L’opérateur change de posture, les ouvriers du fond et de droite restent presque au même endroit.",
+          "diversite_de_l_equipe": "Combinaisons orange et casques blancs. Âges, genres et origines incertains à cette échelle.",
+          "son": "Salves de souffle puissantes et répétées sur un jet visuellement presque continu.",
+          "defauts_ou_incoherences": [
+            "Le seau vert ne peut pas être relié avec certitude au seau gris.",
+            "La mousse masque la zone avant que le décollement des dépôts soit visible."
+          ]
+        },
+        {
+          "plan": 4,
+          "debut_s": 7.5,
+          "fin_s": 10.041667,
+          "action_des_ouvriers": "Un ouvrier à gauche frotte la cuve en hauteur puis au ras de la base. Un collègue observe au pied de la cuve. D’autres traversent le bas du cadre après le retrait de la brosse. Une buse entre en haut à gauche et rince.",
+          "outils": [
+            {
+              "nom_precis": "Brosse rectangulaire à long manche clair et poils noirs",
+              "materiau_travaille": "Métal brossé mouillé, matière et dureté des poils incertaines",
+              "outil_adapte_au_materiau": "oui",
+              "taille_outil_par_rapport_a_l_ouvrier": "Le manche long permet d’atteindre le haut. La tête approche la longueur du torse et se manie difficilement à bout de bras."
+            },
+            {
+              "nom_precis": "Buse noire de rinçage, modèle incertain",
+              "materiau_travaille": "Paroi mouillée, liquide clair probablement de l’eau",
+              "outil_adapte_au_materiau": "oui",
+              "taille_outil_par_rapport_a_l_ouvrier": "Incertain, opérateur hors champ."
+            }
+          ],
+          "materiaux_utilises": [
+            "Liquide clair, composition incertaine",
+            "Résidus blancs",
+            "Métal humide"
+          ],
+          "mouvement_de_camera": "Très gros plan presque tangent à la paroi, même prise pour le brossage et le rinçage.",
+          "echelle_et_profondeur_de_champ": "Gouttes, brins et reflets très lisibles. Ouvriers en retrait flous. Le reflet orange suit le mouvement du brosseur.",
+          "lumiere_et_decor": "Paroi humide et réfléchissante, plateau gris, éclairage plus froid qu’au plan 2.",
+          "nombre_d_ouvriers_visibles": "Environ 3 à 5 hors reflets",
+          "ouvriers_toujours_en_mouvement": "Non. Le brosseur est actif. Un observateur au fond à gauche demeure presque immobile.",
+          "diversite_de_l_equipe": "Combinaisons orange et casques blancs. Âges, genres et origines incertains à cette échelle.",
+          "son": "Frottements courts rythmés par les passes, puis souffle grave du jet, coupé en pleine action.",
+          "defauts_ou_incoherences": [
+            "La mousse abondante disparaît à la coupe de 7,5 s. Le métal est déjà brillant sous la brosse.",
+            "Pas de retour au cadrage initial pour vérifier la base entière."
+          ]
+        }
+      ],
+      "etapes_de_reparation": {
+        "ordre_des_etapes": [
+          "Repérage des taches",
+          "Installation de l’éclairage et du matériel",
+          "Pulvérisation de mousse",
+          "Brossage",
+          "Rinçage"
+        ],
+        "ordre_realiste": "Oui pour un nettoyage de surface. Le rinçage arrive après le brossage. L’action du produit entre les deux derniers plans reste incertaine.",
+        "la_reparation_est_credible_pour_un_professionnel": "Crédible comme lavage de salissures superficielles. Le film ne permet pas d’identifier de la rouille ni de conclure à un dérouillage. Le principal manque est la disparition des dépôts entre deux cadrages.",
+        "elements_ajoutes_pour_une_vraie_reparation": "Mousse blanche et liquide de rinçage. Aucun ajout structurel nécessaire pour le nettoyage montré.",
+        "correction_pour_prompt": "Conserver une tache brune en forme de croissant au ras du fond et le même angle de caméra. Les poils souples se courbent au contact. La première passe entraîne une mousse brunâtre et découvre une bande argentée de la largeur de la brosse. La deuxième élargit la bande. Le jet emporte le résidu. Revenir au cadre initial pendant la dernière seconde."
+      },
+      "fin_de_video": {
+        "duree_de_la_revelation_s": 0,
+        "precision": "Aucun plan dédié au résultat final. Le métal brillant est visible pendant les 2,542 dernières secondes, alors que le travail continue.",
+        "l_objet_fonctionne": "Fonction de chauffe non testée, hors sujet pour un lavage extérieur. Une zone propre et humide est visible, le tour complet de la base reste hors champ.",
+        "effet_satisfaisant": "Les gouttes et le reflet orange du brosseur rendent la brillance perceptible. Le dernier jet est encore actif à la dernière image."
+      },
+      "texte_et_symboles_sur_l_objet": "Aucune inscription, commande ou marque lisible. Aucun texte incrusté ni logo repéré.",
+      "points_forts": [
+        "Le spectateur sait dès le départ quelle partie doit changer.",
+        "Le meilleur geste se situe entre 5 et 7,5 s. La mousse se dépose exactement là où le jet frappe, puis coule avec un léger retard.",
+        "Les frottements courts permettent de distinguer les passes de la brosse à l’oreille."
+      ],
+      "points_faibles": [
+        "L’installation occupe 2,625 s, soit 26 % du film, sans montrer le raccordement.",
+        "Plusieurs ouvriers restent spectateurs.",
+        "Le plan de brossage commence sur du métal déjà brillant. Le rinçage se termine hors vidéo."
+      ],
+      "hypothese_de_performance": "La mousse donne un résultat visible dès le premier contact et continue de bouger après le passage de la lance. Cette transformation peut soutenir l’attention. Sans données de rétention, son effet sur la performance reste incertain.",
+      "note_sur_10": {
+        "accroche": 9,
+        "realisme_des_outils": 7,
+        "credibilite_de_la_reparation": 7,
+        "mouvement_des_ouvriers": 6,
+        "fin_satisfaisante": 6,
+        "global": 7
+      }
+    }
+  ],
+  "comparaison_finale": null,
+  "fiches_prompt": null,
+  "questions_ou_incertitudes": [
+    "Alliage de la cuve et nature des traces brunes et blanches",
+    "Fonction de l’appareil rouge et raccordement à la lance",
+    "Composition de la mousse et dureté des poils",
+    "État final de la zone initialement désignée"
+  ]
+}

@@ -1,0 +1,361 @@
+{
+  "analyses": [
+    {
+      "acces": "Piste sonore écoutée en entier. Images fixes horodatées toutes les 0,25 s et vues complémentaires autour des gestes et des coupes, jusqu’à la dernière image. Pas de lecture audiovisuelle continue synchronisée.",
+      "identite": {
+        "nom_de_la_video": "reel-011.mp4",
+        "objet": "Burger géant et chantier miniature",
+        "type": "Mise en scène de manutention et de construction, objectif précis incertain",
+        "performance_signalee": "Faible selon l’auteur",
+        "durée_totale_s": 15.041667,
+        "nombre_de_plans": 5
+      },
+      "chronometrage": "Détection des coupes sur les 361 images à 24 images/s. Débuts aux images 0, 56, 119, 191 et 271. Fins exclusives. Le changement lumineux à 10,458 s correspond aux étincelles dans le même cadrage. Les repères de gestes et les effectifs restent approximatifs.",
+      "tableau_outil_matiere_geste": [
+        {
+          "plan": 1,
+          "repères_s": "0–2,333",
+          "outil": "Rouleau de papier imprimé",
+          "matière": "Feuille sur table métallique",
+          "geste": "Un ouvrier accompagne le rouleau vers la droite et découvre le dessin",
+          "est-ce adapté ?": "oui",
+          "justification": "Le papier reste étalé derrière le rouleau. Les traits ne permettent pas de prévoir la tâche suivante.",
+          "échelle": "Rouleau presque aussi haut qu’un ouvrier. Assistance au déplacement incertaine."
+        },
+        {
+          "plan": 2,
+          "repères_s": "2,333–4,958",
+          "outil": "Mât équipé de projecteurs",
+          "matière": "Zone de manutention",
+          "geste": "Le mât se déploie et les lampes éclairent la scène",
+          "est-ce adapté ?": "oui",
+          "justification": "Le faisceau devient visible, sans effet identifiable sur le burger.",
+          "échelle": "Échelle plausible pour un éclairage de chantier."
+        },
+        {
+          "plan": 2,
+          "repères_s": "2,333–4,958",
+          "outil": "Grue sur chenilles",
+          "matière": "Charge incertaine",
+          "geste": "Déployer la flèche vers la palette, crochet à vide",
+          "est-ce adapté ?": "incertain",
+          "justification": "Aucune élingue ne relie le crochet à la charge.",
+          "échelle": "Gabarit plausible près du chariot, très petit par rapport au burger."
+        },
+        {
+          "plan": 2,
+          "repères_s": "2,333–4,958",
+          "outil": "Chariot élévateur",
+          "matière": "Palette chargée de petits éléments clairs, contenu incertain",
+          "geste": "Approcher les fourches de la palette par la droite",
+          "est-ce adapté ?": "oui",
+          "justification": "Le chariot convient à la palette. La prise et le transport ne sont pas suivis jusqu’au bout.",
+          "échelle": "Cabine et palette plausibles par rapport au passant."
+        },
+        {
+          "plan": 3,
+          "repères_s": "4,958–7,958",
+          "outil": "Câble vertical, crochet et plateau suspendu",
+          "matière": "Petite plateforme rectangulaire, matériau incertain",
+          "geste": "Maintenir le plateau au-dessus du stock pendant que les ouvriers font des signes",
+          "est-ce adapté ?": "incertain",
+          "justification": "Le câble central se prolonge visuellement sous le burger. La grue de droite a son propre crochet libre. Aucun point de levage du burger identifiable.",
+          "échelle": "Le plateau est proportionné à une petite charge, sa fonction pour le burger reste incertaine."
+        },
+        {
+          "plan": 3,
+          "repères_s": "Vers 5,5–7,958",
+          "outil": "Moyen de levage du burger incertain",
+          "matière": "Burger entier déjà assemblé",
+          "geste": "Le burger descend depuis le haut du cadre, sans appui visible à la coupe",
+          "est-ce adapté ?": "incertain",
+          "justification": "L’équipe guide une descente, mais aucun support ne vient se poser sur la table à l’image.",
+          "échelle": "Le burger dépasse largement les engins montrés."
+        },
+        {
+          "plan": 4,
+          "repères_s": "7,958–11,292",
+          "outil": "Échafaudages métalliques à plateformes",
+          "matière": "Flanc du burger et bord du steak",
+          "geste": "Un ouvrier grimpe à gauche. Deux autres arrivent au sol devant la structure.",
+          "est-ce adapté ?": "oui",
+          "justification": "Les plateformes donnent accès aux étages du burger miniature. Celle où apparaissent les étincelles reste sans opérateur visible.",
+          "échelle": "Barreaux et hauteur des niveaux globalement compatibles avec les ouvriers."
+        },
+        {
+          "plan": 4,
+          "repères_s": "9,625–11,292",
+          "outil": "Lien souple torsadé, câble ou corde incertain",
+          "matière": "Rebord de la plateforme devant le steak",
+          "geste": "L’ouvrier de droite tient le lien depuis le sol. Le lien passe sur la plateforme. Son extrémité est difficile à suivre.",
+          "est-ce adapté ?": "incertain",
+          "justification": "Aucune fiche, prise ou connexion à un appareil identifiable. Le lien ne permet pas à lui seul de reconnaître une rallonge.",
+          "échelle": "Diamètre visible dans une main. Longueur totale incertaine."
+        },
+        {
+          "plan": 4,
+          "repères_s": "9,958–10,667",
+          "outil": "Source des étincelles incertaine, effet de soudage apparent",
+          "matière": "Métal de la plateforme ou steak derrière, cible incertaine",
+          "geste": "Des gerbes jaillissent vers la gauche. Les deux ouvriers restent en bas, bras levés.",
+          "est-ce adapté ?": "non",
+          "justification": "Souder de la viande n’a pas de fonction culinaire. Si le métal est la cible, aucun joint, outil en main ni résultat ne permet de lire une opération de soudage.",
+          "échelle": "Aucune torche identifiable à mesurer."
+        },
+        {
+          "plan": 5,
+          "repères_s": "11,292–15,042",
+          "outil": "Montant vertical et barreaux apparents",
+          "matière": "Flanc de pain, mie et croûte",
+          "geste": "Les ouvriers s’agrippent et prennent appui près de la croûte",
+          "est-ce adapté ?": "incertain",
+          "justification": "L’escalade est lisible. Aucun outil ne transforme le pain et la fixation des barreaux reste indistincte.",
+          "échelle": "Plusieurs appuis paraissent espacés de la hauteur du torse."
+        }
+      ],
+      "verification_des_remarques": {
+        "soudure_du_steak": "L’impression de soudure sur le steak est compréhensible. À 9,958 s, le premier flash observé se superpose au bord inférieur du steak, juste au-dessus de la plateforme. Les montants masquent une partie de la zone. La cible réelle reste incertaine.",
+        "rallonge": "À 9,625 s, un lien torsadé relie visuellement la main de l’ouvrier au bord de la plateforme. Rallonge électrique, verdict incertain. Aucune prise ni torche identifiable.",
+        "lisibilite_du_geste": "Critique confirmée. On voit la main tenir le lien et le collègue lever le bras. Le spectateur ne peut pas suivre un outil de la main au point de contact. Après les gerbes, une lueur bleue reste visible à 11,167 s sans changement identifiable du steak ou du métal."
+      },
+      "accroche_0_a_2_secondes": {
+        "ce_qu_on_voit": "Un rouleau traverse une ouverture sombre et découvre un dessin géométrique sur un établi. À l’arrière, les deux amas restent flous. Le burger complet devient identifiable au plan suivant à 2,333 s.",
+        "le_probleme_est_visible_des_la_1ere_image": "non",
+        "elements_qui_donnent_envie_de_rester": [
+          "L’ouverture encadre le mouvement du rouleau.",
+          "Les rangées de trous donnent une profondeur et une échelle au chantier."
+        ]
+      },
+      "plans": [
+        {
+          "plan": 1,
+          "debut_s": 0,
+          "fin_s": 2.333333,
+          "action_des_ouvriers": "Un ouvrier se déplace devant le rouleau. D’autres apparaissent dans l’axe de la table et à droite. La feuille se déploie de gauche à droite.",
+          "outils": [
+            {
+              "nom_precis": "Rouleau de papier imprimé",
+              "materiau_travaille": "Feuille sur table métallique",
+              "outil_adapte_au_materiau": "oui",
+              "taille_outil_par_rapport_a_l_ouvrier": "Rouleau presque aussi haut qu’un ouvrier. Assistance au déplacement incertaine."
+            }
+          ],
+          "materiaux_utilises": [
+            "Papier",
+            "Matière rosée incertaine"
+          ],
+          "mouvement_de_camera": "Vue rasante à travers une ouverture sombre en arche, caméra presque fixe.",
+          "echelle_et_profondeur_de_champ": "Premier plan sombre et flou, trous filetés en perspective, rouleau net.",
+          "lumiere_et_decor": "Table métallique perforée. Au fond, amas rosé à gauche et pièce de pain apparente à droite.",
+          "nombre_d_ouvriers_visibles": "Environ 3 au début",
+          "ouvriers_toujours_en_mouvement": "Le premier ouvrier avance puis sort du champ. Activité des autres incertaine.",
+          "diversite_de_l_equipe": "Tenues orange, casques blancs. Âges, genres et origines incertains à cette échelle.",
+          "son": "Bruissement de papier, petits chocs et frottements.",
+          "defauts_ou_incoherences": [
+            "L’arche masque les bords. Le dessin ne permet pas de reconnaître une tâche précise."
+          ]
+        },
+        {
+          "plan": 2,
+          "debut_s": 2.333333,
+          "fin_s": 4.958333,
+          "action_des_ouvriers": "Un mât monte près de la grue. La flèche se déplie. Un chariot arrive par la droite près de la palette. Un ouvrier traverse le premier plan.",
+          "outils": [
+            {
+              "nom_precis": "Mât équipé de projecteurs",
+              "materiau_travaille": "Zone de manutention",
+              "outil_adapte_au_materiau": "oui",
+              "taille_outil_par_rapport_a_l_ouvrier": "Échelle plausible pour un éclairage de chantier."
+            },
+            {
+              "nom_precis": "Grue sur chenilles",
+              "materiau_travaille": "Charge incertaine",
+              "outil_adapte_au_materiau": "incertain",
+              "taille_outil_par_rapport_a_l_ouvrier": "Gabarit plausible près du chariot, très petit par rapport au burger."
+            },
+            {
+              "nom_precis": "Chariot élévateur",
+              "materiau_travaille": "Palette chargée de petits éléments clairs, contenu incertain",
+              "outil_adapte_au_materiau": "oui",
+              "taille_outil_par_rapport_a_l_ouvrier": "Cabine et palette plausibles par rapport au passant."
+            }
+          ],
+          "materiaux_utilises": [
+            "Palette d’aspect bois",
+            "Petits éléments clairs non identifiés"
+          ],
+          "mouvement_de_camera": "Plan large au niveau du plateau, déplacement latéral.",
+          "echelle_et_profondeur_de_champ": "Engins nets devant un burger entier légèrement flou.",
+          "lumiere_et_decor": "Table grise réfléchissante, faisceau froid depuis la gauche.",
+          "nombre_d_ouvriers_visibles": "1 piéton identifiable, conducteurs incertains",
+          "ouvriers_toujours_en_mouvement": "Le piéton marche. Les mouvements les plus visibles viennent des machines.",
+          "diversite_de_l_equipe": "Tenues orange, casques blancs. Âges, genres et origines incertains à cette échelle.",
+          "son": "Choc sec, grincement mécanique, roulement et bips.",
+          "defauts_ou_incoherences": [
+            "Le burger est déjà monté. Aucune garniture manquante ni défaut clair.",
+            "Le contenu de la palette ne rejoint pas le burger à l’image."
+          ]
+        },
+        {
+          "plan": 3,
+          "debut_s": 4.958333,
+          "fin_s": 7.958333,
+          "action_des_ouvriers": "Autour du plateau suspendu, les ouvriers lèvent les bras. Un burger entier descend au-dessus du groupe. Le crochet de la grue de droite reste distinct du câble central.",
+          "outils": [
+            {
+              "nom_precis": "Câble vertical, crochet et plateau suspendu",
+              "materiau_travaille": "Petite plateforme rectangulaire, matériau incertain",
+              "outil_adapte_au_materiau": "incertain",
+              "taille_outil_par_rapport_a_l_ouvrier": "Le plateau est proportionné à une petite charge, sa fonction pour le burger reste incertaine."
+            },
+            {
+              "nom_precis": "Moyen de levage du burger incertain",
+              "materiau_travaille": "Burger entier déjà assemblé",
+              "outil_adapte_au_materiau": "incertain",
+              "taille_outil_par_rapport_a_l_ouvrier": "Le burger dépasse largement les engins montrés."
+            }
+          ],
+          "materiaux_utilises": [
+            "Pain au sésame",
+            "Galettes brunes",
+            "Garnitures verte, jaune et blanche de nature exacte incertaine"
+          ],
+          "mouvement_de_camera": "Vue frontale large, léger rapprochement apparent.",
+          "echelle_et_profondeur_de_champ": "Les ouvriers restent minuscules en bas. Le burger finit par occuper presque toute la largeur.",
+          "lumiere_et_decor": "Deux tours de projecteurs sur fond gris, reflets sur la table.",
+          "nombre_d_ouvriers_visibles": "Environ 8 à 10",
+          "ouvriers_toujours_en_mouvement": "Plusieurs lèvent les bras puis gardent leur position. Peu de déplacements à la fin.",
+          "diversite_de_l_equipe": "Tenues orange, casques blancs. Âges, genres et origines incertains à cette échelle.",
+          "son": "Bruit mécanique grave, frottements métalliques, son aigu en fin de descente.",
+          "defauts_ou_incoherences": [
+            "La continuité entre le burger du fond et celui qui descend est incertaine.",
+            "À 7,917 s, un vide subsiste sous le pain. La pose est élidée."
+          ]
+        },
+        {
+          "plan": 4,
+          "debut_s": 7.958333,
+          "fin_s": 11.291667,
+          "action_des_ouvriers": "À gauche, un ouvrier se tient sur la tour arrière. Deux ouvriers arrivent au sol et lèvent les bras. Celui de droite tient un lien. Des étincelles se projettent depuis la plateforme devant le steak, puis une lueur bleue persiste.",
+          "outils": [
+            {
+              "nom_precis": "Échafaudages métalliques à plateformes",
+              "materiau_travaille": "Flanc du burger et bord du steak",
+              "outil_adapte_au_materiau": "oui",
+              "taille_outil_par_rapport_a_l_ouvrier": "Barreaux et hauteur des niveaux globalement compatibles avec les ouvriers."
+            },
+            {
+              "nom_precis": "Lien souple torsadé, câble ou corde incertain",
+              "materiau_travaille": "Rebord de la plateforme devant le steak",
+              "outil_adapte_au_materiau": "incertain",
+              "taille_outil_par_rapport_a_l_ouvrier": "Diamètre visible dans une main. Longueur totale incertaine."
+            },
+            {
+              "nom_precis": "Source des étincelles incertaine, effet de soudage apparent",
+              "materiau_travaille": "Métal de la plateforme ou steak derrière, cible incertaine",
+              "outil_adapte_au_materiau": "non",
+              "taille_outil_par_rapport_a_l_ouvrier": "Aucune torche identifiable à mesurer."
+            }
+          ],
+          "materiaux_utilises": [
+            "Métal apparent",
+            "Steak apparent",
+            "Lien torsadé"
+          ],
+          "mouvement_de_camera": "Gros plan latéral assez stable, centré sur la plateforme.",
+          "echelle_et_profondeur_de_champ": "Les montants coupent la vue du point lumineux. Les mains sont visibles bien en dessous.",
+          "lumiere_et_decor": "Métal gris, pain brun, flash blanc et projections orange.",
+          "nombre_d_ouvriers_visibles": "3",
+          "ouvriers_toujours_en_mouvement": "Les deux au sol marchent puis restent bras levés. Celui de gauche en hauteur change peu de posture.",
+          "diversite_de_l_equipe": "Tenues orange, casques blancs. Âges, genres et origines incertains à cette échelle.",
+          "son": "Impacts sourds, souffle bref puis crépitement sec au moment des gerbes.",
+          "defauts_ou_incoherences": [
+            "Aucun ouvrier visible au point lumineux. Le geste et l’effet sont spatialement séparés.",
+            "Aucun cordon de soudure, aucune modification lisible de la viande ou de la plateforme."
+          ]
+        },
+        {
+          "plan": 5,
+          "debut_s": 11.291667,
+          "fin_s": 15.041667,
+          "action_des_ouvriers": "Deux à trois ouvriers à la fois montent le long d’une tige verticale. Les pieds prennent appui près du pain. La dernière image montre encore l’ascension.",
+          "outils": [
+            {
+              "nom_precis": "Montant vertical et barreaux apparents",
+              "materiau_travaille": "Flanc de pain, mie et croûte",
+              "outil_adapte_au_materiau": "incertain",
+              "taille_outil_par_rapport_a_l_ouvrier": "Plusieurs appuis paraissent espacés de la hauteur du torse."
+            }
+          ],
+          "materiaux_utilises": [
+            "Pain",
+            "Structure métallique apparente"
+          ],
+          "mouvement_de_camera": "Très gros plan vertical, suivi des grimpeurs le long de la paroi.",
+          "echelle_et_profondeur_de_champ": "Mie poreuse à gauche, croûte au centre, ouvriers et treillis à droite.",
+          "lumiere_et_decor": "Fond gris froid et flanc de pain chaud très détaillé.",
+          "nombre_d_ouvriers_visibles": "2 à 3 selon le cadrage",
+          "ouvriers_toujours_en_mouvement": "Les grimpeurs alternent les appuis. Le contact exact des mains et pieds reste parfois incertain.",
+          "diversite_de_l_equipe": "Tenues orange, casques blancs. Âges, genres et origines incertains à cette échelle.",
+          "son": "Une voix crie « Steady! » trois fois. Des claquements et petits chocs accompagnent la montée.",
+          "defauts_ou_incoherences": [
+            "Le passage de la paroi courbe à une face verticale de mie manque de repère commun.",
+            "La montée occupe les 3,75 dernières secondes sans montrer la destination ni le burger fini."
+          ]
+        }
+      ],
+      "etapes_de_reparation": {
+        "ordre_des_etapes": [
+          "Déploiement du dessin",
+          "Présentation des engins devant un burger déjà assemblé",
+          "Descente d’un burger entier",
+          "Intervention lumineuse au niveau du steak",
+          "Ascension du pain"
+        ],
+        "ordre_realiste": "Non pour un assemblage culinaire. Le burger apparaît complet avant les interventions. La pose et l’effet du travail des ouvriers restent invisibles.",
+        "la_reparation_est_credible_pour_un_professionnel": "Aucun défaut initial identifiable. Même dans la logique du chantier miniature, aucune charge ne passe clairement des fourches ou du crochet à sa place dans le burger.",
+        "elements_ajoutes_pour_une_vraie_reparation": "Aucun ingrédient ou élément de fixation ajouté de manière vérifiable.",
+        "correction_pour_prompt": [
+          "Montrer dès le départ un steak décalé sur le pain inférieur, avec une portion du pain à découvert.",
+          "Cadrer de profil deux ouvriers et leurs spatules alimentaires plates. Les lames passent sous le bord du steak. Les ouvriers poussent ensemble. Le steak glisse jusqu’au centre et les spatules ressortent.",
+          "Réutiliser la grue pour une seule tâche visible. Une plateforme alimentaire suspendue apporte le pain supérieur. Deux guides le font glisser au-dessus de la garniture. La plateforme vide repart.",
+          "Remplacer l’ascension finale par un retour à l’angle initial. Le pain supérieur se tasse légèrement, le fromage déborde et le burger reste centré."
+        ]
+      },
+      "fin_de_video": {
+        "duree_de_la_revelation_s": 0,
+        "duree_du_dernier_plan_s": 3.75,
+        "l_objet_fonctionne": "Aucun test fonctionnel pertinent. Le résultat attendu serait un assemblage terminé et visible. Le burger entier est montré avant les travaux puis disparaît du cadre.",
+        "effet_satisfaisant": "Les appels et les appuis rythment la montée. La vidéo se coupe avant l’arrivée des grimpeurs."
+      },
+      "texte_et_symboles_sur_l_objet": "Aucun logo ou texte lisible sur le burger. Les lignes et cercles du document ne permettent pas de vérifier un plan de montage.",
+      "points_forts": [
+        "Contraste d’échelle immédiatement lisible quand le burger descend.",
+        "Les projecteurs encadrent la charge et les gestes de guidage.",
+        "La mie et la croûte se distinguent particulièrement bien dans le dernier plan."
+      ],
+      "points_faibles": [
+        "Le produit paraît déjà fini à 2,333 s.",
+        "L’effet le plus spectaculaire est séparé des mains et ne laisse aucune trace de travail lisible.",
+        "Un quart du temps est consacré à une ascension sans arrivée."
+      ],
+      "hypothese_de_performance": "Le spectateur peut reconnaître le burger très tôt sans savoir ce que l’équipe doit accomplir. La fin ne résout pas cette question. L’impact sur les vues reste incertain sans données de rétention.",
+      "note_sur_10": {
+        "accroche": 4,
+        "realisme_des_outils": 3,
+        "credibilite_de_la_reparation": 2,
+        "mouvement_des_ouvriers": 6,
+        "fin_satisfaisante": 2,
+        "global": 3.4
+      }
+    }
+  ],
+  "comparaison_finale": null,
+  "fiches_prompt": null,
+  "questions_ou_incertitudes": [
+    "Fonction du plateau suspendu sous le burger",
+    "Nature et raccordement du lien torsadé",
+    "Source des étincelles et cible exacte",
+    "Objectif de l’ascension finale"
+  ]
+}

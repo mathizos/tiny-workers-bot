@@ -1,0 +1,3460 @@
+{
+  "analyses": [
+    {
+      "identite": {
+        "nom_de_la_video": "video_concurrent_1 — Tiny Workers & Damaged Earbuds",
+        "compte": "@miniworld2812",
+        "fichier": "RPReplay_Final1797723939.mp4",
+        "objet": "Écouteur intra-auriculaire sans fil noir",
+        "type": "Réparation et restauration esthétique",
+        "duree_totale_capture_s": 13.11,
+        "debut_du_reel_dans_la_capture_s": 3.23,
+        "duree_utile_observee_s": 9.88,
+        "nombre_de_plans": 3,
+        "nombre_de_sequences_narratives": 6,
+        "durée_totale_s": 13.11
+      },
+      "methode": "Piste audio écoutée intégralement. Images horodatées sur toute la durée, avec examen ciblé jusqu’à 60 images/s. Les temps sont relatifs au Reel sauf mention du fichier. Les limites des plans correspondent au milieu estimé des fondus.",
+      "verdict_principal": "Le chantier est lisible et la LED confirme la mise sous tension. La reconnexion interne reste invisible. Plusieurs outils reconnaissables sont employés sur une matière inadaptée.",
+      "tableau_prioritaire_outils_matieres_gestes": [
+        {
+          "id": 1,
+          "debut_s": 0.3,
+          "fin_s": 2.3,
+          "outil": "Camion-grue avec élingues",
+          "matiere": "Grille à mailles d'apparence métallique",
+          "geste": "Lever et transporter la grille neuve",
+          "est_ce_adapte": "Oui",
+          "echelle": "Cohérente pour un engin collectif",
+          "analyse_specialiste": "La pièce dépasse la capacité de manutention d'un seul ouvrier."
+        },
+        {
+          "id": 2,
+          "debut_s": 0.4,
+          "fin_s": 4.4,
+          "outil": "Nacelle à ciseaux",
+          "matiere": "Flanc de la coque",
+          "geste": "Élever les ouvriers à hauteur de la fissure",
+          "est_ce_adapte": "Oui",
+          "echelle": "Plateforme et garde-corps proportionnés",
+          "analyse_specialiste": "L'accès en hauteur est justifié."
+        },
+        {
+          "id": 3,
+          "debut_s": 0.9,
+          "fin_s": 4.4,
+          "outil": "Échafaudage avec échelle",
+          "matiere": "Face circulaire abîmée",
+          "geste": "Maintenir un poste de travail face à la grille",
+          "est_ce_adapte": "Oui",
+          "echelle": "Cohérente",
+          "analyse_specialiste": "Le support explique comment l'ouvrier atteint la grille."
+        },
+        {
+          "id": 4,
+          "debut_s": 1.8,
+          "fin_s": 4.5,
+          "outil": "Lances à flamme bleue, type exact incertain",
+          "matiere": "Coque noire, plastique probable",
+          "geste": "Diriger les flammes vers les fissures",
+          "est_ce_adapte": "Non",
+          "echelle": "Certaines lances dépassent la longueur d'un bras",
+          "analyse_specialiste": "Risque de déformation de la coque. Montrer plutôt le remplacement de la coque avec une spatule en nylon."
+        },
+        {
+          "id": 5,
+          "debut_s": 2.5,
+          "fin_s": 4.5,
+          "outil": "Pointe produisant des étincelles, outil incertain",
+          "matiere": "Jonction fissurée",
+          "geste": "Appliquer la pointe contre la fissure",
+          "est_ce_adapte": "Incertain",
+          "echelle": "Incertain",
+          "analyse_specialiste": "Les étincelles ne permettent pas d'identifier un fer à souder. Pour une reconnexion, cadrer la panne fine, le fil et la pastille du circuit."
+        },
+        {
+          "id": 6,
+          "debut_s": 3,
+          "fin_s": 4.5,
+          "outil": "Brucelles métalliques",
+          "matiere": "Grille et fils adjacents",
+          "geste": "Guider la pièce suspendue",
+          "est_ce_adapte": "Oui pour le guidage",
+          "echelle": "Surdimensionnées, opérateur invisible",
+          "analyse_specialiste": "Préférer des brucelles tenues par un ouvrier ou une pince sur bras mécanique visible."
+        },
+        {
+          "id": 7,
+          "debut_s": 3.3,
+          "fin_s": 4.5,
+          "outil": "Bras articulé, fixation exacte incertaine",
+          "matiere": "Grille de remplacement",
+          "geste": "Accompagner la descente",
+          "est_ce_adapte": "Oui en principe",
+          "echelle": "Crédible pour un appareil collectif",
+          "analyse_specialiste": "La descente rend le remplacement compréhensible. La fixation finale reste incertaine."
+        },
+        {
+          "id": 8,
+          "debut_s": 4.9,
+          "fin_s": 6.7,
+          "outil": "Deux polisseuses rotatives",
+          "matiere": "Coque noire satinée",
+          "geste": "Appliquer les disques à plat",
+          "est_ce_adapte": "Oui sous conditions",
+          "echelle": "Grandes machines tenues à deux mains",
+          "analyse_specialiste": "Tampon et vitesse inconnus. Un abrasif trop agressif altérerait le fini mat."
+        },
+        {
+          "id": 9,
+          "debut_s": 5,
+          "fin_s": 6.8,
+          "outil": "Aérographe à godet supérieur, modèle incertain",
+          "matiere": "Coque noire et liquide incertain",
+          "geste": "Pulvériser une brume",
+          "est_ce_adapte": "Incertain",
+          "echelle": "Surdimensionné, opérateur hors cadre",
+          "analyse_specialiste": "Si le produit est une peinture, séparer pulvérisation et essuyage."
+        },
+        {
+          "id": 10,
+          "debut_s": 5,
+          "fin_s": 6.8,
+          "outil": "Chiffons bleus, fibre incertaine",
+          "matiere": "Coque et extrémité réfléchissante",
+          "geste": "Essuyer à deux mains en mouvements alternatifs",
+          "est_ce_adapte": "Oui",
+          "echelle": "Bonne",
+          "analyse_specialiste": "Geste très lisible. Préciser un chiffon non pelucheux dans le prompt."
+        },
+        {
+          "id": 11,
+          "debut_s": 7.1,
+          "fin_s": 7.9,
+          "outil": "Câbles jaunes et sondes, connecteur exact incertain",
+          "matiere": "Pastilles dorées",
+          "geste": "Établir le contact puis retirer les sondes",
+          "est_ce_adapte": "Oui en principe",
+          "echelle": "Câbles épais mais lisibles",
+          "analyse_specialiste": "La source et le brochage restent inconnus. Montrer un banc de test avec contacts à ressort."
+        }
+      ],
+      "accroche_0_a_2_secondes": {
+        "ce_qu_on_voit": "Écouteur seul sur un établi rayé, coque fissurée, grille dégradée et fil pendant. Les engins jaunes arrivent après environ 0,3 s.",
+        "le_probleme_est_visible_des_la_premiere_image": "Oui, dès la première image du Reel.",
+        "elements_qui_donnent_envie_de_rester": [
+          "Objet familier très abîmé",
+          "Contraste entre le noir et le jaune",
+          "Arrivée rapide des équipes",
+          "Curiosité sur la possibilité de le restaurer"
+        ]
+      },
+      "plans": [
+        {
+          "plan": 1,
+          "titre": "Dégât, installation et réparation",
+          "debut_s": 0,
+          "fin_s": 4.72,
+          "debut_fichier_s": 3.23,
+          "fin_fichier_s": 7.95,
+          "action_des_ouvriers": [
+            "0,00–0,30 s — Présentation de l'écouteur seul.",
+            "0,30–1,50 s — Arrivée des véhicules et installation des plateformes.",
+            "1,50–2,70 s — La grue apporte la grille. Les ouvriers se répartissent à gauche sur la nacelle et à droite sur l'échafaudage.",
+            "2,70–4,72 s — Au sommet, un ouvrier masqué applique une pointe. Deux ouvriers au sol dirigent des flammes vers la coque. Les brucelles guident la grille. Une équipe déplace une pièce sur palette."
+          ],
+          "outils": [
+            "Camion-grue avec élingues",
+            "Nacelle à ciseaux",
+            "Échafaudage avec échelle",
+            "Lances à flamme bleue, type exact incertain",
+            "Pointe produisant des étincelles, outil incertain",
+            "Brucelles métalliques",
+            "Bras articulé, fixation exacte incertaine"
+          ],
+          "materiaux_utilises": [
+            "Grille à mailles d'apparence métallique",
+            "Flanc de la coque",
+            "Face circulaire abîmée",
+            "Coque noire, plastique probable",
+            "Jonction fissurée",
+            "Grille et fils adjacents",
+            "Grille de remplacement"
+          ],
+          "mouvement_de_camera": "Macro en légère plongée, rapprochement progressif. Fondu vers 4,50–4,92 s.",
+          "echelle_et_profondeur_de_champ": "Sujet central net, véhicules et premier plan partiellement flous.",
+          "lumiere_et_decor": "Établi anthracite rayé, débris, éclairage doux et projecteurs blancs.",
+          "nombre_d_ouvriers_visibles": "0 puis environ 8 à 12",
+          "ouvriers_toujours_en_mouvement": "Majoritairement mobiles. Certains ouvriers du fond restent presque immobiles.",
+          "diversite_de_l_equipe": "Gilets orange, vêtements bleus, casques orange ou jaunes.",
+          "son": "Grondement fort, impacts métalliques et crépitements. Attribution précise des impacts incertaine.",
+          "defauts_ou_incoherences": [
+            "Flammes sur la coque.",
+            "Retrait de l'ancienne grille et reconnexion des fils non visibles.",
+            "Position de la nouvelle grille ambiguë.",
+            "Circuit vert posé sur l'établi sans réintégration visible."
+          ]
+        },
+        {
+          "plan": 2,
+          "titre": "Finition",
+          "debut_s": 4.72,
+          "fin_s": 6.92,
+          "debut_fichier_s": 7.95,
+          "fin_fichier_s": 10.15,
+          "action_des_ouvriers": [
+            "Deux ouvriers polissent le sommet. Deux autres essuient les côtés depuis les plateformes. Deux nettoient la tige au sol. Un ouvrier traverse le premier plan. Le pulvérisateur entre à droite."
+          ],
+          "outils": [
+            "Deux polisseuses rotatives",
+            "Aérographe à godet supérieur, modèle incertain",
+            "Chiffons bleus, fibre incertaine"
+          ],
+          "materiaux_utilises": [
+            "Coque noire satinée",
+            "Coque noire et liquide incertain",
+            "Coque et extrémité réfléchissante"
+          ],
+          "mouvement_de_camera": "Macro centrée, léger rapprochement. Fondu vers 6,60–7,12 s.",
+          "echelle_et_profondeur_de_champ": "Zones de travail nettes, arrière-plan flou.",
+          "lumiere_et_decor": "Reflets doux sur la coque, véhicules jaunes en périphérie.",
+          "nombre_d_ouvriers_visibles": "Environ 7 à 8",
+          "ouvriers_toujours_en_mouvement": "Six gestes de nettoyage lisibles. Un ouvrier près des câbles reste relativement statique.",
+          "diversite_de_l_equipe": "Uniformes homogènes, équipes réparties sur trois niveaux.",
+          "son": "Souffle prolongé et frottement mécanique soutenu, bien associés à la pulvérisation.",
+          "defauts_ou_incoherences": [
+            "La coque est déjà reconstruite après le fondu.",
+            "Produit pulvérisé inconnu.",
+            "Polissage et essuyage simultanés à la pulvérisation.",
+            "Géométrie modifiée."
+          ]
+        },
+        {
+          "plan": 3,
+          "titre": "Test et révélation",
+          "debut_s": 6.92,
+          "fin_s": 9.88,
+          "debut_fichier_s": 10.15,
+          "fin_fichier_s": 13.11,
+          "action_des_ouvriers": [
+            "6,92–7,21 s — Écouteur vertical, voyants éteints, sondes aux contacts.",
+            "7,21–7,23 s — L'anneau et le point cyan s'allument.",
+            "7,23–7,90 s — Retrait des câbles, bras levés.",
+            "7,90–9,88 s — Les véhicules repartent et les voyants restent allumés."
+          ],
+          "outils": [
+            "Câbles jaunes et sondes, connecteur exact incertain"
+          ],
+          "materiaux_utilises": [
+            "Pastilles dorées"
+          ],
+          "mouvement_de_camera": "Présentation frontale avec léger élargissement apparent.",
+          "echelle_et_profondeur_de_champ": "L'écouteur domine le cadre au-dessus des équipes.",
+          "lumiere_et_decor": "Fond lumineux flou, contraste cyan sur noir.",
+          "nombre_d_ouvriers_visibles": "Environ 6 à 8",
+          "ouvriers_toujours_en_mouvement": "Les opérateurs retirent les sondes. Plusieurs personnages conservent ensuite leur pose.",
+          "diversite_de_l_equipe": "Gilets jaunes et orange, équipes de chaque côté.",
+          "son": "Fond mécanique plus distant, déclic et signal électronique aigu au moment du test.",
+          "defauts_ou_incoherences": [
+            "Redressement hors champ.",
+            "Source électrique invisible.",
+            "Fonctionnement du haut-parleur non démontré."
+          ]
+        }
+      ],
+      "etapes_de_reparation": {
+        "ordre_des_etapes": [
+          "Diagnostic visuel",
+          "Démontage non montré",
+          "Apport d'une grille neuve",
+          "Intervention électrique incertaine",
+          "Assemblage masqué par le fondu",
+          "Finition",
+          "Test lumineux"
+        ],
+        "ordre_realiste": "Partiellement. La progression générale est logique mais plusieurs opérations essentielles manquent.",
+        "la_reparation_est_credible_pour_un_professionnel": "Partiellement. La manutention et le nettoyage sont convaincants. Les flammes et les étincelles sur la coque le sont peu.",
+        "elements_ajoutes_pour_une_vraie_reparation": [
+          "Grille neuve",
+          "Pièce circulaire sur palette, rôle incertain"
+        ],
+        "ordre_recommande": [
+          "Isoler la batterie avant toute intervention sur le circuit.",
+          "Montrer la grille retirée avec des brucelles.",
+          "Cadrer le fil reconnecté sur la pastille avec une panne fine.",
+          "Installer la grille et la coque neuves.",
+          "Nettoyer au chiffon non pelucheux.",
+          "Tester les contacts et montrer le voyant."
+        ]
+      },
+      "fin_de_video": {
+        "duree_de_la_revelation_s": 2.96,
+        "part_du_reel_pct": 30,
+        "derniere_image_eteinte_fichier_s": 10.445,
+        "premiere_image_allumee_fichier_s": 10.462,
+        "duree_voyants_allumes_observee_s": 2.65,
+        "l_objet_fonctionne": "Mise sous tension visible. Restitution audio incertaine.",
+        "effet_satisfaisant": "Le contact précède l'allumage cyan et le bip. Les ouvriers lèvent les bras. La lumière persiste après le retrait des câbles."
+      },
+      "texte_et_symboles_sur_l_objet": "Aucun logo ni texte clairement identifiable. Anneau ovale, voyant, quatre contacts dorés et petit orifice. Fidélité à un modèle réel incertaine.",
+      "points_forts": [
+        "Dégât immédiatement lisible",
+        "Pièce neuve transportée",
+        "Équipes sur plusieurs niveaux",
+        "Bruitages distincts sans musique identifiable",
+        "Test suivi d'une réaction collective"
+      ],
+      "points_faibles": [
+        "Échelle des brucelles et de l'aérographe",
+        "Flammes inadaptées",
+        "Géométrie variable",
+        "Étapes internes masquées"
+      ],
+      "note_sur_10": {
+        "accroche": 9.5,
+        "realisme_des_outils": 8.5,
+        "adequation_outil_matiere": 5.5,
+        "echelle_des_outils": 6.5,
+        "credibilite_de_la_reparation": 5.5,
+        "mouvement_des_ouvriers": 8.5,
+        "composition_et_photographie": 9,
+        "coherence_entre_les_plans": 6,
+        "son": 9,
+        "fin_satisfaisante": 9.5,
+        "efficacite_narrative": 9,
+        "global": 8
+      },
+      "extraits_de_prompt_en_anglais": [
+        "A miniature crane lowers a replacement metal speaker mesh using three tensioned slings. Two workers guide it into the empty recess.",
+        "Keep the fine soldering iron tip, disconnected copper wire and PCB pad clearly visible in the same focal plane.",
+        "Two workers operate from the elevated platform while three ground workers transport components and manage cables.",
+        "Show the torn mesh being physically removed before the new mesh is installed.",
+        "The indicator is initially dark. Two technicians connect the charging probes. The cyan LED switches on with a crisp confirmation beep.",
+        "Hold the working earbud in frame for two seconds as technicians withdraw the probes, nearby workers raise their arms and vehicles slowly depart."
+      ],
+      "tableau_outil_matiere_geste": [
+        {
+          "outil": "Camion-grue avec élingues",
+          "matière": "Grille à mailles d'apparence métallique",
+          "geste": "Lever et transporter la grille neuve",
+          "est-ce adapté ?": "oui",
+          "justification": "La pièce dépasse la capacité de manutention d'un seul ouvrier.",
+          "échelle": "Cohérente pour un engin collectif",
+          "repères_s": "0.3–2.3"
+        },
+        {
+          "outil": "Nacelle à ciseaux",
+          "matière": "Flanc de la coque",
+          "geste": "Élever les ouvriers à hauteur de la fissure",
+          "est-ce adapté ?": "oui",
+          "justification": "L'accès en hauteur est justifié.",
+          "échelle": "Plateforme et garde-corps proportionnés",
+          "repères_s": "0.4–4.4"
+        },
+        {
+          "outil": "Échafaudage avec échelle",
+          "matière": "Face circulaire abîmée",
+          "geste": "Maintenir un poste de travail face à la grille",
+          "est-ce adapté ?": "oui",
+          "justification": "Le support explique comment l'ouvrier atteint la grille.",
+          "échelle": "Cohérente",
+          "repères_s": "0.9–4.4"
+        },
+        {
+          "outil": "Lances à flamme bleue, type exact incertain",
+          "matière": "Coque noire, plastique probable",
+          "geste": "Diriger les flammes vers les fissures",
+          "est-ce adapté ?": "non",
+          "justification": "Risque de déformation de la coque. Montrer plutôt le remplacement de la coque avec une spatule en nylon.",
+          "échelle": "Certaines lances dépassent la longueur d'un bras",
+          "repères_s": "1.8–4.5"
+        },
+        {
+          "outil": "Pointe produisant des étincelles, outil incertain",
+          "matière": "Jonction fissurée",
+          "geste": "Appliquer la pointe contre la fissure",
+          "est-ce adapté ?": "incertain",
+          "justification": "Les étincelles ne permettent pas d'identifier un fer à souder. Pour une reconnexion, cadrer la panne fine, le fil et la pastille du circuit.",
+          "échelle": "Incertain",
+          "repères_s": "2.5–4.5"
+        },
+        {
+          "outil": "Brucelles métalliques",
+          "matière": "Grille et fils adjacents",
+          "geste": "Guider la pièce suspendue",
+          "est-ce adapté ?": "oui pour le guidage",
+          "justification": "Préférer des brucelles tenues par un ouvrier ou une pince sur bras mécanique visible.",
+          "échelle": "Surdimensionnées, opérateur invisible",
+          "repères_s": "3–4.5"
+        },
+        {
+          "outil": "Bras articulé, fixation exacte incertaine",
+          "matière": "Grille de remplacement",
+          "geste": "Accompagner la descente",
+          "est-ce adapté ?": "oui en principe",
+          "justification": "La descente rend le remplacement compréhensible. La fixation finale reste incertaine.",
+          "échelle": "Crédible pour un appareil collectif",
+          "repères_s": "3.3–4.5"
+        },
+        {
+          "outil": "Deux polisseuses rotatives",
+          "matière": "Coque noire satinée",
+          "geste": "Appliquer les disques à plat",
+          "est-ce adapté ?": "oui sous conditions",
+          "justification": "Tampon et vitesse inconnus. Un abrasif trop agressif altérerait le fini mat.",
+          "échelle": "Grandes machines tenues à deux mains",
+          "repères_s": "4.9–6.7"
+        },
+        {
+          "outil": "Aérographe à godet supérieur, modèle incertain",
+          "matière": "Coque noire et liquide incertain",
+          "geste": "Pulvériser une brume",
+          "est-ce adapté ?": "incertain",
+          "justification": "Si le produit est une peinture, séparer pulvérisation et essuyage.",
+          "échelle": "Surdimensionné, opérateur hors cadre",
+          "repères_s": "5–6.8"
+        },
+        {
+          "outil": "Chiffons bleus, fibre incertaine",
+          "matière": "Coque et extrémité réfléchissante",
+          "geste": "Essuyer à deux mains en mouvements alternatifs",
+          "est-ce adapté ?": "oui",
+          "justification": "Geste très lisible. Préciser un chiffon non pelucheux dans le prompt.",
+          "échelle": "Bonne",
+          "repères_s": "5–6.8"
+        },
+        {
+          "outil": "Câbles jaunes et sondes, connecteur exact incertain",
+          "matière": "Pastilles dorées",
+          "geste": "Établir le contact puis retirer les sondes",
+          "est-ce adapté ?": "oui en principe",
+          "justification": "La source et le brochage restent inconnus. Montrer un banc de test avec contacts à ressort.",
+          "échelle": "Câbles épais mais lisibles",
+          "repères_s": "7.1–7.9"
+        }
+      ],
+      "id_video": 1
+    },
+    {
+      "identite": {
+        "nom_de_la_video": "video_concurrent_2 — Pelle rouillée",
+        "compte": "@miniworld2812",
+        "fichier": "RPReplay_Final1797723961.mp4",
+        "objet": "Pelle de jardin à manche en bois et lame métallique",
+        "type": "Restauration du métal et du bois",
+        "duree_totale_capture_s": 11.48,
+        "duree_totale_reel_estimee_s": 10,
+        "nombre_de_plans": 3,
+        "durée_totale_s": 11.48
+      },
+      "methode": {
+        "acces": "Piste audio écoutée sur toute la capture disponible. Images horodatées échantillonnées sur toute la durée, avec examen rapproché des transitions. Pas de lecture visuelle continue.",
+        "temps": "Origine estimée à 1,23 s dans la capture après ouverture Instagram. Retour au début entre 11,20 et 11,25 s. Temps des gestes approximatifs. Deux cadrages principaux et trois plans narratifs, dont une révélation en mouvement sans coupe franche confirmée."
+      },
+      "verdict_principal": "La peinture au pistolet est convaincante grâce au brouillard orienté et à la progression du noir. Le meulage laisse du métal brillant. La réparation structurelle reste incertaine. La plaque semble déjà présente au départ et sa fixation complète est invisible.",
+      "tableau_prioritaire_outils_matieres_gestes": [
+        {
+          "plan": 1,
+          "temps_reel_s": "1.17–3.40",
+          "outil": "Lances à flamme bleue, modèle incertain",
+          "matiere": "Tôle rouillée autour de la plaque",
+          "geste": "Converger vers le centre de la lame",
+          "est_ce_adapte": "Incertain",
+          "echelle": "Lances longues, opérateurs visibles",
+          "analyse_specialiste": "La chaleur évoque une réparation, mais aucun cordon continu ni métal d'apport clairement visible. Ne pas identifier un procédé de soudage sur la seule lumière."
+        },
+        {
+          "plan": 1,
+          "temps_reel_s": "1.65–3.57",
+          "outil": "Collier segmenté, fonction exacte incertaine",
+          "matiere": "Douille métallique autour du manche",
+          "geste": "Deux ouvriers maintiennent les segments de part et d'autre",
+          "est_ce_adapte": "Incertain",
+          "echelle": "Accessoire collectif plausible",
+          "analyse_specialiste": "Un maintien est plausible. Aucun serrage ni remplacement du manche clairement montré."
+        },
+        {
+          "plan": 1,
+          "temps_reel_s": "1.65–5.35",
+          "outil": "Meuleuses d'angle, type de disque incertain",
+          "matiere": "Plaque et lame métalliques",
+          "geste": "Passer les disques sur le relief de la plaque et autour de la nervure",
+          "est_ce_adapte": "Oui pour nettoyer ou araser",
+          "echelle": "Grosses machines à deux mains, certaines atteignent la moitié de la taille de l'ouvrier",
+          "analyse_specialiste": "La bande brillante suit le passage des disques. Pour un prompt, distinguer brosse métallique pour la rouille et disque à lamelles pour araser un cordon."
+        },
+        {
+          "plan": 1,
+          "temps_reel_s": "3.57–5.35",
+          "outil": "Outil à main, embout incertain",
+          "matiere": "Douille corrodée",
+          "geste": "Travailler localement la surface parmi les débris",
+          "est_ce_adapte": "Incertain",
+          "echelle": "Tenu à hauteur du torse",
+          "analyse_specialiste": "Impossible de confirmer un burinage ou un brossage."
+        },
+        {
+          "plan": 1,
+          "temps_reel_s": "3.77–5.35",
+          "outil": "Cale rectangulaire, abrasif incertain",
+          "matiere": "Manche en bois",
+          "geste": "Une main humaine frotte le long du manche",
+          "est_ce_adapte": "Oui pour un ponçage si la cale est abrasive",
+          "echelle": "Non, main humaine grandeur nature",
+          "analyse_specialiste": "Le geste suit le bois, mais rompt l'illusion. Faire tenir une cale miniature par deux ouvriers."
+        },
+        {
+          "plan": 2,
+          "temps_reel_s": "5.37–6.77",
+          "outil": "Pistolets de pulvérisation avec flexibles, modèle incertain",
+          "matiere": "Lame et douille métalliques",
+          "geste": "Diriger un brouillard vers la nervure et la douille tandis que la surface noircit",
+          "est_ce_adapte": "Oui pour un revêtement sur métal préparé",
+          "echelle": "Prise en main plausible, lances assez longues",
+          "analyse_specialiste": "La peinture noire est probable. Composition, apprêt et séchage incertains. Le compresseur rouge est visible, son raccordement reste incertain."
+        },
+        {
+          "plan": 2,
+          "temps_reel_s": "5.37–7.37",
+          "outil": "Nacelle élévatrice à ciseaux",
+          "matiere": "Accès à la douille",
+          "geste": "Positionner un opérateur à hauteur de la zone à couvrir",
+          "est_ce_adapte": "Oui",
+          "echelle": "Plateforme proportionnée à un ouvrier",
+          "analyse_specialiste": "La nacelle évite une posture en porte-à-faux et laisse voir la buse."
+        },
+        {
+          "plan": 2,
+          "temps_reel_s": "5.37–7.87",
+          "outil": "Tampons ou chiffons jaunes, nature incertaine",
+          "matiere": "Manche en bois clair",
+          "geste": "Frotter le bois dans sa longueur",
+          "est_ce_adapte": "Oui pour essuyer",
+          "echelle": "Proportions plausibles",
+          "analyse_specialiste": "Le bois est déjà clair au changement de plan. Huile ou vernis incertain."
+        },
+        {
+          "plan": 2,
+          "temps_reel_s": "5.37–7.87",
+          "outil": "Tampon clair ou chiffon replié, incertain",
+          "matiere": "Bord argenté et douille noire",
+          "geste": "Passer le tampon sur le bord et la douille",
+          "est_ce_adapte": "Incertain",
+          "echelle": "Tenu à deux mains",
+          "analyse_specialiste": "Essuyer une peinture fraîche serait incohérent. Le bord clair ne démontre pas un affûtage."
+        }
+      ],
+      "accroche_0_a_2_secondes": {
+        "ce_qu_on_voit": "Lame piquée de rouille au premier plan, contour irrégulier soulevé au pied de la nervure et manche usé en diagonale. Les ouvriers arrivent des bords du cadre.",
+        "le_probleme_est_visible_des_la_premiere_image": "Oui pour la corrosion. Perforation incertaine.",
+        "elements_qui_donnent_envie_de_rester": [
+          "Rugosité très lisible",
+          "Échelle donnée par les premiers arrivants",
+          "Plusieurs équipes convergent sur le défaut central"
+        ]
+      },
+      "plans": [
+        {
+          "plan": 1,
+          "titre": "Installation, intervention sur la plaque et meulage",
+          "debut_s": 0,
+          "fin_s": 5.37,
+          "debut_fichier_s": 1.23,
+          "fin_fichier_s": 6.6,
+          "action_des_ouvriers": [
+            "0,00–1,17 s — Arrivée des engins et installation de l'échafaudage à gauche. Les équipes encerclent la lame.",
+            "1,17–1,77 s — Premières flammes. Deux ouvriers manipulent le collier sur la douille.",
+            "1,77–3,40 s — Les lances convergent sur la plaque. Éclair blanc et étincelles au centre. Un opérateur tient un disque au-dessus de la zone.",
+            "3,40–5,37 s — Plusieurs disques progressent sur la plaque. Le métal s'éclaircit. Une main humaine frotte le manche, très nette à 5,80 s du fichier."
+          ],
+          "outils": [
+            "Lances à flamme bleue, modèle incertain",
+            "Collier segmenté, fonction exacte incertaine",
+            "Meuleuses d'angle, type de disque incertain",
+            "Outil à main, embout incertain",
+            "Cale rectangulaire, abrasif incertain"
+          ],
+          "materiaux_utilises": [
+            "Métal oxydé",
+            "Plaque irrégulière",
+            "Bois usé"
+          ],
+          "mouvement_de_camera": "Plongée oblique macro, léger rapprochement. Dernière image du travail brut à 6,582 s du fichier.",
+          "echelle_et_profondeur_de_champ": "La lame occupe le bas gauche, la douille mène au manche en haut à droite. Engins flous au fond.",
+          "lumiere_et_decor": "Établi en bois percé et rayé, copeaux, projecteurs, enrouleur et compresseur rouge. Lumière chaude.",
+          "nombre_d_ouvriers_visibles": "De 0 à environ 10–14",
+          "ouvriers_toujours_en_mouvement": "Non. Ouvriers actifs sur la lame, observateurs presque immobiles au bord avant par moments.",
+          "diversite_de_l_equipe": "Gilets orange et jaunes, casques jaunes, quelques écrans faciaux sombres.",
+          "son": "Grondement, sifflement mécanique montant, crépitements puis frottements répétés très présents. Source précise de chaque son incertaine.",
+          "defauts_ou_incoherences": [
+            "Travail à chaud avant décapage complet.",
+            "Les outils convergent sans qu'un joint suivi soit visible.",
+            "Main humaine hors échelle.",
+            "Disparition du collier sans dépose lisible."
+          ]
+        },
+        {
+          "plan": 2,
+          "titre": "Pulvérisation et finition",
+          "debut_s": 5.37,
+          "fin_s": 8.37,
+          "debut_fichier_s": 6.6,
+          "fin_fichier_s": 9.6,
+          "action_des_ouvriers": [
+            "5,37–6,77 s — Première image de finition à 6,598 s du fichier. Des opérateurs au sol et en nacelle pulvérisent vers la lame et la douille. À droite, un ouvrier frotte le manche.",
+            "6,77–7,87 s — Le noir s'étend. Des ouvriers passent des tampons sur la douille et le bord clair. La nacelle s'éloigne.",
+            "7,87–8,37 s — Les équipes dégagent la lame. Un chariot et des outils restent autour."
+          ],
+          "outils": [
+            "Pistolets de pulvérisation avec flexibles, modèle incertain",
+            "Nacelle élévatrice à ciseaux",
+            "Tampons ou chiffons jaunes, nature incertaine",
+            "Tampon clair ou chiffon replié, incertain"
+          ],
+          "materiaux_utilises": [
+            "Revêtement noir probable",
+            "Métal",
+            "Bois clair"
+          ],
+          "mouvement_de_camera": "Même diagonale après une coupe nette. Cadrage rapproché stable.",
+          "echelle_et_profondeur_de_champ": "Buse, voile et surface traitée réunis dans le plan. Arrière-plan peu net.",
+          "lumiere_et_decor": "Bois chaud, manche éclairci, noir satiné et croissant métallique clair.",
+          "nombre_d_ouvriers_visibles": "Environ 6–9 puis moins",
+          "ouvriers_toujours_en_mouvement": "Les opérateurs balaient ou frottent. Les figurants du fond bougent peu par moments.",
+          "diversite_de_l_equipe": "Groupes répartis sur le manche, en nacelle et au tranchant, gilets orange et jaunes.",
+          "son": "Souffle de pulvérisation très distinct puis cliquetis et roulement pendant le retrait du matériel.",
+          "defauts_ou_incoherences": [
+            "La coupe masque la disparition de la rouille et l'éclaircissement du manche.",
+            "Aucun masquage du bord visible.",
+            "Essuyage proche des jets sans séchage montré."
+          ]
+        },
+        {
+          "plan": 3,
+          "titre": "Redressement et célébration",
+          "debut_s": 8.37,
+          "fin_s": 10,
+          "debut_fichier_s": 9.6,
+          "fin_fichier_s": 11.23,
+          "action_des_ouvriers": [
+            "8,37–8,77 s — La lame se redresse et la caméra accompagne le mouvement.",
+            "8,77–10,00 s — Les équipes lèvent les bras et agitent de petits drapeaux autour de la pelle dressée."
+          ],
+          "outils": [],
+          "materiaux_utilises": [
+            "Pelle restaurée, aucun apport visible"
+          ],
+          "mouvement_de_camera": "Passage à une vue frontale, recul pour montrer le manche. Limite narrative estimée.",
+          "echelle_et_profondeur_de_champ": "Silhouette centrale monumentale, ouvriers groupés au pied.",
+          "lumiere_et_decor": "Fond d'atelier flou, crochet suspendu à droite, contraste entre le noir et le bord brillant.",
+          "nombre_d_ouvriers_visibles": "Environ 12–16, certains masqués par l'interface",
+          "ouvriers_toujours_en_mouvement": "Bras et drapeaux mobiles, plusieurs corps restent en place.",
+          "diversite_de_l_equipe": "Deux groupes latéraux en orange et jaune.",
+          "son": "Courte ponctuation musicale puis acclamations. Pas de commentaire parlé intelligible.",
+          "defauts_ou_incoherences": [
+            "Mécanisme de levage invisible.",
+            "Aucune mise en charge du manche ni pénétration dans la terre."
+          ]
+        }
+      ],
+      "etapes_de_reparation": {
+        "ordre_des_etapes": [
+          "Corrosion et zone soulevée",
+          "Travail à chaud apparent",
+          "Meulage et frottement du bois",
+          "Coupe vers une pelle décapée",
+          "Pulvérisation et essuyage",
+          "Présentation verticale"
+        ],
+        "ordre_realiste": "Partiel. Le meulage après une éventuelle soudure et la peinture après préparation sont plausibles. Le nettoyage préalable du joint manque.",
+        "la_reparation_est_credible_pour_un_professionnel": "Le traitement de surface est lisible. Ni la tenue de la plaque ni la solidité du manche ne sont établies.",
+        "elements_ajoutes_pour_une_vraie_reparation": [
+          "Plaque apparente dès le début, apport neuf incertain",
+          "Collier provisoire possible",
+          "Revêtement noir probable"
+        ],
+        "ordre_recommande_pour_le_prompt": [
+          "Dégager la rouille autour du défaut avec une brosse métallique.",
+          "Montrer la découpe endommagée puis le positionnement d'une pièce d'acier ajustée et bridée.",
+          "Suivre la jonction avec une seule torche, puis araser le cordon au disque à lamelles.",
+          "Préparer séparément le manche avec une cale à poncer miniature.",
+          "Protéger le bois et le bord, puis pulvériser en passes régulières sur métal préparé. Montrer une ellipse de séchage.",
+          "Faire pénétrer la pelle dans la terre et soulever une motte."
+        ]
+      },
+      "fin_de_video": {
+        "duree_de_la_revelation_s": 1.63,
+        "l_objet_fonctionne": "Incertain. Présentation esthétique sans essai mécanique.",
+        "effet_satisfaisant": "Le bord argenté se détache du noir satiné et la position verticale permet de lire la silhouette entière. La foule ponctue la transformation."
+      },
+      "texte_et_symboles_sur_l_objet": "Aucun logo ni marquage lisible. Le texte Black steel garden shovels appartient à l'interface Instagram. La fixation ronde sur la douille est plausible.",
+      "points_forts": [
+        "La diagonale conserve les repères pendant les travaux.",
+        "Le métal brillant apparaît derrière les disques.",
+        "Le jet relie le geste au changement de couleur.",
+        "Le son distingue chaque phase."
+      ],
+      "points_faibles": [
+        "Main humaine",
+        "Pose de la plaque non montrée",
+        "Préparation et séchage escamotés",
+        "Absence de test mécanique"
+      ],
+      "note_sur_10": {
+        "accroche": 9,
+        "realisme_des_outils": 8,
+        "adequation_outil_matiere": 8,
+        "echelle_des_outils": 6,
+        "credibilite_de_la_reparation": 6.5,
+        "mouvement_des_ouvriers": 8,
+        "composition_et_photographie": 9,
+        "coherence_entre_les_plans": 7,
+        "son": 9,
+        "fin_satisfaisante": 8,
+        "efficacite_narrative": 9,
+        "global": 8
+      },
+      "extraits_de_prompt_en_anglais": [
+        "Show an empty opening in the blade before two workers lower a matching curved steel patch into it. Keep the joint visible.",
+        "A worker grips a miniature angle grinder with both hands. A narrow bright steel strip appears directly behind the flap disc as it moves along the raised weld.",
+        "Keep the spray gun, fan-shaped mist and advancing black coating in one frame. The worker moves parallel to the blade at a constant distance. The masked cutting edge stays silver.",
+        "After a drying time cut, a miniature winch tips the shovel into loose soil and lifts a compact clod. No human hands, text or logos."
+      ],
+      "tableau_outil_matiere_geste": [
+        {
+          "outil": "Lances à flamme bleue, modèle incertain",
+          "matière": "Tôle rouillée autour de la plaque",
+          "geste": "Converger vers le centre de la lame",
+          "est-ce adapté ?": "incertain",
+          "justification": "La chaleur évoque une réparation, mais aucun cordon continu ni métal d'apport clairement visible. Ne pas identifier un procédé de soudage sur la seule lumière.",
+          "échelle": "Lances longues, opérateurs visibles",
+          "repères_s": "1.17–3.40"
+        },
+        {
+          "outil": "Collier segmenté, fonction exacte incertaine",
+          "matière": "Douille métallique autour du manche",
+          "geste": "Deux ouvriers maintiennent les segments de part et d'autre",
+          "est-ce adapté ?": "incertain",
+          "justification": "Un maintien est plausible. Aucun serrage ni remplacement du manche clairement montré.",
+          "échelle": "Accessoire collectif plausible",
+          "repères_s": "1.65–3.57"
+        },
+        {
+          "outil": "Meuleuses d'angle, type de disque incertain",
+          "matière": "Plaque et lame métalliques",
+          "geste": "Passer les disques sur le relief de la plaque et autour de la nervure",
+          "est-ce adapté ?": "oui pour nettoyer ou araser",
+          "justification": "La bande brillante suit le passage des disques. Pour un prompt, distinguer brosse métallique pour la rouille et disque à lamelles pour araser un cordon.",
+          "échelle": "Grosses machines à deux mains, certaines atteignent la moitié de la taille de l'ouvrier",
+          "repères_s": "1.65–5.35"
+        },
+        {
+          "outil": "Outil à main, embout incertain",
+          "matière": "Douille corrodée",
+          "geste": "Travailler localement la surface parmi les débris",
+          "est-ce adapté ?": "incertain",
+          "justification": "Impossible de confirmer un burinage ou un brossage.",
+          "échelle": "Tenu à hauteur du torse",
+          "repères_s": "3.57–5.35"
+        },
+        {
+          "outil": "Cale rectangulaire, abrasif incertain",
+          "matière": "Manche en bois",
+          "geste": "Une main humaine frotte le long du manche",
+          "est-ce adapté ?": "oui pour un ponçage si la cale est abrasive",
+          "justification": "Le geste suit le bois, mais rompt l'illusion. Faire tenir une cale miniature par deux ouvriers.",
+          "échelle": "Non, main humaine grandeur nature",
+          "repères_s": "3.77–5.35"
+        },
+        {
+          "outil": "Pistolets de pulvérisation avec flexibles, modèle incertain",
+          "matière": "Lame et douille métalliques",
+          "geste": "Diriger un brouillard vers la nervure et la douille tandis que la surface noircit",
+          "est-ce adapté ?": "oui pour un revêtement sur métal préparé",
+          "justification": "La peinture noire est probable. Composition, apprêt et séchage incertains. Le compresseur rouge est visible, son raccordement reste incertain.",
+          "échelle": "Prise en main plausible, lances assez longues",
+          "repères_s": "5.37–6.77"
+        },
+        {
+          "outil": "Nacelle élévatrice à ciseaux",
+          "matière": "Accès à la douille",
+          "geste": "Positionner un opérateur à hauteur de la zone à couvrir",
+          "est-ce adapté ?": "oui",
+          "justification": "La nacelle évite une posture en porte-à-faux et laisse voir la buse.",
+          "échelle": "Plateforme proportionnée à un ouvrier",
+          "repères_s": "5.37–7.37"
+        },
+        {
+          "outil": "Tampons ou chiffons jaunes, nature incertaine",
+          "matière": "Manche en bois clair",
+          "geste": "Frotter le bois dans sa longueur",
+          "est-ce adapté ?": "oui pour essuyer",
+          "justification": "Le bois est déjà clair au changement de plan. Huile ou vernis incertain.",
+          "échelle": "Proportions plausibles",
+          "repères_s": "5.37–7.87"
+        },
+        {
+          "outil": "Tampon clair ou chiffon replié, incertain",
+          "matière": "Bord argenté et douille noire",
+          "geste": "Passer le tampon sur le bord et la douille",
+          "est-ce adapté ?": "incertain",
+          "justification": "Essuyer une peinture fraîche serait incohérent. Le bord clair ne démontre pas un affûtage.",
+          "échelle": "Tenu à deux mains",
+          "repères_s": "5.37–7.87"
+        }
+      ],
+      "id_video": 2
+    },
+    {
+      "identite": {
+        "nom_de_la_video": "video_concurrent_3 — Tiny Workers & A Broken Guitar",
+        "compte": "@miniworld2812",
+        "fichier": "RPReplay_Final1797723980.mp4",
+        "objet": "Guitare acoustique à six cordes, finition dégradée sunburst",
+        "type": "Restauration de la table d’harmonie et remise en finition",
+        "duree_totale_capture_s": 11.12,
+        "duree_totale_reel_estimee_s": 10,
+        "nombre_de_plans": 4,
+        "durée_totale_s": 11.12
+      },
+      "methode": {
+        "acces": "Piste audio écoutée sur toute la capture disponible. Images horodatées réparties sur toute la durée et vérifications rapprochées. Pas de lecture visuelle continue.",
+        "temps": "Origine estimée à 0,88 s dans la capture pendant l’ouverture Instagram. La première boucle se termine entre 10,80 et 10,90 s. Les temps des gestes sont approximatifs. Les deux fondus sont découpés à leur milieu estimé."
+      },
+      "verdict_principal": "La pièce de bois clair est visible en mouvement avant la pose. Les rabots sont reconnaissables par la semelle, les poignées et les copeaux. Le contreplaqué reste incertain. Le défaut initial est surtout une fissure et la vidéo ne montre pas une cavité correspondant au panneau ajouté.",
+      "tableau_prioritaire_outils_matieres_gestes": [
+        {
+          "plan": 1,
+          "temps_reel_s": "0,5–2,2",
+          "outil": "Pinces à longs manches, type incertain",
+          "matiere": "Cordes et chevalet",
+          "geste": "Intervenir près des chevilles et du manche. Les cordes se soulèvent puis disparaissent.",
+          "est_ce_adapte": "Incertain",
+          "echelle": "Grandes pour un seul opérateur",
+          "analyse_specialiste": "Montrer la détente aux mécaniques puis l’extraction des chevilles. La coupe des cordes reste incertaine."
+        },
+        {
+          "plan": 1,
+          "temps_reel_s": "1,9–3,2",
+          "outil": "Niveau à bulle jaune",
+          "matiere": "Table d’harmonie",
+          "geste": "Repose à gauche du chevalet, sans lecture visible.",
+          "est_ce_adapte": "Incertain",
+          "echelle": "Long mais transportable",
+          "analyse_specialiste": "Un niveau mesure l’horizontalité. Une règle de contrôle et des cales d’épaisseur renseigneraient mieux sur le désaffleurement."
+        },
+        {
+          "plan": 1,
+          "temps_reel_s": "2,4–3,2",
+          "outil": "Flacon gris à bec fin, fonction incertaine",
+          "matiere": "Bois près de la rosace",
+          "geste": "Incliner le bec vers la table.",
+          "est_ce_adapte": "Incertain",
+          "echelle": "Presque aussi long que le torse et les jambes réunis",
+          "analyse_specialiste": "Aucun filet de colle continu identifiable. Préciser le dépôt sur les chants à assembler."
+        },
+        {
+          "plan": 1,
+          "temps_reel_s": "2,4–3,3",
+          "outil": "Manutention à plusieurs, sans machine visible",
+          "matiere": "Panneau clair veiné, contreplaqué incertain",
+          "geste": "Présenter la pièce sur chant puis à plat et la descendre devant le chevalet.",
+          "est_ce_adapte": "Oui pour la manutention, assemblage incertain",
+          "echelle": "Pièce collective cohérente",
+          "analyse_specialiste": "La pièce recouvre une zone encore présente. Aucune ouverture de forme correspondante ne précède la pose. Le joint en surface ne prouve pas des plis superposés."
+        },
+        {
+          "plan": 1,
+          "temps_reel_s": "3,4–5,0",
+          "outil": "Serre-joints en C à vis",
+          "matiere": "Pourtour de la caisse et panneau clair",
+          "geste": "Les presses apparaissent en périphérie et des ouvriers manipulent les vis.",
+          "est_ce_adapte": "Oui sous conditions",
+          "echelle": "Grandes presses qui enjambent le bord",
+          "analyse_specialiste": "Les cales de protection et le soutien intérieur restent invisibles. Un serrage au bord seul ne prouve pas la mise en pression du joint central."
+        },
+        {
+          "plan": 1,
+          "temps_reel_s": "3,5–5,0",
+          "outil": "Rabots à main à semelle longue, modèle incertain",
+          "matiere": "Pièce claire sur la table",
+          "geste": "Pousser à deux mains, semelle au contact. Des copeaux apparaissent près des outils.",
+          "est_ce_adapte": "Oui pour affleurer une surépaisseur, sous conditions",
+          "echelle": "Surdimensionnés, certains approchent la hauteur d’un ouvrier",
+          "analyse_specialiste": "Les passes viennent des deux côtés et ne suivent pas toujours le fil. Pour une table mince, montrer un petit rabot finement réglé sur la seule surépaisseur, puis un racloir."
+        },
+        {
+          "plan": 2,
+          "temps_reel_s": "5,0–6,1",
+          "outil": "Petits outils manuels, embouts incertains",
+          "matiere": "Rosace et éléments frettés",
+          "geste": "Travailler autour de l’ouverture et sur les barres métalliques.",
+          "est_ce_adapte": "Incertain",
+          "echelle": "Petits outils tenus en main",
+          "analyse_specialiste": "Impossible de confirmer une pose de frettes. Une deuxième touche apparaît côté chevalet."
+        },
+        {
+          "plan": 3,
+          "temps_reel_s": "6,2–7,3",
+          "outil": "Pistolet de pulvérisation à godet supérieur et flexible",
+          "matiere": "Table en bois, produit incertain",
+          "geste": "Balayer la table avec une brume visible qui passe devant l’ouverture.",
+          "est_ce_adapte": "Oui pour une finition, protection insuffisamment montrée",
+          "echelle": "Lance longue mais opérateur visible",
+          "analyse_specialiste": "Le dégradé apparaît en partie au fondu. Teinte et vernis restent indiscernables. Masquer la rosace ouverte, la touche et la zone de collage du chevalet."
+        },
+        {
+          "plan": 3,
+          "temps_reel_s": "6,3–7,1",
+          "outil": "Chiffons bleu et blanc",
+          "matiere": "Touche et haut de caisse",
+          "geste": "Essuyer près de la jonction du manche.",
+          "est_ce_adapte": "Oui sur une surface propre et sèche",
+          "echelle": "Plausible",
+          "analyse_specialiste": "Séparer dépoussiérage et pulvérisation."
+        },
+        {
+          "plan": 4,
+          "temps_reel_s": "7,2–8,8",
+          "outil": "Tampons et chiffons clairs, fibre incertaine",
+          "matiere": "Table dégradée et plaque de protection",
+          "geste": "Frotter par petites passes autour du chevalet et du manche.",
+          "est_ce_adapte": "Oui après durcissement de la finition",
+          "echelle": "Plausible pour deux mains",
+          "analyse_specialiste": "Le temps de séchage est élidé. Les cordes gênent déjà certains gestes."
+        },
+        {
+          "plan": 4,
+          "temps_reel_s": "8,5–9,1",
+          "outil": "Fil clair ou corde, identification incertaine",
+          "matiere": "Chevalet et cordes",
+          "geste": "Un élément tendu traverse la table vers la droite puis disparaît.",
+          "est_ce_adapte": "Incertain",
+          "echelle": "Longueur plausible pour une corde",
+          "analyse_specialiste": "La mise en tension et le pincement final ne sont pas assez lisibles pour les certifier."
+        }
+      ],
+      "accroche_0_a_2_secondes": {
+        "ce_qu_on_voit": "Guitare couchée dans l’axe de la caméra. Une longue fente remonte du bord inférieur vers le chevalet. Des éclats entourent la rosace et le vernis est usé. Des équipes montent par les côtés.",
+        "le_probleme_est_visible_des_la_premiere_image": "Oui pour la fissure. Une grande perte de matière reste incertaine.",
+        "elements_qui_donnent_envie_de_rester": [
+          "La fente part du bord le plus proche du spectateur.",
+          "Les éclats clairs contrastent avec le brun.",
+          "Les échelles donnent immédiatement l’échelle du chantier."
+        ]
+      },
+      "plans": [
+        {
+          "plan": 1,
+          "titre": "Dépose apparente des cordes, ajout de bois et rabotage",
+          "debut_s": 0,
+          "fin_s": 5,
+          "debut_fichier_s": 0.88,
+          "fin_fichier_s": 5.88,
+          "action_des_ouvriers": [
+            "0,00–0,60 s — Vue du dégât et arrivée des équipes.",
+            "0,60–2,20 s — Deux ouvriers travaillent au chevalet, d’autres près du manche. Les cordes se soulèvent et disparaissent. Une équipe prépare le matériel au sol.",
+            "2,20–3,30 s — Une pièce claire bascule près de la rosace. À 3,68 s du fichier, elle est suspendue au-dessus du chevalet. À 4,00 s, elle repose devant lui.",
+            "3,30–5,00 s — Des presses apparaissent au bord. Plusieurs ouvriers poussent des rabots autour du chevalet. Des copeaux s’accumulent."
+          ],
+          "outils": [
+            "Pinces à longs manches, type incertain",
+            "Niveau à bulle jaune",
+            "Flacon gris à bec fin, fonction incertaine",
+            "Manutention à plusieurs, sans machine visible",
+            "Serre-joints en C à vis",
+            "Rabots à main à semelle longue, modèle incertain"
+          ],
+          "materiaux_utilises": [
+            "Cordes et chevalet",
+            "Table d’harmonie",
+            "Bois près de la rosace",
+            "Panneau clair veiné, contreplaqué incertain",
+            "Pourtour de la caisse et panneau clair",
+            "Pièce claire sur la table"
+          ],
+          "mouvement_de_camera": "Plongée oblique dans l’axe du manche, rapprochement progressif. Coupe entre 5,863 et 5,913 s du fichier.",
+          "echelle_et_profondeur_de_champ": "Chevalet et ouvriers centraux nets, tête et avant-plan flous.",
+          "lumiere_et_decor": "Atelier chaud, établi marqué, échelles jaunes et outils latéraux.",
+          "nombre_d_ouvriers_visibles": "De 0 à environ 12–16",
+          "ouvriers_toujours_en_mouvement": "Nombreux déplacements. Certains observateurs au sol restent presque fixes.",
+          "diversite_de_l_equipe": "Gilets orange dominants, quelques jaunes, casques jaunes.",
+          "son": "Clics espacés, chocs secs puis rafales de craquements et de raclements. Attribution de chaque bruit incertaine.",
+          "defauts_ou_incoherences": [
+            "Le panneau semble s’étendre au-delà de sa surface initiale.",
+            "Le chevalet reste en place pendant le rabotage.",
+            "Une fente demeure visible entre les pièces claires."
+          ]
+        },
+        {
+          "plan": 2,
+          "titre": "Travail autour de la rosace",
+          "debut_s": 5,
+          "fin_s": 6.12,
+          "debut_fichier_s": 5.88,
+          "fin_fichier_s": 7,
+          "action_des_ouvriers": [
+            "Les ouvriers latéraux interviennent sur le pourtour de la rosace. Une équipe travaille au premier plan sur une partie frettée et une autre à l’arrière. Une palette de petits éléments est posée à gauche."
+          ],
+          "outils": [
+            "Petits outils manuels, embouts incertains"
+          ],
+          "materiaux_utilises": [
+            "Rosace et éléments frettés"
+          ],
+          "mouvement_de_camera": "Changement d’axe brusque, gros plan en plongée. Fondu autour de 7,00 s du fichier.",
+          "echelle_et_profondeur_de_champ": "Rosace nette entre deux éléments frettés, premier plan flou.",
+          "lumiere_et_decor": "Table entièrement claire, outils rouges flous sur l’établi.",
+          "nombre_d_ouvriers_visibles": "Environ 9–11",
+          "ouvriers_toujours_en_mouvement": "Mouvements de bras visibles, quelques personnages arrière peu mobiles.",
+          "diversite_de_l_equipe": "Gilets orange et jaune répartis sur les deux côtés.",
+          "son": "Crépitements rapides puis début d’un souffle continu. Aucun marteau précis identifiable au son.",
+          "defauts_ou_incoherences": [
+            "À 6,41 s du fichier, deux touches frettées se font face de part et d’autre de la rosace.",
+            "Le chevalet disparaît. Le passage à une table entièrement claire est élidé."
+          ]
+        },
+        {
+          "plan": 3,
+          "titre": "Pulvérisation sur le bois clair",
+          "debut_s": 6.12,
+          "fin_s": 7.12,
+          "debut_fichier_s": 7,
+          "fin_fichier_s": 8,
+          "action_des_ouvriers": [
+            "À gauche, un opérateur équipé d’un masque dirige un pistolet vers la table. Deux ouvriers essuient le haut de la caisse et la touche. Un autre embout apparaît à droite pendant le fondu, opérateur incertain."
+          ],
+          "outils": [
+            "Pistolet de pulvérisation à godet supérieur et flexible",
+            "Chiffons bleu et blanc"
+          ],
+          "materiaux_utilises": [
+            "Table en bois, produit incertain",
+            "Touche et haut de caisse"
+          ],
+          "mouvement_de_camera": "Retour à l’axe initial. Fondu suivant autour de 8,00 s du fichier.",
+          "echelle_et_profondeur_de_champ": "Table centrale dégagée, buse et brouillard distincts.",
+          "lumiere_et_decor": "Bois blond ambré sous un éclairage chaud.",
+          "nombre_d_ouvriers_visibles": "3 clairement visibles hors fondu",
+          "ouvriers_toujours_en_mouvement": "Les trois exécutent un geste visible.",
+          "diversite_de_l_equipe": "Opérateur masqué au premier plan, deux ouvriers en orange derrière.",
+          "son": "Souffle soutenu très présent, cohérent avec la pulvérisation.",
+          "defauts_ou_incoherences": [
+            "Aucun masquage visible de l’ouverture.",
+            "Le chevalet est revenu.",
+            "La progression exacte de la teinte est masquée par le fondu."
+          ]
+        },
+        {
+          "plan": 4,
+          "titre": "Essuyage, retour des cordes et accord final",
+          "debut_s": 7.12,
+          "fin_s": 10,
+          "debut_fichier_s": 8,
+          "fin_fichier_s": 10.88,
+          "action_des_ouvriers": [
+            "7,12–8,10 s — Les équipes frottent la table autour du chevalet et du manche. Les cordes et la plaque de protection apparaissent.",
+            "8,10–9,00 s — Une équipe travaille au chevalet, une autre près des mécaniques. Les ouvriers quittent la caisse.",
+            "9,00–10,00 s — Des bras se lèvent au premier plan. Un accord résonne et un éclat lumineux apparaît sur la droite."
+          ],
+          "outils": [
+            "Tampons et chiffons clairs, fibre incertaine",
+            "Fil clair ou corde, identification incertaine"
+          ],
+          "materiaux_utilises": [
+            "Table dégradée et plaque de protection",
+            "Chevalet et cordes"
+          ],
+          "mouvement_de_camera": "Élargissement progressif dans l’axe du manche, sans coupe nette avant la boucle.",
+          "echelle_et_profondeur_de_champ": "La guitare occupe le centre, équipes réparties sur les bords.",
+          "lumiere_et_decor": "Centre ambré, pourtour brun foncé, reflet lumineux ponctuel.",
+          "nombre_d_ouvriers_visibles": "Environ 9–14 selon l’instant",
+          "ouvriers_toujours_en_mouvement": "Essuyage puis retrait et gestes de célébration. Quelques poses maintenues.",
+          "diversite_de_l_equipe": "Gilets orange et jaunes, groupes au pied et à la tête de la guitare.",
+          "son": "Fin du souffle, bref cliquetis mécanique puis accord de guitare très net vers 9,9–10,0 s du fichier. Pas de parole intelligible ni de musique continue.",
+          "defauts_ou_incoherences": [
+            "Pose des cordes et fixation de la plaque de protection non détaillées.",
+            "Aucun pincement attribuable avec certitude à un ouvrier."
+          ]
+        }
+      ],
+      "etapes_de_reparation": {
+        "ordre_des_etapes": [
+          "Fissure exposée",
+          "Retrait apparent des cordes",
+          "Apport de bois",
+          "Serrage périphérique",
+          "Rabotage",
+          "Travail autour de la rosace",
+          "Pulvérisation",
+          "Essuyage et retour des cordes",
+          "Accord final"
+        ],
+        "ordre_realiste": "La séquence apport, serrage, affleurage puis finition se comprend bien. Le film omet la préparation du joint, la prise de la colle et le remontage précis.",
+        "la_reparation_est_credible_pour_un_professionnel": "Partiellement. Une fissure dont les lèvres se rejoignent ne justifie pas à elle seule un large doublage. Ajouter une plaque sur une table intacte change sa masse et sa rigidité. Pour un manque réel, montrer une pièce ajustée à la lacune, de structure et de fil compatibles.",
+        "elements_ajoutes_pour_une_vraie_reparation": [
+          "Pièce claire veinée",
+          "Serre-joints périphériques temporaires",
+          "Plaque de protection mouchetée près de la rosace",
+          "Cordes visibles en fin de vidéo, remplacement incertain"
+        ]
+      },
+      "fin_de_video": {
+        "duree_de_la_revelation_s": 1,
+        "l_objet_fonctionne": "Un accord est audible. Le lien entre un geste visible et cet accord reste incertain. La justesse et la tenue mécanique ne sont pas démontrées.",
+        "effet_satisfaisant": "L’accord est spécifique à l’objet. Le contraste sonore avec les raclements et le souffle rend la fin immédiatement compréhensible."
+      },
+      "texte_et_symboles_sur_l_objet": "Rosace décorative, repères ronds de touche, six chevilles au chevalet et plaque de protection mouchetée plausibles en fin de vidéo. Aucun logo lisible. La duplication temporaire de la touche est incohérente.",
+      "points_forts": [
+        "Pièce visible avant sa pose",
+        "Presses et copeaux qui rendent le geste lisible",
+        "Contraste du bois brut avec la finition",
+        "Accord final reconnaissable"
+      ],
+      "points_faibles": [
+        "Nature du panneau impossible à confirmer",
+        "Absence de cavité ajustée",
+        "Rabots disproportionnés",
+        "Duplication de la touche",
+        "Test sonore sans geste clair"
+      ],
+      "note_sur_10": {
+        "accroche": 8.5,
+        "realisme_des_outils": 8.5,
+        "adequation_outil_matiere": 7,
+        "echelle_des_outils": 6,
+        "credibilite_de_la_reparation": 5.5,
+        "mouvement_des_ouvriers": 8.5,
+        "composition_et_photographie": 9,
+        "coherence_entre_les_plans": 5,
+        "son": 9,
+        "fin_satisfaisante": 8.5,
+        "efficacite_narrative": 9,
+        "global": 7.5
+      },
+      "extraits_de_prompt_en_anglais": [
+        "Show a small missing section of the spruce soundboard below the bridge. Keep the cavity clearly visible before two workers lower a matching spruce insert with parallel grain into the opening.",
+        "One worker applies a thin line of wood glue to the mating edges. A second worker tightens padded clamps against a supported caul. Cut forward after curing.",
+        "A worker pushes a forearm-length miniature block plane along the grain of the slightly proud insert. One fine curled shaving exits the throat. The surrounding soundboard remains untouched.",
+        "Keep exactly one fretboard above the soundhole and one six-pin bridge below it in every shot.",
+        "A miniature technician pulls a pick across all six strings. Show the strings vibrating exactly as a clear guitar chord rings out. No human hands, text or logos."
+      ],
+      "tableau_outil_matiere_geste": [
+        {
+          "outil": "Pinces à longs manches, type incertain",
+          "matière": "Cordes et chevalet",
+          "geste": "Intervenir près des chevilles et du manche. Les cordes se soulèvent puis disparaissent.",
+          "est-ce adapté ?": "incertain",
+          "justification": "Montrer la détente aux mécaniques puis l’extraction des chevilles. La coupe des cordes reste incertaine.",
+          "échelle": "Grandes pour un seul opérateur",
+          "repères_s": "0,5–2,2"
+        },
+        {
+          "outil": "Niveau à bulle jaune",
+          "matière": "Table d’harmonie",
+          "geste": "Repose à gauche du chevalet, sans lecture visible.",
+          "est-ce adapté ?": "incertain",
+          "justification": "Un niveau mesure l’horizontalité. Une règle de contrôle et des cales d’épaisseur renseigneraient mieux sur le désaffleurement.",
+          "échelle": "Long mais transportable",
+          "repères_s": "1,9–3,2"
+        },
+        {
+          "outil": "Flacon gris à bec fin, fonction incertaine",
+          "matière": "Bois près de la rosace",
+          "geste": "Incliner le bec vers la table.",
+          "est-ce adapté ?": "incertain",
+          "justification": "Aucun filet de colle continu identifiable. Préciser le dépôt sur les chants à assembler.",
+          "échelle": "Presque aussi long que le torse et les jambes réunis",
+          "repères_s": "2,4–3,2"
+        },
+        {
+          "outil": "Manutention à plusieurs, sans machine visible",
+          "matière": "Panneau clair veiné, contreplaqué incertain",
+          "geste": "Présenter la pièce sur chant puis à plat et la descendre devant le chevalet.",
+          "est-ce adapté ?": "oui pour la manutention, assemblage incertain",
+          "justification": "La pièce recouvre une zone encore présente. Aucune ouverture de forme correspondante ne précède la pose. Le joint en surface ne prouve pas des plis superposés.",
+          "échelle": "Pièce collective cohérente",
+          "repères_s": "2,4–3,3"
+        },
+        {
+          "outil": "Serre-joints en C à vis",
+          "matière": "Pourtour de la caisse et panneau clair",
+          "geste": "Les presses apparaissent en périphérie et des ouvriers manipulent les vis.",
+          "est-ce adapté ?": "oui sous conditions",
+          "justification": "Les cales de protection et le soutien intérieur restent invisibles. Un serrage au bord seul ne prouve pas la mise en pression du joint central.",
+          "échelle": "Grandes presses qui enjambent le bord",
+          "repères_s": "3,4–5,0"
+        },
+        {
+          "outil": "Rabots à main à semelle longue, modèle incertain",
+          "matière": "Pièce claire sur la table",
+          "geste": "Pousser à deux mains, semelle au contact. Des copeaux apparaissent près des outils.",
+          "est-ce adapté ?": "oui pour affleurer une surépaisseur, sous conditions",
+          "justification": "Les passes viennent des deux côtés et ne suivent pas toujours le fil. Pour une table mince, montrer un petit rabot finement réglé sur la seule surépaisseur, puis un racloir.",
+          "échelle": "Surdimensionnés, certains approchent la hauteur d’un ouvrier",
+          "repères_s": "3,5–5,0"
+        },
+        {
+          "outil": "Petits outils manuels, embouts incertains",
+          "matière": "Rosace et éléments frettés",
+          "geste": "Travailler autour de l’ouverture et sur les barres métalliques.",
+          "est-ce adapté ?": "incertain",
+          "justification": "Impossible de confirmer une pose de frettes. Une deuxième touche apparaît côté chevalet.",
+          "échelle": "Petits outils tenus en main",
+          "repères_s": "5,0–6,1"
+        },
+        {
+          "outil": "Pistolet de pulvérisation à godet supérieur et flexible",
+          "matière": "Table en bois, produit incertain",
+          "geste": "Balayer la table avec une brume visible qui passe devant l’ouverture.",
+          "est-ce adapté ?": "oui pour une finition, protection insuffisamment montrée",
+          "justification": "Le dégradé apparaît en partie au fondu. Teinte et vernis restent indiscernables. Masquer la rosace ouverte, la touche et la zone de collage du chevalet.",
+          "échelle": "Lance longue mais opérateur visible",
+          "repères_s": "6,2–7,3"
+        },
+        {
+          "outil": "Chiffons bleu et blanc",
+          "matière": "Touche et haut de caisse",
+          "geste": "Essuyer près de la jonction du manche.",
+          "est-ce adapté ?": "oui sur une surface propre et sèche",
+          "justification": "Séparer dépoussiérage et pulvérisation.",
+          "échelle": "Plausible",
+          "repères_s": "6,3–7,1"
+        },
+        {
+          "outil": "Tampons et chiffons clairs, fibre incertaine",
+          "matière": "Table dégradée et plaque de protection",
+          "geste": "Frotter par petites passes autour du chevalet et du manche.",
+          "est-ce adapté ?": "oui après durcissement de la finition",
+          "justification": "Le temps de séchage est élidé. Les cordes gênent déjà certains gestes.",
+          "échelle": "Plausible pour deux mains",
+          "repères_s": "7,2–8,8"
+        },
+        {
+          "outil": "Fil clair ou corde, identification incertaine",
+          "matière": "Chevalet et cordes",
+          "geste": "Un élément tendu traverse la table vers la droite puis disparaît.",
+          "est-ce adapté ?": "incertain",
+          "justification": "La mise en tension et le pincement final ne sont pas assez lisibles pour les certifier.",
+          "échelle": "Longueur plausible pour une corde",
+          "repères_s": "8,5–9,1"
+        }
+      ],
+      "id_video": 3
+    },
+    {
+      "acces": "Piste sonore écoutée en entier. Images fixes horodatées sur toute la durée, généralement deux par seconde et plus rapprochées à la fin. Pas de visionnage continu synchronisé.",
+      "identite": {
+        "nom_de_la_video": "video_concurrent_4",
+        "fichier": "RPReplay_Final1797724023.mp4",
+        "compte": "@miniworld2812",
+        "objet": "Bloc d’alimentation externe probable. La prise secteur, le câble et la carte à bobine cuivrée orientent vers un chargeur. Aucune cellule de batterie identifiable. Usage pour ordinateur portable incertain.",
+        "type": "Réparation électronique et restauration esthétique",
+        "durée_totale_s": 12.395,
+        "nombre_de_plans": 4
+      },
+      "chronometrage": "Temps depuis le début du fichier. Grille Instagram silencieuse jusqu’à environ 2,35 s, exclue des quatre plans. Coupes estimées à environ 0,25 s près. Les repères des gestes indiquent les fenêtres observées.",
+      "tableau_outil_matiere_geste": [
+        {
+          "plan": 1,
+          "repères_s": "3,5–5",
+          "outil": "Mini-grue et sangles",
+          "matière": "Couvercle noir, plastique incertain",
+          "geste": "Soulever le couvercle après la découpe",
+          "est-ce adapté ?": "oui",
+          "justification": "Le levage rend la séparation visible.",
+          "échelle": "Grue plausible à cette échelle, appui sur la pièce à lever peu convaincant."
+        },
+        {
+          "plan": 1,
+          "repères_s": "4–4,5",
+          "outil": "Scie à disque circulaire, modèle incertain",
+          "matière": "Coque noire, composition incertaine",
+          "geste": "Attaquer le dessus près du coin fissuré",
+          "est-ce adapté ?": "incertain",
+          "justification": "Le disque est visible. La profondeur de coupe et le dégagement sous la coque restent inconnus. La gerbe d’étincelles cadre mal avec du plastique seul.",
+          "échelle": "Non, disque très grand pour un outil portatif."
+        },
+        {
+          "plan": 1,
+          "repères_s": "4–4,5",
+          "outil": "Outils bleus portatifs, type incertain",
+          "matière": "Joint latéral",
+          "geste": "Intervenir sur le joint à droite, geste exact incertain",
+          "est-ce adapté ?": "incertain",
+          "justification": "Les embouts sont masqués. Impossible de confirmer une deuxième scie.",
+          "échelle": "Incertain, prise en main peu visible."
+        },
+        {
+          "plan": 2,
+          "repères_s": "5,5–6,5",
+          "outil": "Crochet de grue",
+          "matière": "Cylindre noir endommagé, condensateur probable",
+          "geste": "Extraire le cylindre couché",
+          "est-ce adapté ?": "incertain",
+          "justification": "Le composant disparaît après le levage. La libération de ses connexions reste invisible.",
+          "échelle": "Crochet imposant pour la carte."
+        },
+        {
+          "plan": 2,
+          "repères_s": "5,5–7,5",
+          "outil": "Fers à souder à manche bleu et fils fins",
+          "matière": "Carte électronique, alliage du fil incertain",
+          "geste": "Approcher les pointes et les fils de la zone centrale",
+          "est-ce adapté ?": "oui",
+          "justification": "Le fer convient au brasage électronique. Le point de contact reste masqué et les étincelles évoquent une soudure à l’arc. Étain incertain.",
+          "échelle": "Non, les deux fers dépassent largement la taille des ouvriers."
+        },
+        {
+          "plan": 3,
+          "repères_s": "8–8,5",
+          "outil": "Visseuses probables, embouts incertains",
+          "matière": "Fixations du boîtier",
+          "geste": "Intervenir sur la face avant, sens de rotation incertain",
+          "est-ce adapté ?": "incertain",
+          "justification": "Aucun serrage complet visible. Les grosses têtes hexagonales disparaissent.",
+          "échelle": "Incertain, embouts peu lisibles."
+        },
+        {
+          "plan": 3,
+          "repères_s": "8,5–10,5",
+          "outil": "Ponceuses à plateau rond, mouvement orbital incertain",
+          "matière": "Dessus du boîtier",
+          "geste": "Déplacer les plateaux à plat",
+          "est-ce adapté ?": "incertain",
+          "justification": "Le geste évoque un surfaçage. Abrasif et matière inconnus.",
+          "échelle": "Non, les plateaux approchent la hauteur d’un ouvrier."
+        },
+        {
+          "plan": 3,
+          "repères_s": "8,5–10",
+          "outil": "Spatules",
+          "matière": "Produit gris, mastic incertain",
+          "geste": "Étaler le produit sur l’angle avant",
+          "est-ce adapté ?": "oui",
+          "justification": "Une lame plate convient pour combler et lisser un défaut local.",
+          "échelle": "Incertain, lames partiellement cachées."
+        },
+        {
+          "plan": 3,
+          "repères_s": "8,5–10,5",
+          "outil": "Pistolet à godet supérieur, aérographe incertain",
+          "matière": "Revêtement pulvérisé, peinture incertaine",
+          "geste": "Diriger un brouillard depuis la droite vers la coque",
+          "est-ce adapté ?": "incertain",
+          "justification": "La pulvérisation est lisible mais le ponçage simultané risque de déposer de la poussière sur la finition.",
+          "échelle": "Incertain, outil partiellement hors champ."
+        },
+        {
+          "plan": 4,
+          "repères_s": "11,028–12,395",
+          "outil": "Voyant vert intégré",
+          "matière": "Boîtier fermé",
+          "geste": "Le voyant passe de l’état éteint à l’état allumé",
+          "est-ce adapté ?": "oui",
+          "justification": "Bon indicateur visuel de mise sous tension. Aucune charge d’ordinateur démontrée.",
+          "échelle": "Sans objet."
+        }
+      ],
+      "accroche_0_a_2_secondes": {
+        "ce_qu_on_voit": "Le fichier commence sur la grille Instagram. Dans la première seconde du Reel, le coin fendu et les fils de couleur apparents près de la prise sont visibles avant l’arrivée de l’équipe.",
+        "le_probleme_est_visible_des_la_1ere_image": "Oui pour le Reel, non pour la capture.",
+        "elements_qui_donnent_envie_de_rester": [
+          "Le câble abîmé au premier plan permet de comprendre la panne supposée sans texte.",
+          "La petite équipe arrive devant un bloc énorme à son échelle."
+        ]
+      },
+      "plans": [
+        {
+          "plan": 1,
+          "debut_s": 2.35,
+          "fin_s": 5.25,
+          "action_des_ouvriers": "Les premiers ouvriers arrivent avec du matériel. Un ouvrier tient une feuille blanche devant le bloc. À gauche un disque attaque la coque, à droite une équipe travaille au joint. La grue jaune soulève le dessus.",
+          "outils": [
+            {
+              "nom_precis": "Mini-grue et sangles",
+              "materiau_travaille": "Couvercle noir, plastique incertain",
+              "outil_adapte_au_materiau": "oui",
+              "taille_outil_par_rapport_a_l_ouvrier": "Grue plausible à cette échelle, appui sur la pièce à lever peu convaincant."
+            },
+            {
+              "nom_precis": "Scie à disque circulaire, modèle incertain",
+              "materiau_travaille": "Coque noire, composition incertaine",
+              "outil_adapte_au_materiau": "incertain",
+              "taille_outil_par_rapport_a_l_ouvrier": "Non, disque très grand pour un outil portatif."
+            },
+            {
+              "nom_precis": "Outils bleus portatifs, type incertain",
+              "materiau_travaille": "Joint latéral",
+              "outil_adapte_au_materiau": "incertain",
+              "taille_outil_par_rapport_a_l_ouvrier": "Incertain, prise en main peu visible."
+            }
+          ],
+          "materiaux_utilises": [
+            "Couvercle noir, plastique incertain",
+            "Coque noire, composition incertaine",
+            "Joint latéral"
+          ],
+          "mouvement_de_camera": "Vue oblique en plongée, bloc en diagonale, câble au premier plan.",
+          "echelle_et_profondeur_de_champ": "Ouvriers miniatures, netteté concentrée sur la zone d’action, arrière-plan moins net.",
+          "lumiere_et_decor": "Établi en bois brun marqué, éclairage chaud et reflets sur le noir.",
+          "nombre_d_ouvriers_visibles": "Environ 10 à 12 au pic",
+          "ouvriers_toujours_en_mouvement": "incertain, les images espacées permettent de suivre les groupes mais pas chaque figurant en continu.",
+          "diversite_de_l_equipe": "Tenues orange et casques jaunes dominants. Âges, genres et carnations difficiles à distinguer à cette échelle.",
+          "son": "Pas rapides, clics, bruit de coupe puis claquement sur fond instrumental.",
+          "defauts_ou_incoherences": [
+            "La grue semble reposer sur le couvercle qu’elle soulève.",
+            "Le câble abîmé reste au premier plan sans intervention lisible."
+          ]
+        },
+        {
+          "plan": 2,
+          "debut_s": 5.25,
+          "fin_s": 7.75,
+          "action_des_ouvriers": "Une équipe entoure le cylindre noir couché. Le crochet le soulève. Deux ouvriers portent des masques sombres. Les fers convergent au centre de la carte. Fumée puis flash blanc vers 7 s et étincelles vers 7,5 s.",
+          "outils": [
+            {
+              "nom_precis": "Crochet de grue",
+              "materiau_travaille": "Cylindre noir endommagé, condensateur probable",
+              "outil_adapte_au_materiau": "incertain",
+              "taille_outil_par_rapport_a_l_ouvrier": "Crochet imposant pour la carte."
+            },
+            {
+              "nom_precis": "Fers à souder à manche bleu et fils fins",
+              "materiau_travaille": "Carte électronique, alliage du fil incertain",
+              "outil_adapte_au_materiau": "oui",
+              "taille_outil_par_rapport_a_l_ouvrier": "Non, les deux fers dépassent largement la taille des ouvriers."
+            }
+          ],
+          "materiaux_utilises": [
+            "Cylindre noir endommagé, condensateur probable",
+            "Carte électronique, alliage du fil incertain"
+          ],
+          "mouvement_de_camera": "Très gros plan sur la carte verte. Bobine cuivrée, bloc jaune et cylindres noirs donnent du relief.",
+          "echelle_et_profondeur_de_champ": "Ouvriers miniatures, netteté concentrée sur la zone d’action, arrière-plan moins net.",
+          "lumiere_et_decor": "Reflets sur le cuivre, éclair bref au centre de la carte.",
+          "nombre_d_ouvriers_visibles": "Au moins 4",
+          "ouvriers_toujours_en_mouvement": "incertain, les images espacées permettent de suivre les groupes mais pas chaque figurant en continu.",
+          "diversite_de_l_equipe": "Tenues orange et casques jaunes dominants. Âges, genres et carnations difficiles à distinguer à cette échelle.",
+          "son": "Grésillements et souffle bref sur la musique, claquement marqué vers 7,8 s à la transition.",
+          "defauts_ou_incoherences": [
+            "Aucun composant neuf identique clairement suivi jusqu’à sa pose.",
+            "Le flash masque le résultat du brasage."
+          ]
+        },
+        {
+          "plan": 3,
+          "debut_s": 7.75,
+          "fin_s": 10.75,
+          "action_des_ouvriers": "La coque est déjà fermée. Des ouvriers interviennent à l’avant, deux plateaux puis un seul parcourent le dessus. Deux spatules travaillent l’angle gris pendant qu’un brouillard arrive de droite.",
+          "outils": [
+            {
+              "nom_precis": "Visseuses probables, embouts incertains",
+              "materiau_travaille": "Fixations du boîtier",
+              "outil_adapte_au_materiau": "incertain",
+              "taille_outil_par_rapport_a_l_ouvrier": "Incertain, embouts peu lisibles."
+            },
+            {
+              "nom_precis": "Ponceuses à plateau rond, mouvement orbital incertain",
+              "materiau_travaille": "Dessus du boîtier",
+              "outil_adapte_au_materiau": "incertain",
+              "taille_outil_par_rapport_a_l_ouvrier": "Non, les plateaux approchent la hauteur d’un ouvrier."
+            },
+            {
+              "nom_precis": "Spatules",
+              "materiau_travaille": "Produit gris, mastic incertain",
+              "outil_adapte_au_materiau": "oui",
+              "taille_outil_par_rapport_a_l_ouvrier": "Incertain, lames partiellement cachées."
+            },
+            {
+              "nom_precis": "Pistolet à godet supérieur, aérographe incertain",
+              "materiau_travaille": "Revêtement pulvérisé, peinture incertaine",
+              "outil_adapte_au_materiau": "incertain",
+              "taille_outil_par_rapport_a_l_ouvrier": "Incertain, outil partiellement hors champ."
+            }
+          ],
+          "materiaux_utilises": [
+            "Fixations du boîtier",
+            "Dessus du boîtier",
+            "Produit gris, mastic incertain",
+            "Revêtement pulvérisé, peinture incertaine"
+          ],
+          "mouvement_de_camera": "Vue d’ensemble en trois quarts, échafaudage et grue en arrière-plan.",
+          "echelle_et_profondeur_de_champ": "Ouvriers miniatures, netteté concentrée sur la zone d’action, arrière-plan moins net.",
+          "lumiere_et_decor": "Établi en bois brun marqué, éclairage chaud et reflets sur le noir.",
+          "nombre_d_ouvriers_visibles": "incertain",
+          "ouvriers_toujours_en_mouvement": "incertain, les images espacées permettent de suivre les groupes mais pas chaque figurant en continu.",
+          "diversite_de_l_equipe": "Tenues orange et casques jaunes dominants. Âges, genres et carnations difficiles à distinguer à cette échelle.",
+          "son": "Bourdonnement mécanique et souffle sur la musique.",
+          "defauts_ou_incoherences": [
+            "Fermeture élidée.",
+            "Les fixations disparaissent sans retrait visible.",
+            "Ponçage et pulvérisation se chevauchent."
+          ]
+        },
+        {
+          "plan": 4,
+          "debut_s": 10.75,
+          "fin_s": 12.395,
+          "action_des_ouvriers": "Le bloc noir brillant apparaît avec une étiquette latérale. Le voyant s’allume près de l’angle supérieur. Les ouvriers lèvent les bras.",
+          "outils": [
+            {
+              "nom_precis": "Voyant vert intégré",
+              "materiau_travaille": "Boîtier fermé",
+              "outil_adapte_au_materiau": "oui",
+              "taille_outil_par_rapport_a_l_ouvrier": "Sans objet."
+            }
+          ],
+          "materiaux_utilises": [
+            "Boîtier fermé"
+          ],
+          "mouvement_de_camera": "Vue oblique du bloc entier, voyant bien détaché sur le noir.",
+          "echelle_et_profondeur_de_champ": "Ouvriers miniatures, netteté concentrée sur la zone d’action, arrière-plan moins net.",
+          "lumiere_et_decor": "Établi en bois brun marqué, éclairage chaud et reflets sur le noir.",
+          "nombre_d_ouvriers_visibles": "Environ 8",
+          "ouvriers_toujours_en_mouvement": "incertain, les images espacées permettent de suivre les groupes mais pas chaque figurant en continu.",
+          "diversite_de_l_equipe": "Tenues orange et casques jaunes dominants. Âges, genres et carnations difficiles à distinguer à cette échelle.",
+          "son": "Notes électroniques, clic, tintement et acclamations.",
+          "defauts_ou_incoherences": [
+            "Aucun appareil en charge visible.",
+            "L’étiquette a changé de face."
+          ]
+        }
+      ],
+      "etapes_de_reparation": {
+        "ordre_des_etapes": [
+          "Présentation des dégâts",
+          "Découpe et levage",
+          "Extraction d’un composant",
+          "Brasage apparent",
+          "Boîtier déjà refermé",
+          "Finition",
+          "Allumage du voyant"
+        ],
+        "ordre_realiste": "Partiellement. L’accès précède l’intervention sur la carte, mais le diagnostic et le remontage ne sont pas montrés. La pulvérisation commence alors que le ponçage continue.",
+        "la_reparation_est_credible_pour_un_professionnel": "Non dans son ensemble. Le défaut le plus lisible au départ est le câble dénudé. Le montage suit ensuite un composant interne sans montrer ce qui relie les deux défauts ni le devenir du câble.",
+        "elements_ajoutes_pour_une_vraie_reparation": "Fil fin et produit gris visibles. Nature du fil, du produit et présence d’un condensateur neuf identique à celui retiré, verdict incertain."
+      },
+      "fin_de_video": {
+        "duree_de_la_revelation_s": 1.645,
+        "duree_estimee": true,
+        "derniere_image_voyant_eteint_s": 11.028,
+        "premiere_image_voyant_vert_s": 11.167,
+        "l_objet_fonctionne": "Voyant vert confirmé pendant au moins 1,228 s. Fonction de charge incertaine.",
+        "effet_satisfaisant": "Le boîtier est déjà propre quand le voyant est encore éteint. Le passage au vert offre une deuxième récompense, renforcée par le tintement et les bras levés."
+      },
+      "texte_et_symboles_sur_l_objet": "Petits marquages techniques blancs, symbole ressemblant à CE, lecture incertaine. Étiquette sur le dessus au départ puis sur le côté à la fin.",
+      "points_forts": [
+        "Le couvercle qui se soulève montre immédiatement le résultat de la découpe.",
+        "La disparition du cylindre rend le retrait lisible.",
+        "Le changement d’état du voyant se lit même sans le son."
+      ],
+      "points_faibles": [
+        "Deuxième scie non confirmée et adéquation de la découpe incertaine.",
+        "Fers disproportionnés et étincelles peu crédibles.",
+        "La réparation du défaut initial reste hors champ."
+      ],
+      "note_sur_10": {
+        "accroche": 9,
+        "realisme_des_outils": 5,
+        "credibilite_de_la_reparation": 4,
+        "mouvement_des_ouvriers": 8,
+        "fin_satisfaisante": 9,
+        "global": 7
+      },
+      "id_video": 4
+    },
+    {
+      "acces": "Son écouté intégralement. Images fixes toutes les 0,25 s sur toute la vidéo et vues supplémentaires ciblées jusqu’à la dernière image. Pas de lecture audiovisuelle continue.",
+      "identite": {
+        "nom_de_la_video": "reel-006.mp4",
+        "objet": "Chaise en bois",
+        "type": "Réparation miniature",
+        "performance_signalee": "Bonne selon l’auteur",
+        "durée_totale_s": 10.041667,
+        "nombre_de_plans": 5
+      },
+      "chronometrage": "Coupes détectées sur le flux complet à 24 images/s. Première image de chaque plan, numérotation depuis zéro, 0, 48, 98, 151 et 200. Fin exclusive. Les fenêtres des gestes et les effectifs sont approximatifs.",
+      "tableau_outil_matiere_geste": [
+        {
+          "plan": 1,
+          "intervalle_s": "0–2",
+          "outil": "Aucun outil identifiable",
+          "matière": "Bois brun éclaté",
+          "geste": "Entourer les pièces et désigner la rupture",
+          "est-ce adapté ?": "oui",
+          "justification": "Repérage visuel lisible. Aucun contrôle de l’ajustement visible.",
+          "échelle": "Sans objet"
+        },
+        {
+          "plan": 2,
+          "intervalle_s": "2–4,083",
+          "outil": "Projecteur sur trépied et enrouleur de câble",
+          "matière": "Zone de travail",
+          "geste": "Le projecteur s’allume autour de 3,25 s",
+          "est-ce adapté ?": "oui",
+          "justification": "La lumière éclaire le chantier et reste visible derrière le pinceau.",
+          "échelle": "Plausible pour du matériel de chantier"
+        },
+        {
+          "plan": 2,
+          "intervalle_s": "2,5–4,083",
+          "outil": "Grue à chaînes et crochet",
+          "matière": "Charge incertaine",
+          "geste": "Descendre le crochet vers l’enrouleur",
+          "est-ce adapté ?": "incertain",
+          "justification": "La coupe intervient avant tout levage identifiable du bois.",
+          "échelle": "Plausible pour une grue miniature"
+        },
+        {
+          "plan": 3,
+          "intervalle_s": "4,083–6,292",
+          "outil": "Perceuse à renvoi d’angle probable, foret incertain",
+          "matière": "Face supérieure de la pièce longue, à gauche de la rupture",
+          "geste": "Maintenir la pointe verticale sur le bois",
+          "est-ce adapté ?": "incertain",
+          "justification": "Percer du bois est plausible. Aucun trou débouchant sur la cassure, aucune fixation et aucun tourillon ne donnent un rôle visible à ce perçage.",
+          "échelle": "Non, le corps de machine occupe presque tout le torse et la pointe descend jusqu’aux pieds."
+        },
+        {
+          "plan": 3,
+          "intervalle_s": "4,083–6,292",
+          "outil": "Outil motorisé à plateau rond et pointe axiale, type incertain",
+          "matière": "Bord éclaté de la jonction",
+          "geste": "Poser la pointe sur la rupture, plateau au-dessus du bois",
+          "est-ce adapté ?": "non",
+          "justification": "À 4,875 s, une gerbe d’étincelles part de la pointe. Aucun métal visible ne l’explique. Le plateau ne touche pas le bois pour le poncer.",
+          "échelle": "Non, le plateau est plus large que la tête casquée et la machine se tient à deux bras."
+        },
+        {
+          "plan": 4,
+          "intervalle_s": "6,292–8,333",
+          "outil": "Pinceau rond à virole dorée",
+          "matière": "Bois éclaté et surface voisine, liquide incertain",
+          "geste": "Balayer la cassure puis la face supérieure, qui devient brillante",
+          "est-ce adapté ?": "incertain",
+          "justification": "Un pinceau peut étaler de la colle ou une finition. Le reflet seul ne les distingue pas. Les éclats restent séparés.",
+          "échelle": "Incertain, aucun opérateur entier dans le même plan de netteté."
+        },
+        {
+          "plan": 5,
+          "intervalle_s": "8,333–10,042",
+          "outil": "Marteau à panne fendue de type arrache-clou",
+          "matière": "Pied en bois déjà dressé",
+          "geste": "Amener la tête vers le pied tenu par trois ouvriers, contact exact incertain",
+          "est-ce adapté ?": "non",
+          "justification": "Aucun clou ni cale visible. Pour emboîter une traverse, montrer un maillet frappant une cale au droit du joint.",
+          "échelle": "Non, vers 8,5 s le marteau dressé approche la hauteur d’un ouvrier voisin. La perspective empêche un rapport exact."
+        }
+      ],
+      "accroche_0_a_2_secondes": {
+        "ce_qu_on_voit": "Une pièce longue et une traverse forment un T irrégulier. Des fibres éclatées débordent du joint. Les premières silhouettes orange courent vers le bois dès la première seconde.",
+        "le_probleme_est_visible_des_la_1ere_image": "oui",
+        "elements_qui_donnent_envie_de_rester": [
+          "Les fibres claires se détachent du bois brun.",
+          "Les ouvriers convergent vers le défaut et donnent immédiatement l’échelle.",
+          "Les cris créent une impression d’urgence avant l’apparition des machines."
+        ]
+      },
+      "plans": [
+        {
+          "plan": 1,
+          "debut_s": 0,
+          "fin_s": 2,
+          "action_des_ouvriers": "Des ouvriers accourent des deux côtés. Ils forment un cercle autour de la jonction. À droite, un bras pointe vers la casse.",
+          "outils": [],
+          "materiaux_utilises": [
+            "Bois brun, essence incertaine"
+          ],
+          "mouvement_de_camera": "Plongée oblique assez large, cadrage stable.",
+          "echelle_et_profondeur_de_champ": "Jonction nette au centre, silhouettes du premier plan floues.",
+          "lumiere_et_decor": "Plateau gris percé, lumière diffuse, ombres courtes.",
+          "nombre_d_ouvriers_visibles": "Environ 20 à la fin",
+          "ouvriers_toujours_en_mouvement": "Courses puis arrêt de plusieurs ouvriers au bord supérieur gauche. Les bras continuent de bouger par endroits.",
+          "diversite_de_l_equipe": "Combinaisons orange, casques blancs. Âges, genres et origines difficiles à vérifier à cette échelle.",
+          "son": "Voix superposées et cris rapides, mots incertains.",
+          "defauts_ou_incoherences": [
+            "La chaise entière est difficile à identifier. Deux zones sont abîmées, au croisement et à l’extrémité de la traverse."
+          ]
+        },
+        {
+          "plan": 2,
+          "debut_s": 2,
+          "fin_s": 4.083333,
+          "action_des_ouvriers": "La caméra découvre le matériel. Les ouvriers entrent par le bas, l’un lève le bras vers le crochet. Le projecteur s’allume et la chaîne descend.",
+          "outils": [
+            {
+              "nom_precis": "Projecteur sur trépied et enrouleur de câble",
+              "materiau_travaille": "Zone de travail",
+              "outil_adapte_au_materiau": "oui",
+              "taille_outil_par_rapport_a_l_ouvrier": "Plausible pour du matériel de chantier"
+            },
+            {
+              "nom_precis": "Grue à chaînes et crochet",
+              "materiau_travaille": "Charge incertaine",
+              "outil_adapte_au_materiau": "incertain",
+              "taille_outil_par_rapport_a_l_ouvrier": "Plausible pour une grue miniature"
+            }
+          ],
+          "materiaux_utilises": [],
+          "mouvement_de_camera": "Recadrage latéral vers la droite, puis vue de la grue.",
+          "echelle_et_profondeur_de_champ": "Crochet et matériel nets, groupe au premier plan flou.",
+          "lumiere_et_decor": "Même table grise, reflet blanc bleuté sous le projecteur.",
+          "nombre_d_ouvriers_visibles": "Environ 7 à la fin",
+          "ouvriers_toujours_en_mouvement": "Entrée en mouvement puis plusieurs ouvriers restent face au crochet.",
+          "diversite_de_l_equipe": "Combinaisons orange, casques blancs. Âges, genres et origines difficiles à vérifier à cette échelle.",
+          "son": "Bruit de moteur montant, bref ronronnement aigu, choc et tintement.",
+          "defauts_ou_incoherences": [
+            "La grue ne déplace aucune pièce identifiable avant la coupe. Ce plan prend environ un cinquième du film."
+          ]
+        },
+        {
+          "plan": 3,
+          "debut_s": 4.083333,
+          "fin_s": 6.291667,
+          "action_des_ouvriers": "Deux opérateurs debout sur le bois travaillent simultanément. Celui de gauche vise une zone intacte, celui de droite la jonction. Au sol, des ouvriers se penchent sur la traverse et deux traversent le premier plan.",
+          "outils": [
+            {
+              "nom_precis": "Perceuse à renvoi d’angle probable, foret incertain",
+              "materiau_travaille": "Face supérieure de la pièce longue, à gauche de la rupture",
+              "outil_adapte_au_materiau": "incertain",
+              "taille_outil_par_rapport_a_l_ouvrier": "Non, le corps de machine occupe presque tout le torse et la pointe descend jusqu’aux pieds."
+            },
+            {
+              "nom_precis": "Outil motorisé à plateau rond et pointe axiale, type incertain",
+              "materiau_travaille": "Bord éclaté de la jonction",
+              "outil_adapte_au_materiau": "non",
+              "taille_outil_par_rapport_a_l_ouvrier": "Non, le plateau est plus large que la tête casquée et la machine se tient à deux bras."
+            }
+          ],
+          "materiaux_utilises": [
+            "Bois brun, essence incertaine"
+          ],
+          "mouvement_de_camera": "Coupe vers une vue rapprochée, presque au niveau du bois.",
+          "echelle_et_profondeur_de_champ": "Pointes et éclats nets, passants flous.",
+          "lumiere_et_decor": "Fond gris, bois brun, étincelles claires projetées vers la gauche.",
+          "nombre_d_ouvriers_visibles": "Environ 9 à 11",
+          "ouvriers_toujours_en_mouvement": "Déplacements en avant-plan. Le groupe de gauche et l’ouvrier derrière la pièce gardent presque la même posture.",
+          "diversite_de_l_equipe": "Combinaisons orange, casques blancs. Âges, genres et origines difficiles à vérifier à cette échelle.",
+          "son": "Attaque sonore forte, crissement mécanique et crépitement puis claquement.",
+          "defauts_ou_incoherences": [
+            "L’outil droit mélange un plateau et une pointe. Les étincelles évoquent le travail du métal.",
+            "Le montage ne montre aucun usage du trou de gauche."
+          ]
+        },
+        {
+          "plan": 4,
+          "debut_s": 6.291667,
+          "fin_s": 8.333333,
+          "action_des_ouvriers": "Le pinceau passe plusieurs fois sur les fibres éclatées puis se retire. Un ouvrier est partiellement visible à l’arrière droit. La prise de l’outil reste hors cadre.",
+          "outils": [
+            {
+              "nom_precis": "Pinceau rond à virole dorée",
+              "materiau_travaille": "Bois éclaté et surface voisine, liquide incertain",
+              "outil_adapte_au_materiau": "incertain",
+              "taille_outil_par_rapport_a_l_ouvrier": "Incertain, aucun opérateur entier dans le même plan de netteté."
+            }
+          ],
+          "materiaux_utilises": [
+            "Bois",
+            "Liquide brillant, composition incertaine"
+          ],
+          "mouvement_de_camera": "Très gros plan fixe sur la jonction.",
+          "echelle_et_profondeur_de_champ": "Profondeur de champ courte. Fibres et poils visibles, projecteur flou.",
+          "lumiere_et_decor": "Lumière blanche en arrière-plan, reflet humide sur le bois.",
+          "nombre_d_ouvriers_visibles": "1 partiellement visible",
+          "ouvriers_toujours_en_mouvement": "incertain, seul le pinceau bouge nettement.",
+          "diversite_de_l_equipe": "Combinaisons orange, casques blancs. Âges, genres et origines difficiles à vérifier à cette échelle.",
+          "son": "Trois frottements soufflés distincts, proches du rythme des passes.",
+          "defauts_ou_incoherences": [
+            "Au début, une tête de marteau semble superposée au manche du pinceau. Liaison incertaine.",
+            "La fissure reste béante après le passage. Aucun rapprochement des pièces visible."
+          ]
+        },
+        {
+          "plan": 5,
+          "debut_s": 8.333333,
+          "fin_s": 10.041667,
+          "action_des_ouvriers": "Trois ouvriers appuient les mains sur le pied. Un autre se baisse à droite. Le marteau arrive de gauche, descend puis se retire. Le groupe commence à se disperser.",
+          "outils": [
+            {
+              "nom_precis": "Marteau à panne fendue de type arrache-clou",
+              "materiau_travaille": "Pied en bois déjà dressé",
+              "outil_adapte_au_materiau": "non",
+              "taille_outil_par_rapport_a_l_ouvrier": "Non, vers 8,5 s le marteau dressé approche la hauteur d’un ouvrier voisin. La perspective empêche un rapport exact."
+            }
+          ],
+          "materiaux_utilises": [
+            "Bois brun, essence incertaine"
+          ],
+          "mouvement_de_camera": "Coupe directe sur le bas de la chaise debout, cadrage fixe.",
+          "echelle_et_profondeur_de_champ": "Pied et groupe central nets, premier plan flou, assise partiellement visible.",
+          "lumiere_et_decor": "Fond gris uniforme, bois sombre satiné.",
+          "nombre_d_ouvriers_visibles": "Environ 7 à 9, dont certains partiellement cadrés",
+          "ouvriers_toujours_en_mouvement": "Non, deux observateurs à droite bougent peu pendant la frappe. Le groupe central se déplace à la fin.",
+          "diversite_de_l_equipe": "Combinaisons orange, casques blancs. Âges, genres et origines difficiles à vérifier à cette échelle.",
+          "son": "Deux petits bruits métalliques puis deux impacts sourds rapprochés. Deux contacts distincts avec le bois restent incertains.",
+          "defauts_ou_incoherences": [
+            "Le pied est déjà en position avant les coups. La tête passe près des casques.",
+            "Pas de raccord identifiable entre la cassure initiale et le pied final."
+          ]
+        }
+      ],
+      "etapes_de_reparation": {
+        "ordre_des_etapes": [
+          "Repérage",
+          "Installation du matériel",
+          "Perçage apparent et étincelles",
+          "Application au pinceau",
+          "Chaise déjà debout et coups de marteau"
+        ],
+        "ordre_realiste": "Partiellement. Le passage du joint ouvert à la chaise debout saute la mise en position et le serrage.",
+        "la_reparation_est_credible_pour_un_professionnel": "Non. Le problème central est la perte de continuité du joint. On quitte des fibres encore écartées à 8,333 s et on retrouve un pied dressé sans pouvoir repérer la zone réparée.",
+        "elements_ajoutes_pour_une_vraie_reparation": "Seul un liquide brillant est perceptible. Colle incertaine. Aucun renfort, tourillon ou morceau de remplacement identifiable.",
+        "correction_pour_prompt": "Si les deux faces de rupture s’ajustent, conserver un éclat reconnaissable comme repère. Remplacer le perçage par un montage à blanc, montrer la colle sur les deux faces puis refermer le joint entre deux cales avec un serre-joint. Après une ellipse de séchage, reprendre le même angle pour montrer la jonction fermée. Si du bois manque, montrer d’abord une pièce de bois ajustée au manque."
+      },
+      "fin_de_video": {
+        "duree_de_la_revelation_s": 1.708333,
+        "l_objet_fonctionne": "Chaise partiellement visible debout. Stabilité sous charge incertaine.",
+        "effet_satisfaisant": "Les impacts donnent une ponctuation sonore. Le cadre reste serré sur le pied et empêche de vérifier la réparation."
+      },
+      "texte_et_symboles_sur_l_objet": "Aucune inscription lisible sur la chaise. Aucun texte incrusté ni logo repéré.",
+      "points_forts": [
+        "Le défaut est visible avant que les ouvriers l’entourent.",
+        "La course collective guide le regard vers la rupture.",
+        "Le gros plan du pinceau associe texture, reflet et frottements sonores."
+      ],
+      "points_faibles": [
+        "Le temps accordé à la grue dépasse celui de la révélation finale.",
+        "Le perçage reste sans suite visible et le marteau est surdimensionné.",
+        "Le passage décisif de la cassure ouverte au joint fermé manque."
+      ],
+      "lecture_de_la_performance": "La convergence des ouvriers et les cris peuvent retenir l’attention avant même que la chaise soit reconnue. Hypothèse à distinguer de la crédibilité technique. Aucune courbe de rétention fournie.",
+      "note_sur_10": {
+        "accroche": 9,
+        "realisme_des_outils": 3,
+        "credibilite_de_la_reparation": 3,
+        "mouvement_des_ouvriers": 7,
+        "fin_satisfaisante": 5,
+        "global": 5.4
+      },
+      "id_video": 5
+    },
+    {
+      "acces": "Piste sonore écoutée intégralement. Images fixes examinées toutes les 0,25 s, avec des vues complémentaires et les 12 dernières images consécutives. Pas de lecture continue synchronisée.",
+      "identite": {
+        "nom_de_la_video": "reel-002 (1).mp4",
+        "objet": "Bouilloire métallique à anse et couvercle",
+        "type": "Nettoyage extérieur",
+        "performance_signalee": "Bonne selon l’auteur",
+        "durée_totale_s": 10.041667,
+        "nombre_de_plans": 4
+      },
+      "chronometrage": "Analyse des changements de plan sur les 241 images à 24 images/s. Débuts aux images 0, 56, 119 et 180. Fins exclusives. Repères internes approximatifs.",
+      "son_global": "Bruitages au premier plan. Aucune musique ni parole clairement audible.",
+      "tableau_outil_matiere_geste": [
+        {
+          "plan": 1,
+          "repères_s": "0–2,333",
+          "outil": "Aucun outil identifiable",
+          "matière": "Bas de cuve métallique, dépôts bruns et trace claire verticale",
+          "geste": "Un ouvrier lève le bras vers la trace, les autres convergent",
+          "est-ce adapté ?": "oui",
+          "justification": "Le geste désigne la zone à traiter. Il ne permet pas d’identifier la nature des taches.",
+          "échelle": "Sans objet"
+        },
+        {
+          "plan": 2,
+          "repères_s": "2,333–4,958",
+          "outil": "Deux projecteurs orientables sur trépieds",
+          "matière": "Paroi métallique",
+          "geste": "Lever et orienter les lampes vers la cuve, éclairée vers 4 s",
+          "est-ce adapté ?": "oui",
+          "justification": "La lumière rasante fait ressortir les taches et la texture du métal.",
+          "échelle": "Pieds de chantier plausibles, têtes très larges par rapport aux porteurs."
+        },
+        {
+          "plan": 2,
+          "repères_s": "2,333–4,958",
+          "outil": "Appareil rouge sur roues, fonction incertaine",
+          "matière": "Flexible noir enroulé",
+          "geste": "Les ouvriers se placent autour du matériel et manipulent les boucles",
+          "est-ce adapté ?": "incertain",
+          "justification": "Aucun raccordement suivi jusqu’à la lance. Impossible de confirmer une pompe ou un compresseur.",
+          "échelle": "Volume plausible pour une machine mobile. Les boucles sont épaisses à côté des bras."
+        },
+        {
+          "plan": 2,
+          "repères_s": "2,333–4,958",
+          "outil": "Seau gris à anse",
+          "matière": "Contenu incertain",
+          "geste": "Posé au premier plan à droite, aucun transvasement visible",
+          "est-ce adapté ?": "incertain",
+          "justification": "Accessoire de nettoyage plausible, utilité non démontrée.",
+          "échelle": "Environ la moitié de la hauteur d’un ouvrier voisin, grand pour un seau à main."
+        },
+        {
+          "plan": 3,
+          "repères_s": "4,958–7,500",
+          "outil": "Lance de pulvérisation à poignée et buse en éventail, pression incertaine",
+          "matière": "Paroi métallique tachée, solution moussante blanche de composition incertaine",
+          "geste": "Diriger le jet vers le haut puis l’abaisser jusqu’au bord inférieur",
+          "est-ce adapté ?": "oui",
+          "justification": "Le dépôt de mousse suit la trajectoire du jet. Les bulles grossissent et la mousse coule sous son propre poids. Son efficacité sur une éventuelle corrosion reste inconnue.",
+          "échelle": "La lance dépasse la taille de son opérateur. Une lance longue est plausible, mais la poignée et le flexible semblent surdimensionnés."
+        },
+        {
+          "plan": 3,
+          "repères_s": "4,958–7,500",
+          "outil": "Seau vert",
+          "matière": "Contenu incertain",
+          "geste": "Les ouvriers se tiennent autour du seau",
+          "est-ce adapté ?": "incertain",
+          "justification": "Aucune prise de produit visible. Le seau gris précédent a disparu du cadre.",
+          "échelle": "Très grand par rapport aux ouvriers du premier plan."
+        },
+        {
+          "plan": 4,
+          "repères_s": "7,500–environ 9,5",
+          "outil": "Brosse rectangulaire à long manche clair et poils noirs",
+          "matière": "Métal brossé mouillé, matière et dureté des poils incertaines",
+          "geste": "Plaquer les poils, descendre par passes puis incliner la brosse pour atteindre le bord inférieur",
+          "est-ce adapté ?": "oui",
+          "justification": "Une brosse souple conviendrait au lavage. Le contact est lisible, mais la zone est déjà brillante au début du plan. Impossible de vérifier si la brosse enlève le dépôt brun.",
+          "échelle": "Le manche long permet d’atteindre le haut. La tête approche la longueur du torse et se manie difficilement à bout de bras."
+        },
+        {
+          "plan": 4,
+          "repères_s": "Vers 9,6–10,042",
+          "outil": "Buse noire de rinçage, modèle incertain",
+          "matière": "Paroi mouillée, liquide clair probablement de l’eau",
+          "geste": "Balayer la paroi de haut en bas avec un jet large depuis la gauche",
+          "est-ce adapté ?": "oui",
+          "justification": "Étape cohérente après le brossage. Le film se termine pendant le jet.",
+          "échelle": "Incertain, opérateur hors champ."
+        }
+      ],
+      "accroche_0_a_2_secondes": {
+        "ce_qu_on_voit": "Une ceinture de taches brunes couvre le bas de la bouilloire. Une traînée claire tranche sur le métal. Des ouvriers miniatures orange se dirigent vers elle.",
+        "le_probleme_est_visible_des_la_1ere_image": "oui",
+        "elements_qui_donnent_envie_de_rester": [
+          "Contraste entre le haut argenté et la base encrassée.",
+          "Le bras levé situe le défaut avant l’arrivée du matériel.",
+          "L’écart d’échelle se comprend dès les premiers pas."
+        ]
+      },
+      "plans": [
+        {
+          "plan": 1,
+          "debut_s": 0,
+          "fin_s": 2.333333,
+          "action_des_ouvriers": "Deux ouvriers arrivent de part et d’autre. Un troisième court depuis le premier plan. Le premier arrivé désigne la marque verticale, puis le groupe se rassemble au pied de la cuve.",
+          "outils": [],
+          "materiaux_utilises": [
+            "Métal d’aspect brossé, alliage incertain"
+          ],
+          "mouvement_de_camera": "Vue frontale presque fixe, légère plongée sur le plateau.",
+          "echelle_et_profondeur_de_champ": "Bouilloire presque entière, haut de l’anse coupé. Le flou du premier plan isole la base.",
+          "lumiere_et_decor": "Métal gris sur une table perforée, lumière diffuse froide.",
+          "nombre_d_ouvriers_visibles": "Environ 5 à la fin",
+          "ouvriers_toujours_en_mouvement": "Plusieurs marches et une course. L’ouvrier central reste un moment en place, bras levé.",
+          "diversite_de_l_equipe": "Combinaisons orange et casques blancs. Âges, genres et origines incertains à cette échelle.",
+          "son": "Petits pas secs espacés, puis bruits sourds.",
+          "defauts_ou_incoherences": [
+            "La trace claire attire le regard, mais son devenir est difficile à suivre après le changement d’angle."
+          ]
+        },
+        {
+          "plan": 2,
+          "debut_s": 2.333333,
+          "fin_s": 4.958333,
+          "action_des_ouvriers": "À gauche, le groupe s’affaire autour de l’appareil rouge. Au centre, des boucles noires apparaissent au sol. À droite et à gauche, les ouvriers lèvent les têtes des projecteurs. Deux faisceaux éclairent la cuve.",
+          "outils": [
+            {
+              "nom_precis": "Deux projecteurs orientables sur trépieds",
+              "materiau_travaille": "Paroi métallique",
+              "outil_adapte_au_materiau": "oui",
+              "taille_outil_par_rapport_a_l_ouvrier": "Pieds de chantier plausibles, têtes très larges par rapport aux porteurs."
+            },
+            {
+              "nom_precis": "Appareil rouge sur roues, fonction incertaine",
+              "materiau_travaille": "Flexible noir enroulé",
+              "outil_adapte_au_materiau": "incertain",
+              "taille_outil_par_rapport_a_l_ouvrier": "Volume plausible pour une machine mobile. Les boucles sont épaisses à côté des bras."
+            },
+            {
+              "nom_precis": "Seau gris à anse",
+              "materiau_travaille": "Contenu incertain",
+              "outil_adapte_au_materiau": "incertain",
+              "taille_outil_par_rapport_a_l_ouvrier": "Environ la moitié de la hauteur d’un ouvrier voisin, grand pour un seau à main."
+            }
+          ],
+          "materiaux_utilises": [
+            "Flexible noir, matière incertaine"
+          ],
+          "mouvement_de_camera": "Coupe vers la base de la cuve, angle oblique, cadre presque fixe.",
+          "echelle_et_profondeur_de_champ": "Matériel au point, ouvrier du fond flou. Le flanc occupe la droite du cadre.",
+          "lumiere_et_decor": "Deux reflets chauds apparaissent sur la surface grise et la table.",
+          "nombre_d_ouvriers_visibles": "Environ 6 à 7 selon l’instant",
+          "ouvriers_toujours_en_mouvement": "Non. La silhouette au fond à gauche reste presque immobile pendant le montage.",
+          "diversite_de_l_equipe": "Combinaisons orange et casques blancs. Âges, genres et origines incertains à cette échelle.",
+          "son": "Chocs, cliquetis, grincement aigu puis bruit léger de manipulation.",
+          "defauts_ou_incoherences": [
+            "Les supports se déploient très vite, sans assemblage lisible.",
+            "Le trajet du flexible entre l’appareil et la lance est perdu à la coupe."
+          ]
+        },
+        {
+          "plan": 3,
+          "debut_s": 4.958333,
+          "fin_s": 7.5,
+          "action_des_ouvriers": "À gauche, l’opérateur tient la lance à deux mains et abaisse le jet. Près du seau, un collègue lève le bras. Deux autres restent près de la cuve et à l’arrière. La mousse forme un arc puis descend jusqu’au plateau.",
+          "outils": [
+            {
+              "nom_precis": "Lance de pulvérisation à poignée et buse en éventail, pression incertaine",
+              "materiau_travaille": "Paroi métallique tachée, solution moussante blanche de composition incertaine",
+              "outil_adapte_au_materiau": "oui",
+              "taille_outil_par_rapport_a_l_ouvrier": "La lance dépasse la taille de son opérateur. Une lance longue est plausible, mais la poignée et le flexible semblent surdimensionnés."
+            },
+            {
+              "nom_precis": "Seau vert",
+              "materiau_travaille": "Contenu incertain",
+              "outil_adapte_au_materiau": "incertain",
+              "taille_outil_par_rapport_a_l_ouvrier": "Très grand par rapport aux ouvriers du premier plan."
+            }
+          ],
+          "materiaux_utilises": [
+            "Mousse blanche, produit incertain",
+            "Métal taché"
+          ],
+          "mouvement_de_camera": "Gros plan latéral fixe sur le jet et son point d’impact.",
+          "echelle_et_profondeur_de_champ": "Buse et bulles nettes, seau et ouvriers périphériques flous.",
+          "lumiere_et_decor": "Reflet froid sur la cuve, mousse blanche très visible sur les taches foncées.",
+          "nombre_d_ouvriers_visibles": "Environ 5",
+          "ouvriers_toujours_en_mouvement": "Non. L’opérateur change de posture, les ouvriers du fond et de droite restent presque au même endroit.",
+          "diversite_de_l_equipe": "Combinaisons orange et casques blancs. Âges, genres et origines incertains à cette échelle.",
+          "son": "Salves de souffle puissantes et répétées sur un jet visuellement presque continu.",
+          "defauts_ou_incoherences": [
+            "Le seau vert ne peut pas être relié avec certitude au seau gris.",
+            "La mousse masque la zone avant que le décollement des dépôts soit visible."
+          ]
+        },
+        {
+          "plan": 4,
+          "debut_s": 7.5,
+          "fin_s": 10.041667,
+          "action_des_ouvriers": "Un ouvrier à gauche frotte la cuve en hauteur puis au ras de la base. Un collègue observe au pied de la cuve. D’autres traversent le bas du cadre après le retrait de la brosse. Une buse entre en haut à gauche et rince.",
+          "outils": [
+            {
+              "nom_precis": "Brosse rectangulaire à long manche clair et poils noirs",
+              "materiau_travaille": "Métal brossé mouillé, matière et dureté des poils incertaines",
+              "outil_adapte_au_materiau": "oui",
+              "taille_outil_par_rapport_a_l_ouvrier": "Le manche long permet d’atteindre le haut. La tête approche la longueur du torse et se manie difficilement à bout de bras."
+            },
+            {
+              "nom_precis": "Buse noire de rinçage, modèle incertain",
+              "materiau_travaille": "Paroi mouillée, liquide clair probablement de l’eau",
+              "outil_adapte_au_materiau": "oui",
+              "taille_outil_par_rapport_a_l_ouvrier": "Incertain, opérateur hors champ."
+            }
+          ],
+          "materiaux_utilises": [
+            "Liquide clair, composition incertaine",
+            "Résidus blancs",
+            "Métal humide"
+          ],
+          "mouvement_de_camera": "Très gros plan presque tangent à la paroi, même prise pour le brossage et le rinçage.",
+          "echelle_et_profondeur_de_champ": "Gouttes, brins et reflets très lisibles. Ouvriers en retrait flous. Le reflet orange suit le mouvement du brosseur.",
+          "lumiere_et_decor": "Paroi humide et réfléchissante, plateau gris, éclairage plus froid qu’au plan 2.",
+          "nombre_d_ouvriers_visibles": "Environ 3 à 5 hors reflets",
+          "ouvriers_toujours_en_mouvement": "Non. Le brosseur est actif. Un observateur au fond à gauche demeure presque immobile.",
+          "diversite_de_l_equipe": "Combinaisons orange et casques blancs. Âges, genres et origines incertains à cette échelle.",
+          "son": "Frottements courts rythmés par les passes, puis souffle grave du jet, coupé en pleine action.",
+          "defauts_ou_incoherences": [
+            "La mousse abondante disparaît à la coupe de 7,5 s. Le métal est déjà brillant sous la brosse.",
+            "Pas de retour au cadrage initial pour vérifier la base entière."
+          ]
+        }
+      ],
+      "etapes_de_reparation": {
+        "ordre_des_etapes": [
+          "Repérage des taches",
+          "Installation de l’éclairage et du matériel",
+          "Pulvérisation de mousse",
+          "Brossage",
+          "Rinçage"
+        ],
+        "ordre_realiste": "Oui pour un nettoyage de surface. Le rinçage arrive après le brossage. L’action du produit entre les deux derniers plans reste incertaine.",
+        "la_reparation_est_credible_pour_un_professionnel": "Crédible comme lavage de salissures superficielles. Le film ne permet pas d’identifier de la rouille ni de conclure à un dérouillage. Le principal manque est la disparition des dépôts entre deux cadrages.",
+        "elements_ajoutes_pour_une_vraie_reparation": "Mousse blanche et liquide de rinçage. Aucun ajout structurel nécessaire pour le nettoyage montré.",
+        "correction_pour_prompt": "Conserver une tache brune en forme de croissant au ras du fond et le même angle de caméra. Les poils souples se courbent au contact. La première passe entraîne une mousse brunâtre et découvre une bande argentée de la largeur de la brosse. La deuxième élargit la bande. Le jet emporte le résidu. Revenir au cadre initial pendant la dernière seconde."
+      },
+      "fin_de_video": {
+        "duree_de_la_revelation_s": 0,
+        "precision": "Aucun plan dédié au résultat final. Le métal brillant est visible pendant les 2,542 dernières secondes, alors que le travail continue.",
+        "l_objet_fonctionne": "Fonction de chauffe non testée, hors sujet pour un lavage extérieur. Une zone propre et humide est visible, le tour complet de la base reste hors champ.",
+        "effet_satisfaisant": "Les gouttes et le reflet orange du brosseur rendent la brillance perceptible. Le dernier jet est encore actif à la dernière image."
+      },
+      "texte_et_symboles_sur_l_objet": "Aucune inscription, commande ou marque lisible. Aucun texte incrusté ni logo repéré.",
+      "points_forts": [
+        "Le spectateur sait dès le départ quelle partie doit changer.",
+        "Le meilleur geste se situe entre 5 et 7,5 s. La mousse se dépose exactement là où le jet frappe, puis coule avec un léger retard.",
+        "Les frottements courts permettent de distinguer les passes de la brosse à l’oreille."
+      ],
+      "points_faibles": [
+        "L’installation occupe 2,625 s, soit 26 % du film, sans montrer le raccordement.",
+        "Plusieurs ouvriers restent spectateurs.",
+        "Le plan de brossage commence sur du métal déjà brillant. Le rinçage se termine hors vidéo."
+      ],
+      "hypothese_de_performance": "La mousse donne un résultat visible dès le premier contact et continue de bouger après le passage de la lance. Cette transformation peut soutenir l’attention. Sans données de rétention, son effet sur la performance reste incertain.",
+      "note_sur_10": {
+        "accroche": 9,
+        "realisme_des_outils": 7,
+        "credibilite_de_la_reparation": 7,
+        "mouvement_des_ouvriers": 6,
+        "fin_satisfaisante": 6,
+        "global": 7
+      },
+      "id_video": 6
+    },
+    {
+      "acces": "Piste audio écoutée intégralement. Images fixes horodatées toutes les 0,25 s, complétées par des vues ciblées jusqu’à la dernière image. Pas de lecture continue synchronisée.",
+      "identite": {
+        "nom_de_la_video": "reel-005 (1).mp4",
+        "objet": "Ossature métallique conique du sapin, identification fournie par l’auteur",
+        "type": "Construction miniature",
+        "performance_signalee": "Faible selon l’auteur",
+        "durée_totale_s": 10.041667,
+        "nombre_de_plans": 5
+      },
+      "chronometrage": "Coupes repérées sur le flux complet de 241 images à 24 images/s, puis vérifiées visuellement. Premières images des plans en comptant depuis zéro, 0, 46, 95, 151 et 199. Fin exclusive. Les repères de gestes et les effectifs sont approximatifs.",
+      "tableau_outil_matiere_geste": [
+        {
+          "plan": 1,
+          "repères_s": "0–1,917",
+          "outil": "Plan technique sur papier",
+          "matière": "Feuille blanche imprimée",
+          "geste": "Les ouvriers poussent les bords. Le rouleau avant se défait à gauche tandis que sa partie droite reste enroulée.",
+          "est-ce adapté ?": "incertain",
+          "justification": "Le support convient à la préparation, mais le bord change de forme sans pli oblique ni traction correspondante. Aucun dessin de sapin identifiable.",
+          "échelle": "Grand format cohérent pour une manipulation collective."
+        },
+        {
+          "plan": 2,
+          "repères_s": "1,917–3,958",
+          "outil": "Projecteurs sur trépieds",
+          "matière": "Zone de montage",
+          "geste": "Éclairer les éléments et les ouvriers",
+          "est-ce adapté ?": "oui",
+          "justification": "Reflets bleus sur la table, fonction lisible.",
+          "échelle": "Grands mais plausibles sur pieds."
+        },
+        {
+          "plan": 2,
+          "repères_s": "1,917–3,958",
+          "outil": "Grue mobile à flèche télescopique et crochet",
+          "matière": "Profilés métalliques empilés à proximité",
+          "geste": "Crochet suspendu au-dessus du stock",
+          "est-ce adapté ?": "incertain",
+          "justification": "Grue plausible pour lever des profilés. Aucune élingue en prise, aucune livraison visible.",
+          "échelle": "Engin et cabine plausibles par rapport aux silhouettes."
+        },
+        {
+          "plan": 2,
+          "repères_s": "1,917–3,958",
+          "outil": "Chariot élévateur",
+          "matière": "Charge incertaine",
+          "geste": "Chariot devant les éléments en treillis, sans prise visible",
+          "est-ce adapté ?": "incertain",
+          "justification": "La présence de l’engin suggère la manutention, mais les fourches ne déplacent aucune pièce identifiable.",
+          "échelle": "Compact par rapport aux ouvriers, proportions exactes incertaines."
+        },
+        {
+          "plan": 3,
+          "repères_s": "3,958–5,5",
+          "outil": "Machine jaune avec pièce arquée et bord denté, mécanisme incertain",
+          "matière": "Platine métallique et fixations brillantes, forme exacte incertaine",
+          "geste": "Une lumière blanche et des étincelles apparaissent au pied du montant. La pièce dentée reste contre la base.",
+          "est-ce adapté ?": "non",
+          "justification": "Le geste suggère une coupe alors que le montage exige une fixation. Aucune séparation, chute ou réduction visible. Un montant grandit au même endroit.",
+          "échelle": "La partie arquée atteint environ le genou. Machine entière partiellement hors champ."
+        },
+        {
+          "plan": 3,
+          "repères_s": "5,792–6,292",
+          "outil": "Même pièce dentée utilisée comme appui",
+          "matière": "Montant vertical et platine",
+          "geste": "Un ouvrier monte sur le bord denté puis pose ses deux mains contre le montant",
+          "est-ce adapté ?": "non",
+          "justification": "La lame apparente devient un marchepied. Aucun outil de serrage ne prend le relais.",
+          "échelle": "La longueur visible suffit à porter les pieds de l’ouvrier."
+        },
+        {
+          "plan": 4,
+          "repères_s": "6,292–8,292",
+          "outil": "Moyen de levage incertain",
+          "matière": "Mât, montants, traverses et diagonales métalliques",
+          "geste": "Les niveaux apparaissent successivement autour du mât",
+          "est-ce adapté ?": "incertain",
+          "justification": "Aucune pièce ne peut être suivie du stock jusqu’à son point de fixation.",
+          "échelle": "Chariot visible au sol, sans liaison avec les niveaux supérieurs."
+        },
+        {
+          "plan": 5,
+          "repères_s": "8,292–10,042",
+          "outil": "Outils à main, type incertain",
+          "matière": "Anneaux et montants inclinés en métal apparent",
+          "geste": "Les ouvriers lèvent les bras près des jonctions tandis que les montants convergent au sommet",
+          "est-ce adapté ?": "incertain",
+          "justification": "Impossible de voir une clé engagée sur un écrou ou une frappe sur une fixation. Les barres se prolongent seules.",
+          "échelle": "Certains manches approchent la longueur du bras. Têtes trop petites pour les identifier."
+        }
+      ],
+      "verification_des_remarques": {
+        "deroulement": "Incohérence visible. Le cylindre avant se raccourcit latéralement au lieu de conserver une largeur continue en tournant. À 1,875 s, le bord inférieur semble se dédoubler à gauche.",
+        "scie_vibrante": "Bord denté confirmé à 5,5 s. Mécanisme oscillant incertain. Les étincelles seules ne permettent pas non plus de conclure à une soudure.",
+        "ecrous_carres": "Incertain. La platine est rectangulaire. Les fixations ont des faces brillantes et des arêtes irrégulières. Leur contour et leur filetage ne permettent pas de distinguer des écrous carrés de têtes de boulons.",
+        "coupe": "Aucune coupe achevée visible. L’outil touche la zone des fixations, puis le montant s’allonge. À 6,208 s, les fixations sont encore présentes et un ouvrier se tient sur le bord denté."
+      },
+      "accroche_0_a_2_secondes": {
+        "ce_qu_on_voit": "Une dizaine d’ouvriers déploient une feuille à deux bords roulés. Les cadres et les lignes de texte occupent le centre. Aucun sapin reconnaissable.",
+        "le_probleme_est_visible_des_la_1ere_image": "non",
+        "elements_qui_donnent_envie_de_rester": [
+          "L’échelle du rouleau promet une découverte.",
+          "Les deux équipes latérales encadrent la zone qui devrait révéler le dessin."
+        ]
+      },
+      "plans": [
+        {
+          "plan": 1,
+          "debut_s": 0,
+          "fin_s": 1.916667,
+          "action_des_ouvriers": "Des équipes longent les côtés de la feuille, d’autres poussent le rouleau avant. À 1,167 s, le coin gauche est presque plat. À 1,875 s, le côté droit reste enroulé et le rouleau arrière est encore entier.",
+          "outils": [
+            {
+              "nom_precis": "Plan technique sur papier",
+              "materiau_travaille": "Feuille blanche imprimée",
+              "outil_adapte_au_materiau": "incertain",
+              "taille_outil_par_rapport_a_l_ouvrier": "Grand format cohérent pour une manipulation collective."
+            }
+          ],
+          "materiaux_utilises": [
+            "Papier imprimé"
+          ],
+          "mouvement_de_camera": "Plongée oblique, rapprochement progressif.",
+          "echelle_et_profondeur_de_champ": "Feuille centrale nette, arrière-plan plus doux.",
+          "lumiere_et_decor": "Table en métal brossé perforée, barre sombre au fond, lumière froide.",
+          "nombre_d_ouvriers_visibles": "Environ 10 au départ",
+          "ouvriers_toujours_en_mouvement": "Les groupes avancent, mais les mains ne restent pas toutes en contact avec le papier.",
+          "diversite_de_l_equipe": "Tenues orange et casques blancs. Répartition des âges, genres et origines incertaine à cette échelle.",
+          "son": "Musique orchestrale rythmée, cordes détachées. Aucun froissement distinct.",
+          "defauts_ou_incoherences": [
+            "Le rouleau avant semble se raccourcir par une extrémité. Un déroulement asymétrique serait possible, mais le papier ne montre pas la torsion correspondante.",
+            "Les cases du document ne donnent pas de silhouette à reconnaître ensuite."
+          ]
+        },
+        {
+          "plan": 2,
+          "debut_s": 1.916667,
+          "fin_s": 3.958333,
+          "action_des_ouvriers": "Des ouvriers sont répartis entre les treillis à gauche, le chariot au centre et la grue à droite. Plusieurs traversent le premier plan ou lèvent un bras. Aucun ne conduit une charge jusqu’au futur pied.",
+          "outils": [
+            {
+              "nom_precis": "Projecteurs sur trépieds",
+              "materiau_travaille": "Zone de montage",
+              "outil_adapte_au_materiau": "oui",
+              "taille_outil_par_rapport_a_l_ouvrier": "Grands mais plausibles sur pieds."
+            },
+            {
+              "nom_precis": "Grue mobile à flèche télescopique et crochet",
+              "materiau_travaille": "Profilés métalliques empilés à proximité",
+              "outil_adapte_au_materiau": "incertain",
+              "taille_outil_par_rapport_a_l_ouvrier": "Engin et cabine plausibles par rapport aux silhouettes."
+            },
+            {
+              "nom_precis": "Chariot élévateur",
+              "materiau_travaille": "Charge incertaine",
+              "outil_adapte_au_materiau": "incertain",
+              "taille_outil_par_rapport_a_l_ouvrier": "Compact par rapport aux ouvriers, proportions exactes incertaines."
+            }
+          ],
+          "materiaux_utilises": [
+            "Profilés et cadres en treillis d’aspect métallique"
+          ],
+          "mouvement_de_camera": "Plan large, déplacement latéral vers la droite.",
+          "echelle_et_profondeur_de_champ": "Zone centrale nette, petites pièces et silhouettes floues devant.",
+          "lumiere_et_decor": "Table perforée et fond gris, deux sources bleutées sur pieds.",
+          "nombre_d_ouvriers_visibles": "Environ 10 à 13",
+          "ouvriers_toujours_en_mouvement": "Non. Les ouvriers près des treillis et sous le projecteur gauche changent peu de posture. Une silhouette basse au premier plan semble se relever, geste incertain.",
+          "diversite_de_l_equipe": "Tenues orange et casques blancs. Répartition des âges, genres et origines incertaine à cette échelle.",
+          "son": "Les cordes dominent. Aucun moteur clairement isolable.",
+          "defauts_ou_incoherences": [
+            "Aucune transition visible entre le document et le choix d’une pièce.",
+            "Le passage à la platine ne montre pas comment elle a été positionnée."
+          ]
+        },
+        {
+          "plan": 3,
+          "debut_s": 3.958333,
+          "fin_s": 6.291667,
+          "action_des_ouvriers": "À gauche, un ouvrier lève la main devant son visage. À droite, une machine jaune approche la base. À 4,333 s, des étincelles entourent une fixation. À 4,625 s, un montant court est visible. À 4,833 s, il dépasse déjà le haut du cadre. Vers 5,5 s, les dents se distinguent. Un ouvrier entre à droite, monte dessus et appuie les mains sur le montant.",
+          "outils": [
+            {
+              "nom_precis": "Machine jaune avec pièce arquée et bord denté, mécanisme incertain",
+              "materiau_travaille": "Platine métallique et fixations brillantes, forme exacte incertaine",
+              "outil_adapte_au_materiau": "non",
+              "taille_outil_par_rapport_a_l_ouvrier": "La partie arquée atteint environ le genou. Machine entière partiellement hors champ."
+            },
+            {
+              "nom_precis": "Même pièce dentée utilisée comme appui",
+              "materiau_travaille": "Montant vertical et platine",
+              "outil_adapte_au_materiau": "non",
+              "taille_outil_par_rapport_a_l_ouvrier": "La longueur visible suffit à porter les pieds de l’ouvrier."
+            }
+          ],
+          "materiaux_utilises": [
+            "Platine, profilés et fixations d’aspect métallique, alliage incertain"
+          ],
+          "mouvement_de_camera": "Gros plan fixe au niveau de la platine.",
+          "echelle_et_profondeur_de_champ": "Fixations et dents au point, fond très flou.",
+          "lumiere_et_decor": "Établi métallique, flash blanc et projections orangées réfléchies sur la table.",
+          "nombre_d_ouvriers_visibles": "2 visibles ensemble, dont un parfois partiel",
+          "ouvriers_toujours_en_mouvement": "L’ouvrier de gauche bouge les bras puis reste sur place. Celui de droite se déplace vers le montant.",
+          "diversite_de_l_equipe": "Tenues orange et casques blancs. Répartition des âges, genres et origines incertaine à cette échelle.",
+          "son": "Brèves rafales de grésillement et de frottement aigu, puis deux claquements sur la musique.",
+          "defauts_ou_incoherences": [
+            "Le montant s’allonge sans descente depuis le haut ni basculement visible.",
+            "Les fixations restent sur la platine. Aucun tronçon ne tombe.",
+            "Le bord denté change de forme et sert d’appui."
+          ]
+        },
+        {
+          "plan": 4,
+          "debut_s": 6.291667,
+          "fin_s": 8.291667,
+          "action_des_ouvriers": "Au sol, un groupe entoure le mât. La caméra monte. Des traverses et des diagonales apparaissent par niveaux tandis que des ouvriers deviennent visibles en hauteur.",
+          "outils": [
+            {
+              "nom_precis": "Moyen de levage incertain",
+              "materiau_travaille": "Mât, montants, traverses et diagonales métalliques",
+              "outil_adapte_au_materiau": "incertain",
+              "taille_outil_par_rapport_a_l_ouvrier": "Chariot visible au sol, sans liaison avec les niveaux supérieurs."
+            }
+          ],
+          "materiaux_utilises": [
+            "Mât et treillis métalliques apparents"
+          ],
+          "mouvement_de_camera": "Vue d’ensemble puis mouvement ascendant le long de la tour.",
+          "echelle_et_profondeur_de_champ": "Le mât guide le regard. Le sol sort du cadre.",
+          "lumiere_et_decor": "Fond gris uni, reflets clairs sur les traverses.",
+          "nombre_d_ouvriers_visibles": "Environ 15 à 20 au sol au départ, puis une dizaine en hauteur",
+          "ouvriers_toujours_en_mouvement": "Non. Plusieurs silhouettes au pied restent face au mât. Une grande partie du mouvement vient de la caméra et de la structure.",
+          "diversite_de_l_equipe": "Tenues orange et casques blancs. Répartition des âges, genres et origines incertaine à cette échelle.",
+          "son": "Roulement grave et bruit de glissement sous la musique.",
+          "defauts_ou_incoherences": [
+            "Les montants s’allongent sans grue visible en prise.",
+            "Des ouvriers apparaissent sur des niveaux dont on ne voit ni accès ni plancher continu."
+          ]
+        },
+        {
+          "plan": 5,
+          "debut_s": 8.291667,
+          "fin_s": 10.041667,
+          "action_des_ouvriers": "Les équipes sont réparties sur plusieurs anneaux. Certaines lèvent un outil vers les barres. Des montants inclinés dépassent le dernier anneau et se rejoignent autour du mât. Un ouvrier apparaît près du sommet.",
+          "outils": [
+            {
+              "nom_precis": "Outils à main, type incertain",
+              "materiau_travaille": "Anneaux et montants inclinés en métal apparent",
+              "outil_adapte_au_materiau": "incertain",
+              "taille_outil_par_rapport_a_l_ouvrier": "Certains manches approchent la longueur du bras. Têtes trop petites pour les identifier."
+            }
+          ],
+          "materiaux_utilises": [
+            "Anneaux, mât et barres métalliques apparentes"
+          ],
+          "mouvement_de_camera": "Contre-plongée légère, recadrage ascendant vers la pointe.",
+          "echelle_et_profondeur_de_champ": "Anneaux de diamètre décroissant, sommet net, base hors cadre.",
+          "lumiere_et_decor": "Fond bleu-gris et métal sombre aux arêtes brillantes.",
+          "nombre_d_ouvriers_visibles": "Environ 15 à 20 au début, effectif variable avec le cadrage",
+          "ouvriers_toujours_en_mouvement": "Non. Certains bras bougent, plusieurs ouvriers au milieu des anneaux restent en position.",
+          "diversite_de_l_equipe": "Tenues orange et casques blancs. Répartition des âges, genres et origines incertaine à cette échelle.",
+          "son": "Nouvelle montée de bruit mécanique grave sur les cordes. Pas de signal final distinct.",
+          "defauts_ou_incoherences": [
+            "La tour à faces droites devient une série d’anneaux coniques à la coupe sans liaison visible.",
+            "Les ouvriers se tiennent parfois au-delà du bord apparent des anneaux.",
+            "Le dernier cadre montre une ossature partielle. Aucun retour au plan d’origine."
+          ]
+        }
+      ],
+      "etapes_de_reparation": {
+        "ordre_des_etapes": [
+          "Déploiement du document",
+          "Vue du chantier",
+          "Intervention sur le pied",
+          "Élévation d’une tour",
+          "Apparition des anneaux et fermeture du sommet"
+        ],
+        "ordre_realiste": "L’ordre général va de la préparation au sommet. La continuité manque entre le stock et le pied, puis entre la tour et les anneaux.",
+        "la_reparation_est_credible_pour_un_professionnel": "Construction peu crédible. La scène la plus détaillée confond l’apparence d’une découpe avec le résultat attendu d’un assemblage. La grue montrée juste avant aurait permis de rendre l’arrivée du montant compréhensible.",
+        "elements_ajoutes_pour_une_vraie_reparation": "Platine, fixations, profilés, diagonales et anneaux visibles. Leur liaison mécanique reste incertaine.",
+        "corrections_pour_prompts": [
+          "Montrer dès le départ la silhouette du sapin et ses anneaux sur le dessin. Fixer le bord proche de la feuille. Deux ouvriers poussent les extrémités du même rouleau vers le fond. Le diamètre diminue et la largeur reste constante.",
+          "Faire descendre à la grue un montant de longueur fixe avec sa platine déjà solidaire. Garder les tiges filetées visibles à travers les trous de la platine. Un ouvrier engage un écrou hexagonal puis utilise une clé à cliquet avec douille adaptée. Montrer la rotation de l’écrou jusqu’au contact de la rondelle, sans étincelles.",
+          "Conserver le même mât d’un plan à l’autre. Montrer un anneau porté par les élingues, son appui sur les consoles puis le retrait des élingues. Terminer par la silhouette entière dans l’angle du dessin initial."
+        ]
+      },
+      "fin_de_video": {
+        "duree_de_la_revelation_s": 1.75,
+        "precision": "La structure conique apparaît à 8,292 s. À 9,333 s, les extrémités semblent déjà réunies. Il reste environ 0,71 s avec la pointe fermée.",
+        "l_objet_fonctionne": "La forme conique est visible. Base hors cadre, stabilité et achèvement du sapin incertains.",
+        "effet_satisfaisant": "La convergence des barres marque une fin visuelle. Le cadre ne permet pas de comparer le sapin entier à son dessin."
+      },
+      "texte_et_symboles_sur_l_objet": "La feuille présente des cadres et des caractères trop petits pour valider des cotes. Marquage illisible sur la machine jaune. Aucun texte superposé repéré.",
+      "points_forts": [
+        "Les équipes de part et d’autre du papier créent une attente.",
+        "Le gros plan rend les fixations visibles.",
+        "La diminution du diamètre des anneaux permet de reconnaître un cône."
+      ],
+      "points_faibles": [
+        "Près de quatre secondes de préparation sans montrer clairement ce qu’il faut construire.",
+        "L’outil denté finit sous les pieds d’un ouvrier.",
+        "Les éléments grandissent sur place sans manutention identifiable."
+      ],
+      "hypothese_de_performance": "La première promesse est de révéler le dessin. Le cadrage passe au chantier avant que le spectateur puisse reconnaître le sapin. Ce retard peut nuire à la compréhension. Sans courbe de rétention, son effet sur les vues reste incertain.",
+      "note_sur_10": {
+        "accroche": 4,
+        "realisme_des_outils": 3,
+        "credibilite_de_la_reparation": 2,
+        "mouvement_des_ouvriers": 5,
+        "fin_satisfaisante": 4,
+        "global": 3.6
+      },
+      "id_video": 7
+    },
+    {
+      "acces": "Piste sonore écoutée en entier. Images fixes horodatées toutes les 0,25 s et vues complémentaires autour des gestes et des coupes, jusqu’à la dernière image. Pas de lecture audiovisuelle continue synchronisée.",
+      "identite": {
+        "nom_de_la_video": "reel-011.mp4",
+        "objet": "Burger géant et chantier miniature",
+        "type": "Mise en scène de manutention et de construction, objectif précis incertain",
+        "performance_signalee": "Faible selon l’auteur",
+        "durée_totale_s": 15.041667,
+        "nombre_de_plans": 5
+      },
+      "chronometrage": "Détection des coupes sur les 361 images à 24 images/s. Débuts aux images 0, 56, 119, 191 et 271. Fins exclusives. Le changement lumineux à 10,458 s correspond aux étincelles dans le même cadrage. Les repères de gestes et les effectifs restent approximatifs.",
+      "tableau_outil_matiere_geste": [
+        {
+          "plan": 1,
+          "repères_s": "0–2,333",
+          "outil": "Rouleau de papier imprimé",
+          "matière": "Feuille sur table métallique",
+          "geste": "Un ouvrier accompagne le rouleau vers la droite et découvre le dessin",
+          "est-ce adapté ?": "oui",
+          "justification": "Le papier reste étalé derrière le rouleau. Les traits ne permettent pas de prévoir la tâche suivante.",
+          "échelle": "Rouleau presque aussi haut qu’un ouvrier. Assistance au déplacement incertaine."
+        },
+        {
+          "plan": 2,
+          "repères_s": "2,333–4,958",
+          "outil": "Mât équipé de projecteurs",
+          "matière": "Zone de manutention",
+          "geste": "Le mât se déploie et les lampes éclairent la scène",
+          "est-ce adapté ?": "oui",
+          "justification": "Le faisceau devient visible, sans effet identifiable sur le burger.",
+          "échelle": "Échelle plausible pour un éclairage de chantier."
+        },
+        {
+          "plan": 2,
+          "repères_s": "2,333–4,958",
+          "outil": "Grue sur chenilles",
+          "matière": "Charge incertaine",
+          "geste": "Déployer la flèche vers la palette, crochet à vide",
+          "est-ce adapté ?": "incertain",
+          "justification": "Aucune élingue ne relie le crochet à la charge.",
+          "échelle": "Gabarit plausible près du chariot, très petit par rapport au burger."
+        },
+        {
+          "plan": 2,
+          "repères_s": "2,333–4,958",
+          "outil": "Chariot élévateur",
+          "matière": "Palette chargée de petits éléments clairs, contenu incertain",
+          "geste": "Approcher les fourches de la palette par la droite",
+          "est-ce adapté ?": "oui",
+          "justification": "Le chariot convient à la palette. La prise et le transport ne sont pas suivis jusqu’au bout.",
+          "échelle": "Cabine et palette plausibles par rapport au passant."
+        },
+        {
+          "plan": 3,
+          "repères_s": "4,958–7,958",
+          "outil": "Câble vertical, crochet et plateau suspendu",
+          "matière": "Petite plateforme rectangulaire, matériau incertain",
+          "geste": "Maintenir le plateau au-dessus du stock pendant que les ouvriers font des signes",
+          "est-ce adapté ?": "incertain",
+          "justification": "Le câble central se prolonge visuellement sous le burger. La grue de droite a son propre crochet libre. Aucun point de levage du burger identifiable.",
+          "échelle": "Le plateau est proportionné à une petite charge, sa fonction pour le burger reste incertaine."
+        },
+        {
+          "plan": 3,
+          "repères_s": "Vers 5,5–7,958",
+          "outil": "Moyen de levage du burger incertain",
+          "matière": "Burger entier déjà assemblé",
+          "geste": "Le burger descend depuis le haut du cadre, sans appui visible à la coupe",
+          "est-ce adapté ?": "incertain",
+          "justification": "L’équipe guide une descente, mais aucun support ne vient se poser sur la table à l’image.",
+          "échelle": "Le burger dépasse largement les engins montrés."
+        },
+        {
+          "plan": 4,
+          "repères_s": "7,958–11,292",
+          "outil": "Échafaudages métalliques à plateformes",
+          "matière": "Flanc du burger et bord du steak",
+          "geste": "Un ouvrier grimpe à gauche. Deux autres arrivent au sol devant la structure.",
+          "est-ce adapté ?": "oui",
+          "justification": "Les plateformes donnent accès aux étages du burger miniature. Celle où apparaissent les étincelles reste sans opérateur visible.",
+          "échelle": "Barreaux et hauteur des niveaux globalement compatibles avec les ouvriers."
+        },
+        {
+          "plan": 4,
+          "repères_s": "9,625–11,292",
+          "outil": "Lien souple torsadé, câble ou corde incertain",
+          "matière": "Rebord de la plateforme devant le steak",
+          "geste": "L’ouvrier de droite tient le lien depuis le sol. Le lien passe sur la plateforme. Son extrémité est difficile à suivre.",
+          "est-ce adapté ?": "incertain",
+          "justification": "Aucune fiche, prise ou connexion à un appareil identifiable. Le lien ne permet pas à lui seul de reconnaître une rallonge.",
+          "échelle": "Diamètre visible dans une main. Longueur totale incertaine."
+        },
+        {
+          "plan": 4,
+          "repères_s": "9,958–10,667",
+          "outil": "Source des étincelles incertaine, effet de soudage apparent",
+          "matière": "Métal de la plateforme ou steak derrière, cible incertaine",
+          "geste": "Des gerbes jaillissent vers la gauche. Les deux ouvriers restent en bas, bras levés.",
+          "est-ce adapté ?": "non",
+          "justification": "Souder de la viande n’a pas de fonction culinaire. Si le métal est la cible, aucun joint, outil en main ni résultat ne permet de lire une opération de soudage.",
+          "échelle": "Aucune torche identifiable à mesurer."
+        },
+        {
+          "plan": 5,
+          "repères_s": "11,292–15,042",
+          "outil": "Montant vertical et barreaux apparents",
+          "matière": "Flanc de pain, mie et croûte",
+          "geste": "Les ouvriers s’agrippent et prennent appui près de la croûte",
+          "est-ce adapté ?": "incertain",
+          "justification": "L’escalade est lisible. Aucun outil ne transforme le pain et la fixation des barreaux reste indistincte.",
+          "échelle": "Plusieurs appuis paraissent espacés de la hauteur du torse."
+        }
+      ],
+      "verification_des_remarques": {
+        "soudure_du_steak": "L’impression de soudure sur le steak est compréhensible. À 9,958 s, le premier flash observé se superpose au bord inférieur du steak, juste au-dessus de la plateforme. Les montants masquent une partie de la zone. La cible réelle reste incertaine.",
+        "rallonge": "À 9,625 s, un lien torsadé relie visuellement la main de l’ouvrier au bord de la plateforme. Rallonge électrique, verdict incertain. Aucune prise ni torche identifiable.",
+        "lisibilite_du_geste": "Critique confirmée. On voit la main tenir le lien et le collègue lever le bras. Le spectateur ne peut pas suivre un outil de la main au point de contact. Après les gerbes, une lueur bleue reste visible à 11,167 s sans changement identifiable du steak ou du métal."
+      },
+      "accroche_0_a_2_secondes": {
+        "ce_qu_on_voit": "Un rouleau traverse une ouverture sombre et découvre un dessin géométrique sur un établi. À l’arrière, les deux amas restent flous. Le burger complet devient identifiable au plan suivant à 2,333 s.",
+        "le_probleme_est_visible_des_la_1ere_image": "non",
+        "elements_qui_donnent_envie_de_rester": [
+          "L’ouverture encadre le mouvement du rouleau.",
+          "Les rangées de trous donnent une profondeur et une échelle au chantier."
+        ]
+      },
+      "plans": [
+        {
+          "plan": 1,
+          "debut_s": 0,
+          "fin_s": 2.333333,
+          "action_des_ouvriers": "Un ouvrier se déplace devant le rouleau. D’autres apparaissent dans l’axe de la table et à droite. La feuille se déploie de gauche à droite.",
+          "outils": [
+            {
+              "nom_precis": "Rouleau de papier imprimé",
+              "materiau_travaille": "Feuille sur table métallique",
+              "outil_adapte_au_materiau": "oui",
+              "taille_outil_par_rapport_a_l_ouvrier": "Rouleau presque aussi haut qu’un ouvrier. Assistance au déplacement incertaine."
+            }
+          ],
+          "materiaux_utilises": [
+            "Papier",
+            "Matière rosée incertaine"
+          ],
+          "mouvement_de_camera": "Vue rasante à travers une ouverture sombre en arche, caméra presque fixe.",
+          "echelle_et_profondeur_de_champ": "Premier plan sombre et flou, trous filetés en perspective, rouleau net.",
+          "lumiere_et_decor": "Table métallique perforée. Au fond, amas rosé à gauche et pièce de pain apparente à droite.",
+          "nombre_d_ouvriers_visibles": "Environ 3 au début",
+          "ouvriers_toujours_en_mouvement": "Le premier ouvrier avance puis sort du champ. Activité des autres incertaine.",
+          "diversite_de_l_equipe": "Tenues orange, casques blancs. Âges, genres et origines incertains à cette échelle.",
+          "son": "Bruissement de papier, petits chocs et frottements.",
+          "defauts_ou_incoherences": [
+            "L’arche masque les bords. Le dessin ne permet pas de reconnaître une tâche précise."
+          ]
+        },
+        {
+          "plan": 2,
+          "debut_s": 2.333333,
+          "fin_s": 4.958333,
+          "action_des_ouvriers": "Un mât monte près de la grue. La flèche se déplie. Un chariot arrive par la droite près de la palette. Un ouvrier traverse le premier plan.",
+          "outils": [
+            {
+              "nom_precis": "Mât équipé de projecteurs",
+              "materiau_travaille": "Zone de manutention",
+              "outil_adapte_au_materiau": "oui",
+              "taille_outil_par_rapport_a_l_ouvrier": "Échelle plausible pour un éclairage de chantier."
+            },
+            {
+              "nom_precis": "Grue sur chenilles",
+              "materiau_travaille": "Charge incertaine",
+              "outil_adapte_au_materiau": "incertain",
+              "taille_outil_par_rapport_a_l_ouvrier": "Gabarit plausible près du chariot, très petit par rapport au burger."
+            },
+            {
+              "nom_precis": "Chariot élévateur",
+              "materiau_travaille": "Palette chargée de petits éléments clairs, contenu incertain",
+              "outil_adapte_au_materiau": "oui",
+              "taille_outil_par_rapport_a_l_ouvrier": "Cabine et palette plausibles par rapport au passant."
+            }
+          ],
+          "materiaux_utilises": [
+            "Palette d’aspect bois",
+            "Petits éléments clairs non identifiés"
+          ],
+          "mouvement_de_camera": "Plan large au niveau du plateau, déplacement latéral.",
+          "echelle_et_profondeur_de_champ": "Engins nets devant un burger entier légèrement flou.",
+          "lumiere_et_decor": "Table grise réfléchissante, faisceau froid depuis la gauche.",
+          "nombre_d_ouvriers_visibles": "1 piéton identifiable, conducteurs incertains",
+          "ouvriers_toujours_en_mouvement": "Le piéton marche. Les mouvements les plus visibles viennent des machines.",
+          "diversite_de_l_equipe": "Tenues orange, casques blancs. Âges, genres et origines incertains à cette échelle.",
+          "son": "Choc sec, grincement mécanique, roulement et bips.",
+          "defauts_ou_incoherences": [
+            "Le burger est déjà monté. Aucune garniture manquante ni défaut clair.",
+            "Le contenu de la palette ne rejoint pas le burger à l’image."
+          ]
+        },
+        {
+          "plan": 3,
+          "debut_s": 4.958333,
+          "fin_s": 7.958333,
+          "action_des_ouvriers": "Autour du plateau suspendu, les ouvriers lèvent les bras. Un burger entier descend au-dessus du groupe. Le crochet de la grue de droite reste distinct du câble central.",
+          "outils": [
+            {
+              "nom_precis": "Câble vertical, crochet et plateau suspendu",
+              "materiau_travaille": "Petite plateforme rectangulaire, matériau incertain",
+              "outil_adapte_au_materiau": "incertain",
+              "taille_outil_par_rapport_a_l_ouvrier": "Le plateau est proportionné à une petite charge, sa fonction pour le burger reste incertaine."
+            },
+            {
+              "nom_precis": "Moyen de levage du burger incertain",
+              "materiau_travaille": "Burger entier déjà assemblé",
+              "outil_adapte_au_materiau": "incertain",
+              "taille_outil_par_rapport_a_l_ouvrier": "Le burger dépasse largement les engins montrés."
+            }
+          ],
+          "materiaux_utilises": [
+            "Pain au sésame",
+            "Galettes brunes",
+            "Garnitures verte, jaune et blanche de nature exacte incertaine"
+          ],
+          "mouvement_de_camera": "Vue frontale large, léger rapprochement apparent.",
+          "echelle_et_profondeur_de_champ": "Les ouvriers restent minuscules en bas. Le burger finit par occuper presque toute la largeur.",
+          "lumiere_et_decor": "Deux tours de projecteurs sur fond gris, reflets sur la table.",
+          "nombre_d_ouvriers_visibles": "Environ 8 à 10",
+          "ouvriers_toujours_en_mouvement": "Plusieurs lèvent les bras puis gardent leur position. Peu de déplacements à la fin.",
+          "diversite_de_l_equipe": "Tenues orange, casques blancs. Âges, genres et origines incertains à cette échelle.",
+          "son": "Bruit mécanique grave, frottements métalliques, son aigu en fin de descente.",
+          "defauts_ou_incoherences": [
+            "La continuité entre le burger du fond et celui qui descend est incertaine.",
+            "À 7,917 s, un vide subsiste sous le pain. La pose est élidée."
+          ]
+        },
+        {
+          "plan": 4,
+          "debut_s": 7.958333,
+          "fin_s": 11.291667,
+          "action_des_ouvriers": "À gauche, un ouvrier se tient sur la tour arrière. Deux ouvriers arrivent au sol et lèvent les bras. Celui de droite tient un lien. Des étincelles se projettent depuis la plateforme devant le steak, puis une lueur bleue persiste.",
+          "outils": [
+            {
+              "nom_precis": "Échafaudages métalliques à plateformes",
+              "materiau_travaille": "Flanc du burger et bord du steak",
+              "outil_adapte_au_materiau": "oui",
+              "taille_outil_par_rapport_a_l_ouvrier": "Barreaux et hauteur des niveaux globalement compatibles avec les ouvriers."
+            },
+            {
+              "nom_precis": "Lien souple torsadé, câble ou corde incertain",
+              "materiau_travaille": "Rebord de la plateforme devant le steak",
+              "outil_adapte_au_materiau": "incertain",
+              "taille_outil_par_rapport_a_l_ouvrier": "Diamètre visible dans une main. Longueur totale incertaine."
+            },
+            {
+              "nom_precis": "Source des étincelles incertaine, effet de soudage apparent",
+              "materiau_travaille": "Métal de la plateforme ou steak derrière, cible incertaine",
+              "outil_adapte_au_materiau": "non",
+              "taille_outil_par_rapport_a_l_ouvrier": "Aucune torche identifiable à mesurer."
+            }
+          ],
+          "materiaux_utilises": [
+            "Métal apparent",
+            "Steak apparent",
+            "Lien torsadé"
+          ],
+          "mouvement_de_camera": "Gros plan latéral assez stable, centré sur la plateforme.",
+          "echelle_et_profondeur_de_champ": "Les montants coupent la vue du point lumineux. Les mains sont visibles bien en dessous.",
+          "lumiere_et_decor": "Métal gris, pain brun, flash blanc et projections orange.",
+          "nombre_d_ouvriers_visibles": "3",
+          "ouvriers_toujours_en_mouvement": "Les deux au sol marchent puis restent bras levés. Celui de gauche en hauteur change peu de posture.",
+          "diversite_de_l_equipe": "Tenues orange, casques blancs. Âges, genres et origines incertains à cette échelle.",
+          "son": "Impacts sourds, souffle bref puis crépitement sec au moment des gerbes.",
+          "defauts_ou_incoherences": [
+            "Aucun ouvrier visible au point lumineux. Le geste et l’effet sont spatialement séparés.",
+            "Aucun cordon de soudure, aucune modification lisible de la viande ou de la plateforme."
+          ]
+        },
+        {
+          "plan": 5,
+          "debut_s": 11.291667,
+          "fin_s": 15.041667,
+          "action_des_ouvriers": "Deux à trois ouvriers à la fois montent le long d’une tige verticale. Les pieds prennent appui près du pain. La dernière image montre encore l’ascension.",
+          "outils": [
+            {
+              "nom_precis": "Montant vertical et barreaux apparents",
+              "materiau_travaille": "Flanc de pain, mie et croûte",
+              "outil_adapte_au_materiau": "incertain",
+              "taille_outil_par_rapport_a_l_ouvrier": "Plusieurs appuis paraissent espacés de la hauteur du torse."
+            }
+          ],
+          "materiaux_utilises": [
+            "Pain",
+            "Structure métallique apparente"
+          ],
+          "mouvement_de_camera": "Très gros plan vertical, suivi des grimpeurs le long de la paroi.",
+          "echelle_et_profondeur_de_champ": "Mie poreuse à gauche, croûte au centre, ouvriers et treillis à droite.",
+          "lumiere_et_decor": "Fond gris froid et flanc de pain chaud très détaillé.",
+          "nombre_d_ouvriers_visibles": "2 à 3 selon le cadrage",
+          "ouvriers_toujours_en_mouvement": "Les grimpeurs alternent les appuis. Le contact exact des mains et pieds reste parfois incertain.",
+          "diversite_de_l_equipe": "Tenues orange, casques blancs. Âges, genres et origines incertains à cette échelle.",
+          "son": "Une voix crie « Steady! » trois fois. Des claquements et petits chocs accompagnent la montée.",
+          "defauts_ou_incoherences": [
+            "Le passage de la paroi courbe à une face verticale de mie manque de repère commun.",
+            "La montée occupe les 3,75 dernières secondes sans montrer la destination ni le burger fini."
+          ]
+        }
+      ],
+      "etapes_de_reparation": {
+        "ordre_des_etapes": [
+          "Déploiement du dessin",
+          "Présentation des engins devant un burger déjà assemblé",
+          "Descente d’un burger entier",
+          "Intervention lumineuse au niveau du steak",
+          "Ascension du pain"
+        ],
+        "ordre_realiste": "Non pour un assemblage culinaire. Le burger apparaît complet avant les interventions. La pose et l’effet du travail des ouvriers restent invisibles.",
+        "la_reparation_est_credible_pour_un_professionnel": "Aucun défaut initial identifiable. Même dans la logique du chantier miniature, aucune charge ne passe clairement des fourches ou du crochet à sa place dans le burger.",
+        "elements_ajoutes_pour_une_vraie_reparation": "Aucun ingrédient ou élément de fixation ajouté de manière vérifiable.",
+        "correction_pour_prompt": [
+          "Montrer dès le départ un steak décalé sur le pain inférieur, avec une portion du pain à découvert.",
+          "Cadrer de profil deux ouvriers et leurs spatules alimentaires plates. Les lames passent sous le bord du steak. Les ouvriers poussent ensemble. Le steak glisse jusqu’au centre et les spatules ressortent.",
+          "Réutiliser la grue pour une seule tâche visible. Une plateforme alimentaire suspendue apporte le pain supérieur. Deux guides le font glisser au-dessus de la garniture. La plateforme vide repart.",
+          "Remplacer l’ascension finale par un retour à l’angle initial. Le pain supérieur se tasse légèrement, le fromage déborde et le burger reste centré."
+        ]
+      },
+      "fin_de_video": {
+        "duree_de_la_revelation_s": 0,
+        "duree_du_dernier_plan_s": 3.75,
+        "l_objet_fonctionne": "Aucun test fonctionnel pertinent. Le résultat attendu serait un assemblage terminé et visible. Le burger entier est montré avant les travaux puis disparaît du cadre.",
+        "effet_satisfaisant": "Les appels et les appuis rythment la montée. La vidéo se coupe avant l’arrivée des grimpeurs."
+      },
+      "texte_et_symboles_sur_l_objet": "Aucun logo ou texte lisible sur le burger. Les lignes et cercles du document ne permettent pas de vérifier un plan de montage.",
+      "points_forts": [
+        "Contraste d’échelle immédiatement lisible quand le burger descend.",
+        "Les projecteurs encadrent la charge et les gestes de guidage.",
+        "La mie et la croûte se distinguent particulièrement bien dans le dernier plan."
+      ],
+      "points_faibles": [
+        "Le produit paraît déjà fini à 2,333 s.",
+        "L’effet le plus spectaculaire est séparé des mains et ne laisse aucune trace de travail lisible.",
+        "Un quart du temps est consacré à une ascension sans arrivée."
+      ],
+      "hypothese_de_performance": "Le spectateur peut reconnaître le burger très tôt sans savoir ce que l’équipe doit accomplir. La fin ne résout pas cette question. L’impact sur les vues reste incertain sans données de rétention.",
+      "note_sur_10": {
+        "accroche": 4,
+        "realisme_des_outils": 3,
+        "credibilite_de_la_reparation": 2,
+        "mouvement_des_ouvriers": 6,
+        "fin_satisfaisante": 2,
+        "global": 3.4
+      },
+      "id_video": 8
+    }
+  ],
+  "comparaison_finale": {
+    "conclusion": "Dans nos quatre vidéos, la différence la plus nette est la première image. Les deux réussites montrent déjà ce qui doit changer. Le sapin et le burger ouvrent sur un document dont le dessin ne révèle pas le résultat attendu. Chez le concurrent, le geste décisif laisse souvent une trace visible ou audible.",
+    "methode": "Jugements éditoriaux sur huit vidéos. Les moyennes reprennent les notes individuelles publiées et les notes globales d’origine, sans nouvelle pondération. Les performances sont les catégories fournies par l’auteur. Aucun chiffre de vues, de rétention ou de conversion fourni. Les durées des trois premiers Reels sont distinguées des captures. La quatrième chronologie commence dans la capture, le Reel débute vers 2,35 s.",
+    "moyennes": {
+      "concurrent": {
+        "videos": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "moyennes_sur_10": {
+          "accroche": 9.0,
+          "realisme_des_outils": 7.5,
+          "credibilite_de_la_reparation": 5.375,
+          "mouvement_des_ouvriers": 8.25,
+          "fin_satisfaisante": 8.75,
+          "global": 7.625
+        }
+      },
+      "nos_reussites": {
+        "videos": [
+          5,
+          6
+        ],
+        "moyennes_sur_10": {
+          "accroche": 9.0,
+          "realisme_des_outils": 5.0,
+          "credibilite_de_la_reparation": 5.0,
+          "mouvement_des_ouvriers": 6.5,
+          "fin_satisfaisante": 5.5,
+          "global": 6.2
+        }
+      },
+      "nos_faibles": {
+        "videos": [
+          7,
+          8
+        ],
+        "moyennes_sur_10": {
+          "accroche": 4.0,
+          "realisme_des_outils": 3.0,
+          "credibilite_de_la_reparation": 2.0,
+          "mouvement_des_ouvriers": 5.5,
+          "fin_satisfaisante": 3.0,
+          "global": 3.5
+        }
+      }
+    },
+    "ce_que_le_concurrent_fait_mieux": [
+      "Il montre la matière rapportée avant le travail de finition. La pièce de guitare donne une raison au passage du rabot, même si sa composition en contreplaqué reste incertaine.",
+      "Sur la pelle, la limite entre métal sombre et zone traitée suit l’outil. Sur la chaise, le passage à la pièce réparée se fait à la coupe.",
+      "L’écouteur et le bloc d’alimentation restent visibles avant puis après l’allumage. La réaction des équipes arrive après le changement."
+    ],
+    "ce_que_nous_faisons_mieux": [
+      "La première seconde de la chaise rend l’urgence collective très lisible. Les trajectoires convergent vers une fissure unique.",
+      "Sur la bouilloire, la mousse continue de descendre après le déplacement du jet. Cette réaction physique est plus facile à suivre que les flashs du chargeur.",
+      "La tenue orange et le casque blanc assurent une identité visuelle commune aux quatre films."
+    ],
+    "differences_sur_les_criteres": [
+      {
+        "critere": "accroche",
+        "concurrent": "Dégât physique visible sur les objets, particulièrement l’écouteur.",
+        "nos_reussites": "Cassure centrale ou base encrassée dès la première image.",
+        "nos_faibles": "Feuilles pendant 1,92 et 2,33 s, objectif encore inconnu.",
+        "decision_prompt": "Ouvrir sur le défaut ou sur un emplacement vide reconnaissable."
+      },
+      {
+        "critere": "précision des outils",
+        "concurrent": "Rabot, disques et pistolet identifiables. La flamme et les étincelles restent parfois incohérentes.",
+        "nos_reussites": "Jet de mousse convaincant, perçage de chaise sans usage montré.",
+        "nos_faibles": "Bord denté au pied du mât, éclairs sans torche visible près du steak.",
+        "decision_prompt": "Nommer l’embout, la cible et la trace attendue."
+      },
+      {
+        "critere": "échelle outil/ouvrier",
+        "concurrent": "Les rabots, fers et brucelles sont parfois démesurés.",
+        "nos_reussites": "Marteau proche de la hauteur d’un ouvrier, brosse imposante.",
+        "nos_faibles": "Le bord denté porte un ouvrier. Taille de la torche du burger incertaine.",
+        "decision_prompt": "Garder le poignet et la poignée dans le même plan. Utiliser un palan pour les pièces lourdes."
+      },
+      {
+        "critere": "ordre des étapes",
+        "concurrent": "La pièce neuve entre dans le champ avant sa pose, surtout sur la guitare et l’écouteur. Des étapes restent élidées.",
+        "nos_reussites": "Le lavage suit une logique simple. Le joint de chaise se referme hors champ.",
+        "nos_faibles": "La tour change de géométrie. Le burger est déjà assemblé avant les travaux.",
+        "decision_prompt": "Suivre une seule pièce depuis son arrivée jusqu’au test."
+      },
+      {
+        "critere": "densité d'ouvriers",
+        "concurrent": "Environ 6 à 16 ouvriers sur plusieurs scènes collectives. Le geste reste central.",
+        "nos_reussites": "La chaise atteint environ 20 ouvriers dès l’ouverture. La bouilloire en montre environ 5 pendant le jet.",
+        "nos_faibles": "Le sapin atteint 15 à 20 personnes mais le point d’assemblage reste invisible. Le burger en montre 3 pendant les étincelles.",
+        "decision_prompt": "Choisir les effectifs selon les rôles. Garder une ligne de vue sur le contact."
+      },
+      {
+        "critere": "mouvement des ouvriers",
+        "concurrent": "Des groupes transportent, travaillent et réagissent au résultat.",
+        "nos_reussites": "Courses convergentes autour de la chaise. Le jet et la mousse continuent le mouvement sur la bouilloire.",
+        "nos_faibles": "Les bras levés du burger ne pilotent aucun outil identifiable. Le mouvement de caméra accompagne la croissance du sapin.",
+        "decision_prompt": "Attribuer à chaque groupe un verbe et une destination."
+      },
+      {
+        "critere": "mixité de l'équipe",
+        "concurrent": "Casques, distance et flou limitent le décompte fiable.",
+        "nos_reussites": "Même limite, silhouettes surtout identifiables par la tenue orange.",
+        "nos_faibles": "Même limite, aucune distribution démographique vérifiable.",
+        "decision_prompt": "Préciser la composition de chaque équipe dans le prompt et contrôler le rendu."
+      },
+      {
+        "critere": "fin et test de fonctionnement",
+        "concurrent": "Voyants cyan et vert, accord de guitare, pelle présentée entière. Les tests restent partiels.",
+        "nos_reussites": "Pied redressé et paroi brillante mais aucun retour complet au défaut initial.",
+        "nos_faibles": "Pointe seule et ascension inachevée.",
+        "decision_prompt": "Réserver 12 à 15 s à un résultat déclenché à l’image."
+      },
+      {
+        "critere": "son",
+        "concurrent": "Souffle de pulvérisation, déclic, accord et réactions ponctuent les changements.",
+        "nos_reussites": "Les pas de la chaise et les frottements de la bouilloire rendent les gestes faciles à suivre.",
+        "nos_faibles": "Cordes dominantes sur le sapin. Crépitements et appels sur le burger sans résultat identifiable.",
+        "decision_prompt": "Associer un bruit au contact puis laisser entendre le test."
+      }
+    ],
+    "pourquoi_nos_videos_de_construction_marchent_moins": "Hypothèse principale à tester sur le sapin et le burger. Le spectateur doit attendre pour comprendre le but puis deviner ce qui a été accompli. La chaise et le sapin ont la même note de réalisme des outils, 3/10, mais des accroches de 9 et 4. La précision technique seule explique mal cette différence. Deux cas ne permettent pas d’attribuer la performance au genre construction.",
+    "test_propose": "Monter deux ouvertures de 2 s du même sapin. A garde la feuille. B montre le mât avec un anneau manquant et l’anneau qui approche. Conserver le reste, le son et la durée. Comparer la part de spectateurs encore présents à 2 s puis le taux de complétion sur des audiences comparables.",
+    "plans_types_15_s_par_matiere": {
+      "bois": {
+        "exemple": "Traverse de chaise en bois massif, éclat manquant au bord, hors assemblage porteur.",
+        "plans": [
+          {
+            "debut_s": 0,
+            "fin_s": 2,
+            "outil": "Réglet",
+            "matiere": "Bois massif",
+            "geste": "Présenter le manque sous une lumière rasante",
+            "preuve_visible": "Jour visible sous le réglet"
+          },
+          {
+            "debut_s": 2,
+            "fin_s": 5,
+            "outil": "Ciseau à bois guidé au maillet",
+            "matiere": "Bords éclatés",
+            "geste": "Dresser les bords du logement en suivant le fil",
+            "preuve_visible": "Les éclats partent et la rive devient droite"
+          },
+          {
+            "debut_s": 5,
+            "fin_s": 8,
+            "outil": "Gabarit et petite scie à dos",
+            "matiere": "Pièce de même essence",
+            "geste": "Après prédécoupe, ajuster la longueur puis présenter à sec, fil parallèle",
+            "preuve_visible": "La pièce entre sans jour et dépasse légèrement en hauteur"
+          },
+          {
+            "debut_s": 8,
+            "fin_s": 10.5,
+            "outil": "Pinceau et serre-joint à cales",
+            "matiere": "Colle à bois et pièce ajustée",
+            "geste": "Encoller les faces en contact et serrer",
+            "preuve_visible": "Un fin bourrelet apparaît au joint"
+          },
+          {
+            "debut_s": 10.5,
+            "fin_s": 12,
+            "outil": "Rabot de paume",
+            "matiere": "Bois rapporté",
+            "geste": "Après ellipse de prise complète et retrait du serrage, araser dans le fil",
+            "preuve_visible": "Un copeau fin sort du rabot"
+          },
+          {
+            "debut_s": 12,
+            "fin_s": 15,
+            "outil": "Réglet et charge miniature",
+            "matiere": "Traverse et chaise",
+            "geste": "Reprendre l’angle initial puis poser un poids sur l’assise",
+            "preuve_visible": "Réglet à plat et chaise stable sous cette charge"
+          }
+        ]
+      },
+      "métal": {
+        "exemple": "Pelle en acier avec rouille superficielle, lame intacte sans perforation.",
+        "plans": [
+          {
+            "debut_s": 0,
+            "fin_s": 2,
+            "outil": "Lampe rasante",
+            "matiere": "Acier rouillé",
+            "geste": "Montrer une tache orange au bord de la lame",
+            "preuve_visible": "Tache bien délimitée"
+          },
+          {
+            "debut_s": 2,
+            "fin_s": 5,
+            "outil": "Brosse métallique manuelle",
+            "matiere": "Oxydes friables",
+            "geste": "Brosser dans un seul sens sur lame immobilisée",
+            "preuve_visible": "Écailles déposées sur la table"
+          },
+          {
+            "debut_s": 5,
+            "fin_s": 8,
+            "outil": "Cale abrasive puis chiffon dégraissant",
+            "matiere": "Acier mis à nu",
+            "geste": "Adoucir, dépoussiérer et dégraisser",
+            "preuve_visible": "Bande de métal propre et sèche"
+          },
+          {
+            "debut_s": 8,
+            "fin_s": 10.5,
+            "outil": "Masquage et pistolet à peinture",
+            "matiere": "Apprêt anticorrosion compatible acier",
+            "geste": "Protéger le manche puis pulvériser à distance constante",
+            "preuve_visible": "Fond uniforme, manche intact"
+          },
+          {
+            "debut_s": 10.5,
+            "fin_s": 12,
+            "outil": "Pistolet à godet",
+            "matiere": "Peinture de finition compatible",
+            "geste": "Après séchage de l’apprêt, déplacer le jet parallèlement à la lame",
+            "preuve_visible": "La couleur suit le passage du jet"
+          },
+          {
+            "debut_s": 12,
+            "fin_s": 15,
+            "outil": "Bac de terre",
+            "matiere": "Lame après durcissement complet",
+            "geste": "Après ellipse, retirer le masque puis faire pénétrer la lame dans la terre",
+            "preuve_visible": "La pelle soulève une motte"
+          }
+        ]
+      },
+      "plastique": {
+        "exemple": "Roulette de tiroir en nylon fissurée sur axe à vis épaulée. Remplacement de pièce.",
+        "plans": [
+          {
+            "debut_s": 0,
+            "fin_s": 2,
+            "outil": "Lampe et loupe",
+            "matiere": "Moyeu fendu",
+            "geste": "Déplacer le tiroir jusqu’au blocage",
+            "preuve_visible": "La roue oscille et la fente s’ouvre"
+          },
+          {
+            "debut_s": 2,
+            "fin_s": 5,
+            "outil": "Embout Torx adapté",
+            "matiere": "Vis épaulée en métal",
+            "geste": "Tiroir soutenu, dévisser dans l’axe",
+            "preuve_visible": "La vis et la rondelle sortent"
+          },
+          {
+            "debut_s": 5,
+            "fin_s": 8,
+            "outil": "Pince à mors lisses",
+            "matiere": "Galet en nylon",
+            "geste": "Retirer le galet et présenter la pièce neuve",
+            "preuve_visible": "Même diamètre, perçage aligné"
+          },
+          {
+            "debut_s": 8,
+            "fin_s": 10.5,
+            "outil": "Guide de centrage",
+            "matiere": "Nylon et axe métallique",
+            "geste": "Glisser le galet neuf sur l’épaulement et replacer la rondelle",
+            "preuve_visible": "Roue perpendiculaire à l’axe"
+          },
+          {
+            "debut_s": 10.5,
+            "fin_s": 12,
+            "outil": "Tournevis Torx",
+            "matiere": "Vis épaulée",
+            "geste": "Revisser en butée sur l’épaulement",
+            "preuve_visible": "Le galet tourne librement"
+          },
+          {
+            "debut_s": 12,
+            "fin_s": 15,
+            "outil": "Rail du tiroir",
+            "matiere": "Galet neuf",
+            "geste": "Ouvrir puis fermer le tiroir dans le cadrage initial",
+            "preuve_visible": "La roue passe sans saut au point de blocage"
+          }
+        ]
+      },
+      "électronique": {
+        "exemple": "Lampe de poche à piles amovibles, fil dessoudé sur une pastille intacte de la carte LED.",
+        "plans": [
+          {
+            "debut_s": 0,
+            "fin_s": 2,
+            "outil": "Loupe éclairante",
+            "matiere": "Fil rouge détaché",
+            "geste": "Montrer la lampe éteinte puis le logement ouvert",
+            "preuve_visible": "Extrémité libre face à la pastille"
+          },
+          {
+            "debut_s": 2,
+            "fin_s": 5,
+            "outil": "Pince isolante et support de carte",
+            "matiere": "Piles et carte hors tension",
+            "geste": "Éloigner les piles et immobiliser la carte",
+            "preuve_visible": "Logement vide et pastille visible"
+          },
+          {
+            "debut_s": 5,
+            "fin_s": 8,
+            "outil": "Brucelles et micro-applicateur",
+            "matiere": "Extrémité dénudée déjà étamée et flux électronique",
+            "geste": "Déposer le flux et positionner le fil sur sa pastille d’origine",
+            "preuve_visible": "Le conducteur touche le cuivre"
+          },
+          {
+            "debut_s": 8,
+            "fin_s": 10.5,
+            "outil": "Fer à panne fine et fil de brasure électronique",
+            "matiere": "Conducteur et pastille",
+            "geste": "Chauffer la jonction et apporter une petite quantité de brasure",
+            "preuve_visible": "Congé visible sans étincelles ni pont"
+          },
+          {
+            "debut_s": 10.5,
+            "fin_s": 12,
+            "outil": "Loupe et tournevis de précision",
+            "matiere": "Joint refroidi et capot",
+            "geste": "Après ellipse, inspecter, ranger le fil et refermer",
+            "preuve_visible": "Fil maintenu sans pincement"
+          },
+          {
+            "debut_s": 12,
+            "fin_s": 15,
+            "outil": "Piles et interrupteur",
+            "matiere": "Lampe remontée",
+            "geste": "Remettre les piles, fermer puis actionner le bouton",
+            "preuve_visible": "Faisceau stable projeté sur le mur, extinction puis rallumage"
+          }
+        ]
+      }
+    },
+    "conventions": "Les scénarios sont des propositions de mise en scène. Chaque modèle d’objet est choisi pour le mécanisme décrit. Les durées condensent les opérations par ellipses, y compris les temps de prise, séchage, préparation et chauffe. Les prompts anglais sont autonomes.",
+    "10_regles_a_appliquer_dans_nos_prompts": [
+      "Montrer le défaut en gros plan avant 1 s. Pour une construction, cadrer le vide que la pièce va remplir.",
+      "Reprendre la même orientation de l’objet et conserver un repère fixe près du défaut.",
+      "Limiter chaque plan à une action principale dont le résultat prépare le plan suivant.",
+      "Nommer la matière, l’outil, son embout, le sens du geste et la trace produite.",
+      "Dimensionner les outils portatifs par rapport à l’avant-bras. Prévoir un appareil de levage pour les grandes pièces.",
+      "Maintenir la main de l’ouvrier miniature, l’outil et la cible dans un axe lisible. Interdire les mains humaines grandeur nature.",
+      "Faire travailler deux équipes mixtes de 20 à 50 ans aux origines variées à chaque plan. Confier à chacune un rôle actif distinct.",
+      "Montrer l’apport de matière et le serrage avant la finition. Signaler les ellipses nécessaires et garder la géométrie stable.",
+      "Synchroniser le bruit avec le contact et préserver les commandes d’origine. Écarter les étincelles décoratives, les logos et les textes ajoutés.",
+      "Réserver les trois dernières secondes au test. Montrer le déclenchement, la réponse de l’objet puis la réaction de l’équipe."
+    ]
+  },
+  "fiches_prompt": [
+    {
+      "objet": "Coffee Maker",
+      "scenario_propose": "Cafetière filtre à verseuse en verre fissurée. Remplacement complet de la verseuse, sans collage.",
+      "plans": [
+        {
+          "plan": 1,
+          "debut_s": 0,
+          "fin_s": 2,
+          "outil": "Lampe rasante",
+          "matiere": "Verre froid et vide",
+          "geste": "Balayer la fissure sous le bec, machine débranchée",
+          "resultat_visible_ou_sonore": "Le trait accroche la lumière"
+        },
+        {
+          "plan": 2,
+          "debut_s": 2,
+          "fin_s": 5,
+          "outil": "Chariot à plateau réglable",
+          "matiere": "Base de la verseuse",
+          "geste": "Aligner le plateau avec la plaque froide et tirer la verseuse par la poignée à l’aide d’une sangle",
+          "resultat_visible_ou_sonore": "La verseuse sort entière"
+        },
+        {
+          "plan": 3,
+          "debut_s": 5,
+          "fin_s": 8,
+          "outil": "Chariot à berceau",
+          "matiere": "Verseuse neuve en verre avec couvercle",
+          "geste": "Évacuer la première à gauche et amener sa remplaçante par la droite",
+          "resultat_visible_ou_sonore": "Les deux contenants sont distincts"
+        },
+        {
+          "plan": 4,
+          "debut_s": 8,
+          "fin_s": 10.5,
+          "outil": "Sangle de traction et plateau",
+          "matiere": "Fond de verre et plaque",
+          "geste": "Faire glisser la verseuse neuve sous le panier",
+          "resultat_visible_ou_sonore": "Le couvercle soulève le clapet antigoutte"
+        },
+        {
+          "plan": 5,
+          "debut_s": 10.5,
+          "fin_s": 12,
+          "outil": "Commande existante",
+          "matiere": "Interrupteur à bascule",
+          "geste": "Après préparation hors champ, retirer les chariots et basculer la commande",
+          "resultat_visible_ou_sonore": "Le témoin s’allume"
+        },
+        {
+          "plan": 6,
+          "debut_s": 12,
+          "fin_s": 15,
+          "outil": "Verseuse et panier",
+          "matiere": "Café filtré",
+          "geste": "Après ellipse, montrer le filet à travers le verre",
+          "resultat_visible_ou_sonore": "Le niveau monte et la plaque reste sèche"
+        }
+      ],
+      "prompt_anglais": "Vertical 9:16, 15 seconds, six hard cuts, realistic macro footage. Full-size object on a gray workbench. In EVERY shot show two active mixed crews of 2 cm workers, women and men aged 20-50 with varied skin tones and backgrounds, orange coveralls, white hard hats. One crew performs the action while the other guides, steadies or clears equipment. Continuous purposeful movement. Hand tools fit their hands, hammers and drills one worker forearm long. Lift large parts with rigs. Keep object geometry, real controls and symbols consistent. No full-size human hands, text, logos, extra controls, morphing or stray sparks. Keep the contact point sharp. Sync close sound to each action.\nCoffee Maker. 0-2s Macro on an unplugged drip brewer. A moving inspection light catches a branching crack below the spout of the cold empty glass carafe. Keep the black handle on the right.\n2-5s Side view. Dock a padded lift cart flush with the cold plate. Pull a strap around the handle to slide the entire damaged pot onto the cart. Soft scrape.\n5-8s The cracked pot rolls left. A second cart enters from the right carrying an intact matching carafe with its fitted black lid. Briefly show both. Wheels rattle.\n8-10.5s Track the new pot sliding onto the plate. Its lid presses up the spring-loaded drip stop under the brew basket. Close click.\n10.5-12s Cut to the fully prepared, powered brewer with water and grounds already loaded. Carts clear. A crew pushes the existing rocker. Amber light, click.\n12-15s Time cut to brewing. Match the original angle. Dark coffee drips through the lid into the clear pot. Level rises, plate stays dry. Pull back as both crews point. Audible drips.",
+      "nombre_caracteres": 1670
+    },
+    {
+      "objet": "Desk Lamp",
+      "scenario_propose": "Lampe à bras articulé dont la tête retombe. Pivot à boulon traversant et écrou hexagonal desserré.",
+      "plans": [
+        {
+          "plan": 1,
+          "debut_s": 0,
+          "fin_s": 2,
+          "outil": "Équerre de contrôle",
+          "matiere": "Charnière métallique",
+          "geste": "Montrer la tête qui retombe devant le repère fixe",
+          "resultat_visible_ou_sonore": "Le jeu apparaît sous la rondelle"
+        },
+        {
+          "plan": 2,
+          "debut_s": 2,
+          "fin_s": 5,
+          "outil": "Support réglable rembourré",
+          "matiere": "Abat-jour",
+          "geste": "Relever la tête par-dessous",
+          "resultat_visible_ou_sonore": "La tête revient à l’horizontale"
+        },
+        {
+          "plan": 3,
+          "debut_s": 5,
+          "fin_s": 8,
+          "outil": "Clé plate",
+          "matiere": "Tête hexagonale du boulon",
+          "geste": "Engager la clé côté gauche pour maintenir le boulon",
+          "resultat_visible_ou_sonore": "La tête reste immobile"
+        },
+        {
+          "plan": 4,
+          "debut_s": 8,
+          "fin_s": 10.5,
+          "outil": "Clé à cliquet et douille six pans",
+          "matiere": "Écrou du pivot",
+          "geste": "Serrer à droite sans bloquer l’articulation",
+          "resultat_visible_ou_sonore": "La rondelle porte à plat"
+        },
+        {
+          "plan": 5,
+          "debut_s": 10.5,
+          "fin_s": 12,
+          "outil": "Support à vis",
+          "matiere": "Tête de lampe",
+          "geste": "Dégager les clés puis abaisser le support",
+          "resultat_visible_ou_sonore": "Un jour apparaît sous la tête qui tient seule"
+        },
+        {
+          "plan": 6,
+          "debut_s": 12,
+          "fin_s": 15,
+          "outil": "Interrupteur d’origine",
+          "matiere": "Bras articulé et lumière",
+          "geste": "Allumer puis incliner légèrement la tête et relâcher",
+          "resultat_visible_ou_sonore": "Le faisceau reste au point choisi"
+        }
+      ],
+      "prompt_anglais": "Vertical 9:16, 15 seconds, six hard cuts, realistic macro footage. Full-size object on a gray workbench. In EVERY shot show two active mixed crews of 2 cm workers, women and men aged 20-50 with varied skin tones and backgrounds, orange coveralls, white hard hats. One crew performs the action while the other guides, steadies or clears equipment. Continuous purposeful movement. Hand tools fit their hands, hammers and drills one worker forearm long. Lift large parts with rigs. Keep object geometry, real controls and symbols consistent. No full-size human hands, text, logos, extra controls, morphing or stray sparks. Keep the contact point sharp. Sync close sound to each action.\nDesk Lamp. 0-2s Macro on a switched-off articulated lamp. Its head droops past a fixed square. Rack focus to the gap behind the washer on the loose metal tilt pivot. Creak.\n2-5s Raise a padded screw jack under the shade until the head is level. A second crew guides the rim. Thread squeak.\n5-8s Close side angle. Seat a miniature open-end wrench on the left hex bolt head and hold it still. Guides align the washer opposite. Metallic tick.\n8-10.5s From the nut side, turn a six-point socket clockwise in short ratchet strokes while the opposite wrench holds. The washer seats flat. Distinct clicks.\n10.5-12s Remove both tools and lower the jack. Show daylight opening between the pad and the steady shade. Crews wheel the jack away.\n12-15s Click the original switch. Tilt the rim slightly with a guide line, then release it completely. The warm pool of light holds on a blank wood block. Both teams wave in the beam.",
+      "nombre_caracteres": 1599
+    },
+    {
+      "objet": "Game Controller",
+      "scenario_propose": "Manette générique à capuchons de stick magnétiques interchangeables. Bord gauche déchiré, mécanisme intact.",
+      "plans": [
+        {
+          "plan": 1,
+          "debut_s": 0,
+          "fin_s": 2,
+          "outil": "Loupe éclairante",
+          "matiere": "Caoutchouc déchiré",
+          "geste": "Éclairer la lèvre déchirée du stick gauche",
+          "resultat_visible_ou_sonore": "Le stick droit intact sert de référence"
+        },
+        {
+          "plan": 2,
+          "debut_s": 2,
+          "fin_s": 5,
+          "outil": "Mini-palan et sangle textile",
+          "matiere": "Capuchon magnétique",
+          "geste": "Passer la boucle sous la lèvre rigide et lever droit",
+          "resultat_visible_ou_sonore": "Le socle reste sur la manette"
+        },
+        {
+          "plan": 3,
+          "debut_s": 5,
+          "fin_s": 8,
+          "outil": "Pinceau antistatique",
+          "matiere": "Logement et support",
+          "geste": "Balayer vers l’extérieur les débris de gomme",
+          "resultat_visible_ou_sonore": "La portée est dégagée"
+        },
+        {
+          "plan": 4,
+          "debut_s": 8,
+          "fin_s": 10.5,
+          "outil": "Palan à boucle",
+          "matiere": "Capuchon neuf",
+          "geste": "Centrer la pièce identique au stick droit",
+          "resultat_visible_ou_sonore": "La base se trouve dans l’axe du support"
+        },
+        {
+          "plan": 5,
+          "debut_s": 10.5,
+          "fin_s": 12,
+          "outil": "Sangle souple",
+          "matiere": "Aimant et portée",
+          "geste": "Laisser le capuchon s’asseoir et retirer la boucle",
+          "resultat_visible_ou_sonore": "Les deux sticks ont la même hauteur"
+        },
+        {
+          "plan": 6,
+          "debut_s": 12,
+          "fin_s": 15,
+          "outil": "Ligne de traction",
+          "matiere": "Stick gauche",
+          "geste": "Incliner et relâcher deux fois",
+          "resultat_visible_ou_sonore": "Le capuchon reste fixé et revient au centre"
+        }
+      ],
+      "prompt_anglais": "Vertical 9:16, 15 seconds, six hard cuts, realistic macro footage. Full-size object on a gray workbench. In EVERY shot show two active mixed crews of 2 cm workers, women and men aged 20-50 with varied skin tones and backgrounds, orange coveralls, white hard hats. One crew performs the action while the other guides, steadies or clears equipment. Continuous purposeful movement. Hand tools fit their hands, hammers and drills one worker forearm long. Lift large parts with rigs. Keep object geometry, real controls and symbols consistent. No full-size human hands, text, logos, extra controls, morphing or stray sparks. Keep the contact point sharp. Sync close sound to each action.\nGame Controller. 0-2s Overhead macro. A magnifier reveals a torn rubber edge on the left magnetic thumbstick cap of a powered-off controller. Show the intact right stick for comparison. Keep the D-pad and four plain buttons fixed.\n2-5s Loop a soft sling beneath the rigid cap rim. A tiny hoist lifts the whole removable cap straight up with a quiet pop. The metal post stays in the socket.\n5-8s Side macro. Sweep loose rubber crumbs outward from the exposed seat with a small ESD brush into a catch tray. Show the bare post. Dry brushing sound.\n8-10.5s Guide a matching new black cap down on the sling. Frame its underside directly above the post. A second team controls two guide lines.\n10.5-12s Let the magnet seat the cap with a crisp snap. Slip the slack loop off. Low angle shows both caps at equal height.\n12-15s Return overhead. Pull the left stick sideways with a soft line, release it fully twice. Each time the stick springs to center with its cap firmly attached. Teams reel in the line. Two soft taps.",
+      "nombre_caracteres": 1696
+    },
+    {
+      "objet": "Toaster",
+      "scenario_propose": "Grille-pain à embout de levier amovible fendu. Seule la pièce externe est remplacée.",
+      "plans": [
+        {
+          "plan": 1,
+          "debut_s": 0,
+          "fin_s": 2,
+          "outil": "Lampe d’inspection",
+          "matiere": "Embout plastique fendu",
+          "geste": "Montrer la fente qui s’ouvre sous une faible traction",
+          "resultat_visible_ou_sonore": "L’embout glisse sur la languette"
+        },
+        {
+          "plan": 2,
+          "debut_s": 2,
+          "fin_s": 5,
+          "outil": "Pince à mors souples",
+          "matiere": "Embout cassé",
+          "geste": "Saisir le plastique et retirer dans l’axe vers l’extérieur",
+          "resultat_visible_ou_sonore": "La languette métallique reste droite"
+        },
+        {
+          "plan": 3,
+          "debut_s": 5,
+          "fin_s": 8,
+          "outil": "Pinceau nylon et plateau",
+          "matiere": "Languette extérieure",
+          "geste": "Balayer les fragments dans un bac",
+          "resultat_visible_ou_sonore": "Le profil de la languette est visible"
+        },
+        {
+          "plan": 4,
+          "debut_s": 8,
+          "fin_s": 10.5,
+          "outil": "Berceau réglable",
+          "matiere": "Embout neuf à emboîter",
+          "geste": "Aligner la fente arrière avec la languette",
+          "resultat_visible_ou_sonore": "Les deux profils correspondent"
+        },
+        {
+          "plan": 5,
+          "debut_s": 10.5,
+          "fin_s": 12,
+          "outil": "Poussoir à patin souple",
+          "matiere": "Embout plastique",
+          "geste": "Presser dans l’axe et retirer le patin",
+          "resultat_visible_ou_sonore": "L’embout reste emboîté"
+        },
+        {
+          "plan": 6,
+          "debut_s": 12,
+          "fin_s": 15,
+          "outil": "Levier et mécanisme existants",
+          "matiere": "Deux tranches de pain",
+          "geste": "Après ellipse, abaisser le levier puis montrer l’éjection en fin de cycle",
+          "resultat_visible_ou_sonore": "Le levier et les deux tartines remontent ensemble"
+        }
+      ],
+      "prompt_anglais": "Vertical 9:16, 15 seconds, six hard cuts, realistic macro footage. Full-size object on a gray workbench. In EVERY shot show two active mixed crews of 2 cm workers, women and men aged 20-50 with varied skin tones and backgrounds, orange coveralls, white hard hats. One crew performs the action while the other guides, steadies or clears equipment. Continuous purposeful movement. Hand tools fit their hands, hammers and drills one worker forearm long. Lift large parts with rigs. Keep object geometry, real controls and symbols consistent. No full-size human hands, text, logos, extra controls, morphing or stray sparks. Keep the contact point sharp. Sync close sound to each action.\nToaster. 0-2s Macro on a cold unplugged two-slot toaster. The cracked black plastic lever grip slips outward on its flat metal tab when gently tugged. Show the plug on the bench. Plastic rattle.\n2-5s Grip only the broken removable cap with padded pliers. Pull it horizontally toward camera. The flat metal lever remains in its vertical slot. Soft release.\n5-8s Brush the external tab clean with a short nylon brush. Catch the chips in a tray. Track the tray leaving and a matching new grip arriving. No tools enter bread slots.\n8-10.5s Profile close-up. A height-adjustable cradle aligns the rectangular recess in the new cap with the flat tab. Keep the metal stem motionless.\n10.5-12s Push the replacement straight onto the tab with a padded block until seated. Retract the block to reveal a flush fit. Small click.\n12-15s Cut to a ready powered toaster, two bread slices loaded. A small rig depresses the grip and clears. Time cut to cycle end. Two golden slices and the lever spring up together with a clunk. Both crews cheer below.",
+      "nombre_caracteres": 1718
+    }
+  ],
+  "questions_ou_incertitudes": [
+    {
+      "video": 1,
+      "incertitudes": [
+        "Âges, genres et origines incertains dans les trois plans. Les effectifs sont estimés.",
+        "Les notes sont des appréciations artistiques et techniques. Les causes des performances ne sont pas établies.",
+        "Comparaison et fiches réservées à la fin des huit analyses."
+      ]
+    },
+    {
+      "video": 2,
+      "incertitudes": [
+        "Nuance du métal, procédé de soudage, nature des tampons et composition du revêtement incertains.",
+        "Effectifs estimés. Âges, genres et origines non déterminables de manière fiable dans les trois plans.",
+        "Notes éditoriales, sans données de rétention."
+      ]
+    },
+    {
+      "video": 3,
+      "incertitudes": [
+        "Le chant du panneau ne révèle pas de plis distincts. Contreplaqué, essence, colle et produit de finition incertains.",
+        "Effectifs estimés. Âges, genres et origines non déterminables de manière fiable sur les quatre plans.",
+        "Notes éditoriales sans données de rétention."
+      ]
+    },
+    {
+      "video": 4,
+      "incertitudes": [
+        "Modèle et usage du bloc",
+        "Nature de la coque et deuxième scie",
+        "Composition du fil de brasage",
+        "Remplacement du composant et réparation du câble"
+      ]
+    },
+    {
+      "video": 5,
+      "incertitudes": [
+        "Type exact des deux outils motorisés et destination des perçages",
+        "Composition du liquide",
+        "Point de contact du marteau",
+        "Correspondance entre le joint cassé et le pied final"
+      ]
+    },
+    {
+      "video": 6,
+      "incertitudes": [
+        "Alliage de la cuve et nature des traces brunes et blanches",
+        "Fonction de l’appareil rouge et raccordement à la lance",
+        "Composition de la mousse et dureté des poils",
+        "État final de la zone initialement désignée"
+      ]
+    },
+    {
+      "video": 7,
+      "incertitudes": [
+        "Nature exacte de la machine jaune et mouvement de la lame",
+        "Géométrie des fixations et présence de filets",
+        "Correspondance entre le document et la structure",
+        "Méthode de fixation des anneaux"
+      ]
+    },
+    {
+      "video": 8,
+      "incertitudes": [
+        "Fonction du plateau suspendu sous le burger",
+        "Nature et raccordement du lien torsadé",
+        "Source des étincelles et cible exacte",
+        "Objectif de l’ascension finale"
+      ]
+    }
+  ]
+}

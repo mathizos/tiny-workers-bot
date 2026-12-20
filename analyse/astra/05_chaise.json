@@ -1,0 +1,287 @@
+{
+  "analyses": [
+    {
+      "acces": "Son écouté intégralement. Images fixes toutes les 0,25 s sur toute la vidéo et vues supplémentaires ciblées jusqu’à la dernière image. Pas de lecture audiovisuelle continue.",
+      "identite": {
+        "nom_de_la_video": "reel-006.mp4",
+        "objet": "Chaise en bois",
+        "type": "Réparation miniature",
+        "performance_signalee": "Bonne selon l’auteur",
+        "durée_totale_s": 10.041667,
+        "nombre_de_plans": 5
+      },
+      "chronometrage": "Coupes détectées sur le flux complet à 24 images/s. Première image de chaque plan, numérotation depuis zéro, 0, 48, 98, 151 et 200. Fin exclusive. Les fenêtres des gestes et les effectifs sont approximatifs.",
+      "tableau_outil_matiere_geste": [
+        {
+          "plan": 1,
+          "intervalle_s": "0–2",
+          "outil": "Aucun outil identifiable",
+          "matière": "Bois brun éclaté",
+          "geste": "Entourer les pièces et désigner la rupture",
+          "est-ce adapté ?": "oui",
+          "justification": "Repérage visuel lisible. Aucun contrôle de l’ajustement visible.",
+          "échelle": "Sans objet"
+        },
+        {
+          "plan": 2,
+          "intervalle_s": "2–4,083",
+          "outil": "Projecteur sur trépied et enrouleur de câble",
+          "matière": "Zone de travail",
+          "geste": "Le projecteur s’allume autour de 3,25 s",
+          "est-ce adapté ?": "oui",
+          "justification": "La lumière éclaire le chantier et reste visible derrière le pinceau.",
+          "échelle": "Plausible pour du matériel de chantier"
+        },
+        {
+          "plan": 2,
+          "intervalle_s": "2,5–4,083",
+          "outil": "Grue à chaînes et crochet",
+          "matière": "Charge incertaine",
+          "geste": "Descendre le crochet vers l’enrouleur",
+          "est-ce adapté ?": "incertain",
+          "justification": "La coupe intervient avant tout levage identifiable du bois.",
+          "échelle": "Plausible pour une grue miniature"
+        },
+        {
+          "plan": 3,
+          "intervalle_s": "4,083–6,292",
+          "outil": "Perceuse à renvoi d’angle probable, foret incertain",
+          "matière": "Face supérieure de la pièce longue, à gauche de la rupture",
+          "geste": "Maintenir la pointe verticale sur le bois",
+          "est-ce adapté ?": "incertain",
+          "justification": "Percer du bois est plausible. Aucun trou débouchant sur la cassure, aucune fixation et aucun tourillon ne donnent un rôle visible à ce perçage.",
+          "échelle": "Non, le corps de machine occupe presque tout le torse et la pointe descend jusqu’aux pieds."
+        },
+        {
+          "plan": 3,
+          "intervalle_s": "4,083–6,292",
+          "outil": "Outil motorisé à plateau rond et pointe axiale, type incertain",
+          "matière": "Bord éclaté de la jonction",
+          "geste": "Poser la pointe sur la rupture, plateau au-dessus du bois",
+          "est-ce adapté ?": "non",
+          "justification": "À 4,875 s, une gerbe d’étincelles part de la pointe. Aucun métal visible ne l’explique. Le plateau ne touche pas le bois pour le poncer.",
+          "échelle": "Non, le plateau est plus large que la tête casquée et la machine se tient à deux bras."
+        },
+        {
+          "plan": 4,
+          "intervalle_s": "6,292–8,333",
+          "outil": "Pinceau rond à virole dorée",
+          "matière": "Bois éclaté et surface voisine, liquide incertain",
+          "geste": "Balayer la cassure puis la face supérieure, qui devient brillante",
+          "est-ce adapté ?": "incertain",
+          "justification": "Un pinceau peut étaler de la colle ou une finition. Le reflet seul ne les distingue pas. Les éclats restent séparés.",
+          "échelle": "Incertain, aucun opérateur entier dans le même plan de netteté."
+        },
+        {
+          "plan": 5,
+          "intervalle_s": "8,333–10,042",
+          "outil": "Marteau à panne fendue de type arrache-clou",
+          "matière": "Pied en bois déjà dressé",
+          "geste": "Amener la tête vers le pied tenu par trois ouvriers, contact exact incertain",
+          "est-ce adapté ?": "non",
+          "justification": "Aucun clou ni cale visible. Pour emboîter une traverse, montrer un maillet frappant une cale au droit du joint.",
+          "échelle": "Non, vers 8,5 s le marteau dressé approche la hauteur d’un ouvrier voisin. La perspective empêche un rapport exact."
+        }
+      ],
+      "accroche_0_a_2_secondes": {
+        "ce_qu_on_voit": "Une pièce longue et une traverse forment un T irrégulier. Des fibres éclatées débordent du joint. Les premières silhouettes orange courent vers le bois dès la première seconde.",
+        "le_probleme_est_visible_des_la_1ere_image": "oui",
+        "elements_qui_donnent_envie_de_rester": [
+          "Les fibres claires se détachent du bois brun.",
+          "Les ouvriers convergent vers le défaut et donnent immédiatement l’échelle.",
+          "Les cris créent une impression d’urgence avant l’apparition des machines."
+        ]
+      },
+      "plans": [
+        {
+          "plan": 1,
+          "debut_s": 0,
+          "fin_s": 2,
+          "action_des_ouvriers": "Des ouvriers accourent des deux côtés. Ils forment un cercle autour de la jonction. À droite, un bras pointe vers la casse.",
+          "outils": [],
+          "materiaux_utilises": [
+            "Bois brun, essence incertaine"
+          ],
+          "mouvement_de_camera": "Plongée oblique assez large, cadrage stable.",
+          "echelle_et_profondeur_de_champ": "Jonction nette au centre, silhouettes du premier plan floues.",
+          "lumiere_et_decor": "Plateau gris percé, lumière diffuse, ombres courtes.",
+          "nombre_d_ouvriers_visibles": "Environ 20 à la fin",
+          "ouvriers_toujours_en_mouvement": "Courses puis arrêt de plusieurs ouvriers au bord supérieur gauche. Les bras continuent de bouger par endroits.",
+          "diversite_de_l_equipe": "Combinaisons orange, casques blancs. Âges, genres et origines difficiles à vérifier à cette échelle.",
+          "son": "Voix superposées et cris rapides, mots incertains.",
+          "defauts_ou_incoherences": [
+            "La chaise entière est difficile à identifier. Deux zones sont abîmées, au croisement et à l’extrémité de la traverse."
+          ]
+        },
+        {
+          "plan": 2,
+          "debut_s": 2,
+          "fin_s": 4.083333,
+          "action_des_ouvriers": "La caméra découvre le matériel. Les ouvriers entrent par le bas, l’un lève le bras vers le crochet. Le projecteur s’allume et la chaîne descend.",
+          "outils": [
+            {
+              "nom_precis": "Projecteur sur trépied et enrouleur de câble",
+              "materiau_travaille": "Zone de travail",
+              "outil_adapte_au_materiau": "oui",
+              "taille_outil_par_rapport_a_l_ouvrier": "Plausible pour du matériel de chantier"
+            },
+            {
+              "nom_precis": "Grue à chaînes et crochet",
+              "materiau_travaille": "Charge incertaine",
+              "outil_adapte_au_materiau": "incertain",
+              "taille_outil_par_rapport_a_l_ouvrier": "Plausible pour une grue miniature"
+            }
+          ],
+          "materiaux_utilises": [],
+          "mouvement_de_camera": "Recadrage latéral vers la droite, puis vue de la grue.",
+          "echelle_et_profondeur_de_champ": "Crochet et matériel nets, groupe au premier plan flou.",
+          "lumiere_et_decor": "Même table grise, reflet blanc bleuté sous le projecteur.",
+          "nombre_d_ouvriers_visibles": "Environ 7 à la fin",
+          "ouvriers_toujours_en_mouvement": "Entrée en mouvement puis plusieurs ouvriers restent face au crochet.",
+          "diversite_de_l_equipe": "Combinaisons orange, casques blancs. Âges, genres et origines difficiles à vérifier à cette échelle.",
+          "son": "Bruit de moteur montant, bref ronronnement aigu, choc et tintement.",
+          "defauts_ou_incoherences": [
+            "La grue ne déplace aucune pièce identifiable avant la coupe. Ce plan prend environ un cinquième du film."
+          ]
+        },
+        {
+          "plan": 3,
+          "debut_s": 4.083333,
+          "fin_s": 6.291667,
+          "action_des_ouvriers": "Deux opérateurs debout sur le bois travaillent simultanément. Celui de gauche vise une zone intacte, celui de droite la jonction. Au sol, des ouvriers se penchent sur la traverse et deux traversent le premier plan.",
+          "outils": [
+            {
+              "nom_precis": "Perceuse à renvoi d’angle probable, foret incertain",
+              "materiau_travaille": "Face supérieure de la pièce longue, à gauche de la rupture",
+              "outil_adapte_au_materiau": "incertain",
+              "taille_outil_par_rapport_a_l_ouvrier": "Non, le corps de machine occupe presque tout le torse et la pointe descend jusqu’aux pieds."
+            },
+            {
+              "nom_precis": "Outil motorisé à plateau rond et pointe axiale, type incertain",
+              "materiau_travaille": "Bord éclaté de la jonction",
+              "outil_adapte_au_materiau": "non",
+              "taille_outil_par_rapport_a_l_ouvrier": "Non, le plateau est plus large que la tête casquée et la machine se tient à deux bras."
+            }
+          ],
+          "materiaux_utilises": [
+            "Bois brun, essence incertaine"
+          ],
+          "mouvement_de_camera": "Coupe vers une vue rapprochée, presque au niveau du bois.",
+          "echelle_et_profondeur_de_champ": "Pointes et éclats nets, passants flous.",
+          "lumiere_et_decor": "Fond gris, bois brun, étincelles claires projetées vers la gauche.",
+          "nombre_d_ouvriers_visibles": "Environ 9 à 11",
+          "ouvriers_toujours_en_mouvement": "Déplacements en avant-plan. Le groupe de gauche et l’ouvrier derrière la pièce gardent presque la même posture.",
+          "diversite_de_l_equipe": "Combinaisons orange, casques blancs. Âges, genres et origines difficiles à vérifier à cette échelle.",
+          "son": "Attaque sonore forte, crissement mécanique et crépitement puis claquement.",
+          "defauts_ou_incoherences": [
+            "L’outil droit mélange un plateau et une pointe. Les étincelles évoquent le travail du métal.",
+            "Le montage ne montre aucun usage du trou de gauche."
+          ]
+        },
+        {
+          "plan": 4,
+          "debut_s": 6.291667,
+          "fin_s": 8.333333,
+          "action_des_ouvriers": "Le pinceau passe plusieurs fois sur les fibres éclatées puis se retire. Un ouvrier est partiellement visible à l’arrière droit. La prise de l’outil reste hors cadre.",
+          "outils": [
+            {
+              "nom_precis": "Pinceau rond à virole dorée",
+              "materiau_travaille": "Bois éclaté et surface voisine, liquide incertain",
+              "outil_adapte_au_materiau": "incertain",
+              "taille_outil_par_rapport_a_l_ouvrier": "Incertain, aucun opérateur entier dans le même plan de netteté."
+            }
+          ],
+          "materiaux_utilises": [
+            "Bois",
+            "Liquide brillant, composition incertaine"
+          ],
+          "mouvement_de_camera": "Très gros plan fixe sur la jonction.",
+          "echelle_et_profondeur_de_champ": "Profondeur de champ courte. Fibres et poils visibles, projecteur flou.",
+          "lumiere_et_decor": "Lumière blanche en arrière-plan, reflet humide sur le bois.",
+          "nombre_d_ouvriers_visibles": "1 partiellement visible",
+          "ouvriers_toujours_en_mouvement": "incertain, seul le pinceau bouge nettement.",
+          "diversite_de_l_equipe": "Combinaisons orange, casques blancs. Âges, genres et origines difficiles à vérifier à cette échelle.",
+          "son": "Trois frottements soufflés distincts, proches du rythme des passes.",
+          "defauts_ou_incoherences": [
+            "Au début, une tête de marteau semble superposée au manche du pinceau. Liaison incertaine.",
+            "La fissure reste béante après le passage. Aucun rapprochement des pièces visible."
+          ]
+        },
+        {
+          "plan": 5,
+          "debut_s": 8.333333,
+          "fin_s": 10.041667,
+          "action_des_ouvriers": "Trois ouvriers appuient les mains sur le pied. Un autre se baisse à droite. Le marteau arrive de gauche, descend puis se retire. Le groupe commence à se disperser.",
+          "outils": [
+            {
+              "nom_precis": "Marteau à panne fendue de type arrache-clou",
+              "materiau_travaille": "Pied en bois déjà dressé",
+              "outil_adapte_au_materiau": "non",
+              "taille_outil_par_rapport_a_l_ouvrier": "Non, vers 8,5 s le marteau dressé approche la hauteur d’un ouvrier voisin. La perspective empêche un rapport exact."
+            }
+          ],
+          "materiaux_utilises": [
+            "Bois brun, essence incertaine"
+          ],
+          "mouvement_de_camera": "Coupe directe sur le bas de la chaise debout, cadrage fixe.",
+          "echelle_et_profondeur_de_champ": "Pied et groupe central nets, premier plan flou, assise partiellement visible.",
+          "lumiere_et_decor": "Fond gris uniforme, bois sombre satiné.",
+          "nombre_d_ouvriers_visibles": "Environ 7 à 9, dont certains partiellement cadrés",
+          "ouvriers_toujours_en_mouvement": "Non, deux observateurs à droite bougent peu pendant la frappe. Le groupe central se déplace à la fin.",
+          "diversite_de_l_equipe": "Combinaisons orange, casques blancs. Âges, genres et origines difficiles à vérifier à cette échelle.",
+          "son": "Deux petits bruits métalliques puis deux impacts sourds rapprochés. Deux contacts distincts avec le bois restent incertains.",
+          "defauts_ou_incoherences": [
+            "Le pied est déjà en position avant les coups. La tête passe près des casques.",
+            "Pas de raccord identifiable entre la cassure initiale et le pied final."
+          ]
+        }
+      ],
+      "etapes_de_reparation": {
+        "ordre_des_etapes": [
+          "Repérage",
+          "Installation du matériel",
+          "Perçage apparent et étincelles",
+          "Application au pinceau",
+          "Chaise déjà debout et coups de marteau"
+        ],
+        "ordre_realiste": "Partiellement. Le passage du joint ouvert à la chaise debout saute la mise en position et le serrage.",
+        "la_reparation_est_credible_pour_un_professionnel": "Non. Le problème central est la perte de continuité du joint. On quitte des fibres encore écartées à 8,333 s et on retrouve un pied dressé sans pouvoir repérer la zone réparée.",
+        "elements_ajoutes_pour_une_vraie_reparation": "Seul un liquide brillant est perceptible. Colle incertaine. Aucun renfort, tourillon ou morceau de remplacement identifiable.",
+        "correction_pour_prompt": "Si les deux faces de rupture s’ajustent, conserver un éclat reconnaissable comme repère. Remplacer le perçage par un montage à blanc, montrer la colle sur les deux faces puis refermer le joint entre deux cales avec un serre-joint. Après une ellipse de séchage, reprendre le même angle pour montrer la jonction fermée. Si du bois manque, montrer d’abord une pièce de bois ajustée au manque."
+      },
+      "fin_de_video": {
+        "duree_de_la_revelation_s": 1.708333,
+        "l_objet_fonctionne": "Chaise partiellement visible debout. Stabilité sous charge incertaine.",
+        "effet_satisfaisant": "Les impacts donnent une ponctuation sonore. Le cadre reste serré sur le pied et empêche de vérifier la réparation."
+      },
+      "texte_et_symboles_sur_l_objet": "Aucune inscription lisible sur la chaise. Aucun texte incrusté ni logo repéré.",
+      "points_forts": [
+        "Le défaut est visible avant que les ouvriers l’entourent.",
+        "La course collective guide le regard vers la rupture.",
+        "Le gros plan du pinceau associe texture, reflet et frottements sonores."
+      ],
+      "points_faibles": [
+        "Le temps accordé à la grue dépasse celui de la révélation finale.",
+        "Le perçage reste sans suite visible et le marteau est surdimensionné.",
+        "Le passage décisif de la cassure ouverte au joint fermé manque."
+      ],
+      "lecture_de_la_performance": "La convergence des ouvriers et les cris peuvent retenir l’attention avant même que la chaise soit reconnue. Hypothèse à distinguer de la crédibilité technique. Aucune courbe de rétention fournie.",
+      "note_sur_10": {
+        "accroche": 9,
+        "realisme_des_outils": 3,
+        "credibilite_de_la_reparation": 3,
+        "mouvement_des_ouvriers": 7,
+        "fin_satisfaisante": 5,
+        "global": 5.4
+      }
+    }
+  ],
+  "comparaison_finale": null,
+  "fiches_prompt": null,
+  "questions_ou_incertitudes": [
+    "Type exact des deux outils motorisés et destination des perçages",
+    "Composition du liquide",
+    "Point de contact du marteau",
+    "Correspondance entre le joint cassé et le pied final"
+  ]
+}

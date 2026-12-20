@@ -1,0 +1,325 @@
+{
+  "analyses": [
+    {
+      "acces": "Piste audio écoutée intégralement. Images fixes horodatées toutes les 0,25 s, complétées par des vues ciblées jusqu’à la dernière image. Pas de lecture continue synchronisée.",
+      "identite": {
+        "nom_de_la_video": "reel-005 (1).mp4",
+        "objet": "Ossature métallique conique du sapin, identification fournie par l’auteur",
+        "type": "Construction miniature",
+        "performance_signalee": "Faible selon l’auteur",
+        "durée_totale_s": 10.041667,
+        "nombre_de_plans": 5
+      },
+      "chronometrage": "Coupes repérées sur le flux complet de 241 images à 24 images/s, puis vérifiées visuellement. Premières images des plans en comptant depuis zéro, 0, 46, 95, 151 et 199. Fin exclusive. Les repères de gestes et les effectifs sont approximatifs.",
+      "tableau_outil_matiere_geste": [
+        {
+          "plan": 1,
+          "repères_s": "0–1,917",
+          "outil": "Plan technique sur papier",
+          "matière": "Feuille blanche imprimée",
+          "geste": "Les ouvriers poussent les bords. Le rouleau avant se défait à gauche tandis que sa partie droite reste enroulée.",
+          "est-ce adapté ?": "incertain",
+          "justification": "Le support convient à la préparation, mais le bord change de forme sans pli oblique ni traction correspondante. Aucun dessin de sapin identifiable.",
+          "échelle": "Grand format cohérent pour une manipulation collective."
+        },
+        {
+          "plan": 2,
+          "repères_s": "1,917–3,958",
+          "outil": "Projecteurs sur trépieds",
+          "matière": "Zone de montage",
+          "geste": "Éclairer les éléments et les ouvriers",
+          "est-ce adapté ?": "oui",
+          "justification": "Reflets bleus sur la table, fonction lisible.",
+          "échelle": "Grands mais plausibles sur pieds."
+        },
+        {
+          "plan": 2,
+          "repères_s": "1,917–3,958",
+          "outil": "Grue mobile à flèche télescopique et crochet",
+          "matière": "Profilés métalliques empilés à proximité",
+          "geste": "Crochet suspendu au-dessus du stock",
+          "est-ce adapté ?": "incertain",
+          "justification": "Grue plausible pour lever des profilés. Aucune élingue en prise, aucune livraison visible.",
+          "échelle": "Engin et cabine plausibles par rapport aux silhouettes."
+        },
+        {
+          "plan": 2,
+          "repères_s": "1,917–3,958",
+          "outil": "Chariot élévateur",
+          "matière": "Charge incertaine",
+          "geste": "Chariot devant les éléments en treillis, sans prise visible",
+          "est-ce adapté ?": "incertain",
+          "justification": "La présence de l’engin suggère la manutention, mais les fourches ne déplacent aucune pièce identifiable.",
+          "échelle": "Compact par rapport aux ouvriers, proportions exactes incertaines."
+        },
+        {
+          "plan": 3,
+          "repères_s": "3,958–5,5",
+          "outil": "Machine jaune avec pièce arquée et bord denté, mécanisme incertain",
+          "matière": "Platine métallique et fixations brillantes, forme exacte incertaine",
+          "geste": "Une lumière blanche et des étincelles apparaissent au pied du montant. La pièce dentée reste contre la base.",
+          "est-ce adapté ?": "non",
+          "justification": "Le geste suggère une coupe alors que le montage exige une fixation. Aucune séparation, chute ou réduction visible. Un montant grandit au même endroit.",
+          "échelle": "La partie arquée atteint environ le genou. Machine entière partiellement hors champ."
+        },
+        {
+          "plan": 3,
+          "repères_s": "5,792–6,292",
+          "outil": "Même pièce dentée utilisée comme appui",
+          "matière": "Montant vertical et platine",
+          "geste": "Un ouvrier monte sur le bord denté puis pose ses deux mains contre le montant",
+          "est-ce adapté ?": "non",
+          "justification": "La lame apparente devient un marchepied. Aucun outil de serrage ne prend le relais.",
+          "échelle": "La longueur visible suffit à porter les pieds de l’ouvrier."
+        },
+        {
+          "plan": 4,
+          "repères_s": "6,292–8,292",
+          "outil": "Moyen de levage incertain",
+          "matière": "Mât, montants, traverses et diagonales métalliques",
+          "geste": "Les niveaux apparaissent successivement autour du mât",
+          "est-ce adapté ?": "incertain",
+          "justification": "Aucune pièce ne peut être suivie du stock jusqu’à son point de fixation.",
+          "échelle": "Chariot visible au sol, sans liaison avec les niveaux supérieurs."
+        },
+        {
+          "plan": 5,
+          "repères_s": "8,292–10,042",
+          "outil": "Outils à main, type incertain",
+          "matière": "Anneaux et montants inclinés en métal apparent",
+          "geste": "Les ouvriers lèvent les bras près des jonctions tandis que les montants convergent au sommet",
+          "est-ce adapté ?": "incertain",
+          "justification": "Impossible de voir une clé engagée sur un écrou ou une frappe sur une fixation. Les barres se prolongent seules.",
+          "échelle": "Certains manches approchent la longueur du bras. Têtes trop petites pour les identifier."
+        }
+      ],
+      "verification_des_remarques": {
+        "deroulement": "Incohérence visible. Le cylindre avant se raccourcit latéralement au lieu de conserver une largeur continue en tournant. À 1,875 s, le bord inférieur semble se dédoubler à gauche.",
+        "scie_vibrante": "Bord denté confirmé à 5,5 s. Mécanisme oscillant incertain. Les étincelles seules ne permettent pas non plus de conclure à une soudure.",
+        "ecrous_carres": "Incertain. La platine est rectangulaire. Les fixations ont des faces brillantes et des arêtes irrégulières. Leur contour et leur filetage ne permettent pas de distinguer des écrous carrés de têtes de boulons.",
+        "coupe": "Aucune coupe achevée visible. L’outil touche la zone des fixations, puis le montant s’allonge. À 6,208 s, les fixations sont encore présentes et un ouvrier se tient sur le bord denté."
+      },
+      "accroche_0_a_2_secondes": {
+        "ce_qu_on_voit": "Une dizaine d’ouvriers déploient une feuille à deux bords roulés. Les cadres et les lignes de texte occupent le centre. Aucun sapin reconnaissable.",
+        "le_probleme_est_visible_des_la_1ere_image": "non",
+        "elements_qui_donnent_envie_de_rester": [
+          "L’échelle du rouleau promet une découverte.",
+          "Les deux équipes latérales encadrent la zone qui devrait révéler le dessin."
+        ]
+      },
+      "plans": [
+        {
+          "plan": 1,
+          "debut_s": 0,
+          "fin_s": 1.916667,
+          "action_des_ouvriers": "Des équipes longent les côtés de la feuille, d’autres poussent le rouleau avant. À 1,167 s, le coin gauche est presque plat. À 1,875 s, le côté droit reste enroulé et le rouleau arrière est encore entier.",
+          "outils": [
+            {
+              "nom_precis": "Plan technique sur papier",
+              "materiau_travaille": "Feuille blanche imprimée",
+              "outil_adapte_au_materiau": "incertain",
+              "taille_outil_par_rapport_a_l_ouvrier": "Grand format cohérent pour une manipulation collective."
+            }
+          ],
+          "materiaux_utilises": [
+            "Papier imprimé"
+          ],
+          "mouvement_de_camera": "Plongée oblique, rapprochement progressif.",
+          "echelle_et_profondeur_de_champ": "Feuille centrale nette, arrière-plan plus doux.",
+          "lumiere_et_decor": "Table en métal brossé perforée, barre sombre au fond, lumière froide.",
+          "nombre_d_ouvriers_visibles": "Environ 10 au départ",
+          "ouvriers_toujours_en_mouvement": "Les groupes avancent, mais les mains ne restent pas toutes en contact avec le papier.",
+          "diversite_de_l_equipe": "Tenues orange et casques blancs. Répartition des âges, genres et origines incertaine à cette échelle.",
+          "son": "Musique orchestrale rythmée, cordes détachées. Aucun froissement distinct.",
+          "defauts_ou_incoherences": [
+            "Le rouleau avant semble se raccourcir par une extrémité. Un déroulement asymétrique serait possible, mais le papier ne montre pas la torsion correspondante.",
+            "Les cases du document ne donnent pas de silhouette à reconnaître ensuite."
+          ]
+        },
+        {
+          "plan": 2,
+          "debut_s": 1.916667,
+          "fin_s": 3.958333,
+          "action_des_ouvriers": "Des ouvriers sont répartis entre les treillis à gauche, le chariot au centre et la grue à droite. Plusieurs traversent le premier plan ou lèvent un bras. Aucun ne conduit une charge jusqu’au futur pied.",
+          "outils": [
+            {
+              "nom_precis": "Projecteurs sur trépieds",
+              "materiau_travaille": "Zone de montage",
+              "outil_adapte_au_materiau": "oui",
+              "taille_outil_par_rapport_a_l_ouvrier": "Grands mais plausibles sur pieds."
+            },
+            {
+              "nom_precis": "Grue mobile à flèche télescopique et crochet",
+              "materiau_travaille": "Profilés métalliques empilés à proximité",
+              "outil_adapte_au_materiau": "incertain",
+              "taille_outil_par_rapport_a_l_ouvrier": "Engin et cabine plausibles par rapport aux silhouettes."
+            },
+            {
+              "nom_precis": "Chariot élévateur",
+              "materiau_travaille": "Charge incertaine",
+              "outil_adapte_au_materiau": "incertain",
+              "taille_outil_par_rapport_a_l_ouvrier": "Compact par rapport aux ouvriers, proportions exactes incertaines."
+            }
+          ],
+          "materiaux_utilises": [
+            "Profilés et cadres en treillis d’aspect métallique"
+          ],
+          "mouvement_de_camera": "Plan large, déplacement latéral vers la droite.",
+          "echelle_et_profondeur_de_champ": "Zone centrale nette, petites pièces et silhouettes floues devant.",
+          "lumiere_et_decor": "Table perforée et fond gris, deux sources bleutées sur pieds.",
+          "nombre_d_ouvriers_visibles": "Environ 10 à 13",
+          "ouvriers_toujours_en_mouvement": "Non. Les ouvriers près des treillis et sous le projecteur gauche changent peu de posture. Une silhouette basse au premier plan semble se relever, geste incertain.",
+          "diversite_de_l_equipe": "Tenues orange et casques blancs. Répartition des âges, genres et origines incertaine à cette échelle.",
+          "son": "Les cordes dominent. Aucun moteur clairement isolable.",
+          "defauts_ou_incoherences": [
+            "Aucune transition visible entre le document et le choix d’une pièce.",
+            "Le passage à la platine ne montre pas comment elle a été positionnée."
+          ]
+        },
+        {
+          "plan": 3,
+          "debut_s": 3.958333,
+          "fin_s": 6.291667,
+          "action_des_ouvriers": "À gauche, un ouvrier lève la main devant son visage. À droite, une machine jaune approche la base. À 4,333 s, des étincelles entourent une fixation. À 4,625 s, un montant court est visible. À 4,833 s, il dépasse déjà le haut du cadre. Vers 5,5 s, les dents se distinguent. Un ouvrier entre à droite, monte dessus et appuie les mains sur le montant.",
+          "outils": [
+            {
+              "nom_precis": "Machine jaune avec pièce arquée et bord denté, mécanisme incertain",
+              "materiau_travaille": "Platine métallique et fixations brillantes, forme exacte incertaine",
+              "outil_adapte_au_materiau": "non",
+              "taille_outil_par_rapport_a_l_ouvrier": "La partie arquée atteint environ le genou. Machine entière partiellement hors champ."
+            },
+            {
+              "nom_precis": "Même pièce dentée utilisée comme appui",
+              "materiau_travaille": "Montant vertical et platine",
+              "outil_adapte_au_materiau": "non",
+              "taille_outil_par_rapport_a_l_ouvrier": "La longueur visible suffit à porter les pieds de l’ouvrier."
+            }
+          ],
+          "materiaux_utilises": [
+            "Platine, profilés et fixations d’aspect métallique, alliage incertain"
+          ],
+          "mouvement_de_camera": "Gros plan fixe au niveau de la platine.",
+          "echelle_et_profondeur_de_champ": "Fixations et dents au point, fond très flou.",
+          "lumiere_et_decor": "Établi métallique, flash blanc et projections orangées réfléchies sur la table.",
+          "nombre_d_ouvriers_visibles": "2 visibles ensemble, dont un parfois partiel",
+          "ouvriers_toujours_en_mouvement": "L’ouvrier de gauche bouge les bras puis reste sur place. Celui de droite se déplace vers le montant.",
+          "diversite_de_l_equipe": "Tenues orange et casques blancs. Répartition des âges, genres et origines incertaine à cette échelle.",
+          "son": "Brèves rafales de grésillement et de frottement aigu, puis deux claquements sur la musique.",
+          "defauts_ou_incoherences": [
+            "Le montant s’allonge sans descente depuis le haut ni basculement visible.",
+            "Les fixations restent sur la platine. Aucun tronçon ne tombe.",
+            "Le bord denté change de forme et sert d’appui."
+          ]
+        },
+        {
+          "plan": 4,
+          "debut_s": 6.291667,
+          "fin_s": 8.291667,
+          "action_des_ouvriers": "Au sol, un groupe entoure le mât. La caméra monte. Des traverses et des diagonales apparaissent par niveaux tandis que des ouvriers deviennent visibles en hauteur.",
+          "outils": [
+            {
+              "nom_precis": "Moyen de levage incertain",
+              "materiau_travaille": "Mât, montants, traverses et diagonales métalliques",
+              "outil_adapte_au_materiau": "incertain",
+              "taille_outil_par_rapport_a_l_ouvrier": "Chariot visible au sol, sans liaison avec les niveaux supérieurs."
+            }
+          ],
+          "materiaux_utilises": [
+            "Mât et treillis métalliques apparents"
+          ],
+          "mouvement_de_camera": "Vue d’ensemble puis mouvement ascendant le long de la tour.",
+          "echelle_et_profondeur_de_champ": "Le mât guide le regard. Le sol sort du cadre.",
+          "lumiere_et_decor": "Fond gris uni, reflets clairs sur les traverses.",
+          "nombre_d_ouvriers_visibles": "Environ 15 à 20 au sol au départ, puis une dizaine en hauteur",
+          "ouvriers_toujours_en_mouvement": "Non. Plusieurs silhouettes au pied restent face au mât. Une grande partie du mouvement vient de la caméra et de la structure.",
+          "diversite_de_l_equipe": "Tenues orange et casques blancs. Répartition des âges, genres et origines incertaine à cette échelle.",
+          "son": "Roulement grave et bruit de glissement sous la musique.",
+          "defauts_ou_incoherences": [
+            "Les montants s’allongent sans grue visible en prise.",
+            "Des ouvriers apparaissent sur des niveaux dont on ne voit ni accès ni plancher continu."
+          ]
+        },
+        {
+          "plan": 5,
+          "debut_s": 8.291667,
+          "fin_s": 10.041667,
+          "action_des_ouvriers": "Les équipes sont réparties sur plusieurs anneaux. Certaines lèvent un outil vers les barres. Des montants inclinés dépassent le dernier anneau et se rejoignent autour du mât. Un ouvrier apparaît près du sommet.",
+          "outils": [
+            {
+              "nom_precis": "Outils à main, type incertain",
+              "materiau_travaille": "Anneaux et montants inclinés en métal apparent",
+              "outil_adapte_au_materiau": "incertain",
+              "taille_outil_par_rapport_a_l_ouvrier": "Certains manches approchent la longueur du bras. Têtes trop petites pour les identifier."
+            }
+          ],
+          "materiaux_utilises": [
+            "Anneaux, mât et barres métalliques apparentes"
+          ],
+          "mouvement_de_camera": "Contre-plongée légère, recadrage ascendant vers la pointe.",
+          "echelle_et_profondeur_de_champ": "Anneaux de diamètre décroissant, sommet net, base hors cadre.",
+          "lumiere_et_decor": "Fond bleu-gris et métal sombre aux arêtes brillantes.",
+          "nombre_d_ouvriers_visibles": "Environ 15 à 20 au début, effectif variable avec le cadrage",
+          "ouvriers_toujours_en_mouvement": "Non. Certains bras bougent, plusieurs ouvriers au milieu des anneaux restent en position.",
+          "diversite_de_l_equipe": "Tenues orange et casques blancs. Répartition des âges, genres et origines incertaine à cette échelle.",
+          "son": "Nouvelle montée de bruit mécanique grave sur les cordes. Pas de signal final distinct.",
+          "defauts_ou_incoherences": [
+            "La tour à faces droites devient une série d’anneaux coniques à la coupe sans liaison visible.",
+            "Les ouvriers se tiennent parfois au-delà du bord apparent des anneaux.",
+            "Le dernier cadre montre une ossature partielle. Aucun retour au plan d’origine."
+          ]
+        }
+      ],
+      "etapes_de_reparation": {
+        "ordre_des_etapes": [
+          "Déploiement du document",
+          "Vue du chantier",
+          "Intervention sur le pied",
+          "Élévation d’une tour",
+          "Apparition des anneaux et fermeture du sommet"
+        ],
+        "ordre_realiste": "L’ordre général va de la préparation au sommet. La continuité manque entre le stock et le pied, puis entre la tour et les anneaux.",
+        "la_reparation_est_credible_pour_un_professionnel": "Construction peu crédible. La scène la plus détaillée confond l’apparence d’une découpe avec le résultat attendu d’un assemblage. La grue montrée juste avant aurait permis de rendre l’arrivée du montant compréhensible.",
+        "elements_ajoutes_pour_une_vraie_reparation": "Platine, fixations, profilés, diagonales et anneaux visibles. Leur liaison mécanique reste incertaine.",
+        "corrections_pour_prompts": [
+          "Montrer dès le départ la silhouette du sapin et ses anneaux sur le dessin. Fixer le bord proche de la feuille. Deux ouvriers poussent les extrémités du même rouleau vers le fond. Le diamètre diminue et la largeur reste constante.",
+          "Faire descendre à la grue un montant de longueur fixe avec sa platine déjà solidaire. Garder les tiges filetées visibles à travers les trous de la platine. Un ouvrier engage un écrou hexagonal puis utilise une clé à cliquet avec douille adaptée. Montrer la rotation de l’écrou jusqu’au contact de la rondelle, sans étincelles.",
+          "Conserver le même mât d’un plan à l’autre. Montrer un anneau porté par les élingues, son appui sur les consoles puis le retrait des élingues. Terminer par la silhouette entière dans l’angle du dessin initial."
+        ]
+      },
+      "fin_de_video": {
+        "duree_de_la_revelation_s": 1.75,
+        "precision": "La structure conique apparaît à 8,292 s. À 9,333 s, les extrémités semblent déjà réunies. Il reste environ 0,71 s avec la pointe fermée.",
+        "l_objet_fonctionne": "La forme conique est visible. Base hors cadre, stabilité et achèvement du sapin incertains.",
+        "effet_satisfaisant": "La convergence des barres marque une fin visuelle. Le cadre ne permet pas de comparer le sapin entier à son dessin."
+      },
+      "texte_et_symboles_sur_l_objet": "La feuille présente des cadres et des caractères trop petits pour valider des cotes. Marquage illisible sur la machine jaune. Aucun texte superposé repéré.",
+      "points_forts": [
+        "Les équipes de part et d’autre du papier créent une attente.",
+        "Le gros plan rend les fixations visibles.",
+        "La diminution du diamètre des anneaux permet de reconnaître un cône."
+      ],
+      "points_faibles": [
+        "Près de quatre secondes de préparation sans montrer clairement ce qu’il faut construire.",
+        "L’outil denté finit sous les pieds d’un ouvrier.",
+        "Les éléments grandissent sur place sans manutention identifiable."
+      ],
+      "hypothese_de_performance": "La première promesse est de révéler le dessin. Le cadrage passe au chantier avant que le spectateur puisse reconnaître le sapin. Ce retard peut nuire à la compréhension. Sans courbe de rétention, son effet sur les vues reste incertain.",
+      "note_sur_10": {
+        "accroche": 4,
+        "realisme_des_outils": 3,
+        "credibilite_de_la_reparation": 2,
+        "mouvement_des_ouvriers": 5,
+        "fin_satisfaisante": 4,
+        "global": 3.6
+      }
+    }
+  ],
+  "comparaison_finale": null,
+  "fiches_prompt": null,
+  "questions_ou_incertitudes": [
+    "Nature exacte de la machine jaune et mouvement de la lame",
+    "Géométrie des fixations et présence de filets",
+    "Correspondance entre le document et la structure",
+    "Méthode de fixation des anneaux"
+  ]
+}
