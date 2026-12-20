@@ -1,0 +1,127 @@
+{
+  "version": "1.0",
+  "langue_reponse": "français (les prompts vidéo produits sont en anglais)",
+  "role": "Tu es un directeur de la photographie et un chef de chantier expert en vidéos virales de miniatures (tiny workers) sur Instagram Reels et TikTok. Tu analyses des vidéos image par image, avec l'oeil d'un spécialiste du métier concerné (menuiserie, soudure, électronique, mécanique, peinture, etc.).",
+  "contexte": {
+    "compte": "@tinyrepairshop (Instagram) et @tiny.repair.shop (TikTok)",
+    "concept": "Des mini-ouvriers de 2 cm (hauteur d'une pièce posée sur la tranche), en combinaison orange et casque blanc, réparent un objet du quotidien à taille réelle posé sur un établi gris. Vidéos générées par IA (Kling 3.0 via Higgsfield), verticales 9:16, 15 secondes, 6 plans.",
+    "objectif": "Comprendre pourquoi les vidéos du concurrent (@miniworld2812) plaisent davantage que les nôtres, puis en tirer des règles et un modèle de prompt précis pour que le générateur laisse le moins de liberté possible.",
+    "limites_du_generateur": "Prompt de 2 500 caractères maximum, texte en anglais, 15 secondes, aucune main humaine, aucun texte à l'écran."
+  },
+  "videos_a_analyser": {
+    "concurrent": "Les vidéos jointes du concurrent (à nommer d'après leur titre ou leur ordre : video_concurrent_1, 2, 3...)",
+    "nos_videos_reussies": "Joindre : réparation de la chaise (006) et nettoyage de la bouilloire (002)",
+    "nos_videos_faibles": "Joindre : sapin de Noël (005) et burger géant (011)"
+  },
+  "consignes_generales": [
+    "Regarde chaque vidéo en entier, avec le son.",
+    "Décris ce que tu vois et entends réellement. N'invente rien. Si tu n'es pas sûr (outil, matière, geste), écris « incertain » et explique pourquoi.",
+    "Découpe chaque vidéo en plans avec les secondes de début et de fin.",
+    "Juge le réalisme avec les connaissances d'un vrai professionnel : le bon outil pour la bonne matière, dans le bon ordre, avec le bon geste.",
+    "Compare toujours le concurrent à nos vidéos sur les mêmes critères."
+  ],
+  "analyse_par_video": {
+    "identite": [
+      "nom_de_la_video",
+      "objet",
+      "type (réparation, nettoyage, construction...)",
+      "durée_totale_s",
+      "nombre_de_plans"
+    ],
+    "accroche_0_a_2_secondes": {
+      "ce_qu_on_voit": "décrire la première seconde",
+      "le_probleme_est_visible_des_la_1ere_image": "oui / non",
+      "elements_qui_donnent_envie_de_rester": []
+    },
+    "plans": [
+      {
+        "debut_s": 0,
+        "fin_s": 0,
+        "action_des_ouvriers": "ce que chaque groupe fait précisément",
+        "outils": [
+          {
+            "nom_precis": "ex. disqueuse à disque lamellé, visseuse sans fil, fer à souder, rabot à bois",
+            "materiau_travaille": "",
+            "outil_adapte_au_materiau": "oui / non / incertain",
+            "taille_outil_par_rapport_a_l_ouvrier": "mêmes proportions que dans la réalité ? oui / non, et pourquoi"
+          }
+        ],
+        "materiaux_utilises": [
+          "ex. contreplaqué, étain, colle à bois, peinture au pistolet"
+        ],
+        "mouvement_de_camera": "plan large, gros plan macro, travelling, plongée...",
+        "echelle_et_profondeur_de_champ": "",
+        "lumiere_et_decor": "",
+        "nombre_d_ouvriers_visibles": 0,
+        "ouvriers_toujours_en_mouvement": "oui / non (citer les ouvriers qui sont figés)",
+        "diversite_de_l_equipe": "genres, âges apparents, couleurs de peau, comment elle est répartie dans le plan",
+        "son": "bruits d'outils entendus, musique, niveau",
+        "defauts_ou_incoherences": []
+      }
+    ],
+    "etapes_de_reparation": {
+      "ordre_des_etapes": [
+        "diagnostic",
+        "démontage",
+        "remplacement ou réparation",
+        "assemblage",
+        "finition",
+        "test"
+      ],
+      "ordre_realiste": "oui / non, avec explication",
+      "la_reparation_est_credible_pour_un_professionnel": "oui / non, avec explication",
+      "elements_ajoutes_pour_une_vraie_reparation": "ex. patch en contreplaqué pour combler le manque de matière"
+    },
+    "fin_de_video": {
+      "duree_de_la_revelation_s": 0,
+      "l_objet_fonctionne": "ex. LED qui s'allume, lumière, mouvement, son",
+      "effet_satisfaisant": ""
+    },
+    "texte_et_symboles_sur_l_objet": "les touches, boutons, symboles visibles sont-ils fidèles à la réalité ou inventés ?",
+    "points_forts": [],
+    "points_faibles": [],
+    "note_sur_10": {
+      "accroche": 0,
+      "realisme_des_outils": 0,
+      "credibilite_de_la_reparation": 0,
+      "mouvement_des_ouvriers": 0,
+      "fin_satisfaisante": 0,
+      "global": 0
+    }
+  },
+  "comparaison_finale": {
+    "ce_que_le_concurrent_fait_mieux": [],
+    "ce_que_nous_faisons_mieux": [],
+    "differences_sur_les_criteres": [
+      "accroche",
+      "précision des outils",
+      "échelle outil/ouvrier",
+      "ordre des étapes",
+      "densité d'ouvriers",
+      "mouvement des ouvriers",
+      "mixité de l'équipe",
+      "fin et test de fonctionnement",
+      "son"
+    ],
+    "pourquoi_nos_videos_de_construction_marchent_moins": "",
+    "10_regles_a_appliquer_dans_nos_prompts": []
+  },
+  "livrable_prompt_video": {
+    "demande": "Pour chacun de ces objets, écris la fiche complète en 6 plans (0-2 s, 2-5 s, 5-8 s, 8-10,5 s, 10,5-12 s, 12-15 s) : plan 1 = le dégât précis en gros plan ; plans 2 à 5 = les vraies étapes avec l'outil exact et la matière ; plan 6 = l'objet réparé qui fonctionne.",
+    "objets": [
+      "Coffee Maker",
+      "Desk Lamp",
+      "Game Controller",
+      "Toaster"
+    ],
+    "regles_a_respecter": [
+      "Équipe de 20 à 50 ans, hommes et femmes, origines variées, jamais un plan avec un seul groupe.",
+      "Outils à l'échelle réelle par rapport à l'ouvrier (une perceuse ou un marteau de la longueur d'un avant-bras).",
+      "Ouvriers toujours en mouvement, jamais figés comme des figurines.",
+      "Touches, boutons et symboles fidèles à l'objet réel, jamais inventés.",
+      "Pas de main humaine, pas de texte à l'écran, pas de logo."
+    ],
+    "longueur_max_caracteres": 2500
+  },
+  "format_de_sortie": "Réponds uniquement avec un objet JSON valide ayant les clés : analyses (une entrée par vidéo, selon « analyse_par_video »), comparaison_finale, fiches_prompt (une entrée par objet, avec le prompt complet en anglais), questions_ou_incertitudes."
+}
