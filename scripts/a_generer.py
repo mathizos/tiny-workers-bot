@@ -9,27 +9,9 @@ ROOT = Path(__file__).resolve().parent.parent
 REELS = ROOT / "reels"
 COMBIEN = 7  # une semaine d'avance au rythme de 1 Reel/jour
 
-STYLE = ("Photorealistic tilt-shift macro video, vertical 9:16, shallow depth of field, soft cool workshop light. "
-         "Dozens of tiny realistic miniature workers in orange coveralls with reflective stripes and white hard hats, "
-         "on a grey brushed-metal workbench with screw holes, around a real everyday-size {obj}. "
-         "Quick cuts between shots, smooth slow camera moves.")
-SCALE = ("Strict scale in every shot: each worker is 2 cm tall, like a coin standing on edge; the {obj} is its real size "
-         "and towers over them. Workers and the {obj} never change size.")
-SOUND = {"cleaning": "pressure-washer spray, scrubbing, water", "build": "hammering, drilling, welding sparks",
-         "rescue": "sirens, winches, ropes creaking", "transformation": "sanding, spray painting, polishing",
-         "repair": "grinders, drills, hammer taps, sanding"}
-
-
 def prompt(folder, meta):
-    shots = [l.split(":", 1)[1].strip() for l in (folder / "prompt_video.txt").read_text(encoding="utf-8").splitlines()
-             if l.upper().startswith("SHOT") and ":" in l]
-    obj = meta["objet"].lower()
-    lines = [STYLE.format(obj=obj), SCALE.format(obj=obj), ""]
-    lines += [f"Shot {i}: {s}" for i, s in enumerate(shots, 1)]
-    lines += ["", f"Sound: continuous workshop ASMR, {SOUND.get(meta['mode'], SOUND['repair'])}, "
-                  "light upbeat background music.",
-              "No human hands, no fingers, no arms or tools entering the frame from outside: every tool is held only by the tiny workers. No full-size people, no giant workers, no text, no logos, no watermark."]
-    return "\n".join(lines)
+    """Le prompt complet (fiche de l'objet) est dans prompt_video.txt : on le donne tel quel, sans rien ajouter."""
+    return (folder / "prompt_video.txt").read_text(encoding="utf-8").strip()
 
 
 def main():

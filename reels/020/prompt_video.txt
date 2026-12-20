@@ -1,13 +1,13 @@
-SUBJECT: Jack-o'-Lantern — mode: build
-STYLE: Photorealistic tilt-shift macro, shallow depth of field, soft cool workshop light. Dozens of tiny realistic miniature workers wearing ORANGE coveralls with reflective stripes and WHITE hard hats, on a grey brushed-metal workbench with screw holes. Vertical 9:16, 1080x1920, quick cuts between shots, smooth slow camera moves.
-SCALE RULES (strict, every shot): each worker is a 2 cm miniature, about the height of a coin standing on edge. The jack-o'-lantern is its real everyday size, so it towers over the workers. Workers, tools and vehicles stay the same tiny size in every shot; the jack-o'-lantern never changes size.
+Photorealistic tilt-shift macro video, vertical 9:16, 15 s in 6 quick-cut shots, slow smooth camera, shallow depth of field, soft cool light, grey brushed-metal workbench. The real-size desk lamp towers over tiny 2 cm workers (coin-on-edge height); sizes never change.
+CREW: diverse mixed crew, half women, half men, varied ages, builds and skin tones (light, olive, brown, dark), varied hair. All in ORANGE coveralls with reflective stripes and WHITE hard hats. Each worker holds a real tool scaled to 2 cm (a drill about 1 cm long). Nobody stands frozen: constant natural movement (walking, bending, gesturing, checking work); idle workers pace or carry things.
+Follow the shot list literally; add nothing else.
 
-SHOT 1: Wide establishing shot: raw materials piled on a grey metal workbench, tiny workers unroll a blueprint of a jack-o'-lantern.
-SHOT 2: Jobsite setup: yellow mini crane, forklifts carrying materials, scaffolding, work lights on tripods.
-SHOT 3: The structure rises: the crane lifts big pieces into place, workers guide them with ropes.
-SHOT 4: Welding sparks, workers bolting the upper sections from the scaffolding.
-SHOT 5: Finishing: workers paint and decorate, scaffolding comes down.
-SHOT 6: Final reveal: the finished jack-o'-lantern, workers celebrating at its base, camera slowly pulling back.
+[0-2s] Macro close-up: the head of a black articulated desk lamp drooping down, the bulb blackened and burnt, one arm spring snapped and dangling, frayed wire visible. A worker hurries in, pointing up.
+[2-5s] Crew sets up: a ladder against the lamp arm, a worker loosens the pivot bolt with an open-end wrench while two others hold the drooping head up with a pole.
+[5-8s] Two workers hook a new steel spring onto the arm pins with needle-nose pliers, pulling it with a lever bar; the arm rises and holds.
+[8-10.5s] A worker strips the frayed wire with mini wire strippers, twists the copper ends together and slides on heat-shrink tubing; another shrinks it with a heat gun.
+[10.5-12s] A worker at the top of the ladder unscrews the burnt bulb and screws in a new clean bulb; another wipes the lampshade with a cloth.
+[12-15s] the lamp stands upright and steady. A worker flips the switch, the bulb glows warm gold and lights the whole workbench with long shadows of the workers; they cheer, camera pulls back.
 
-AUDIO: continuous workshop ASMR — grinders, drills, hammer taps, sanding, light upbeat background track, medium volume (~-20 dB). Original sound, no copyrighted music.
-NEGATIVE: no human hands, no fingers, no arms or tools entering the frame from outside, every tool is held only by the tiny workers, no full-size people, no giant workers, no object shrinking or growing, no text overlays, no logos, no watermark, no weapons, no gore, no deformed figures.
+SOUND: workshop ASMR, wrench clicks, spring twang, soft electrical hum, switch click, a warm bulb buzz at the end; quiet upbeat music, no copyrighted music.
+NEGATIVE: no human hands or fingers, nothing entering from outside the frame, no full-size people, no giant workers, no size changes, no text, letters or symbols on objects (blank keys, buttons, screens), no logos, watermark, weapons, gore, deformed or frozen figurine poses.

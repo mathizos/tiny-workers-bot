@@ -1,13 +1,13 @@
-SUBJECT: Tennis Ball — mode: rescue
-STYLE: Photorealistic tilt-shift macro, shallow depth of field, soft cool workshop light. Dozens of tiny realistic miniature workers wearing ORANGE coveralls with reflective stripes and WHITE hard hats, on a grey brushed-metal workbench with screw holes. Vertical 9:16, 1080x1920, quick cuts between shots, smooth slow camera moves.
-SCALE RULES (strict, every shot): each worker is a 2 cm miniature, about the height of a coin standing on edge. The tennis ball is its real everyday size, so it towers over the workers. Workers, tools and vehicles stay the same tiny size in every shot; the tennis ball never changes size.
+Photorealistic tilt-shift macro video, vertical 9:16, 15 s in 6 quick-cut shots, slow smooth camera, shallow depth of field, soft cool light, grey brushed-metal workbench. The real-size cast iron pan towers over tiny 2 cm workers (coin-on-edge height); sizes never change.
+CREW: diverse mixed crew, half women, half men, varied ages, builds and skin tones (light, olive, brown, dark), varied hair. All in ORANGE coveralls with reflective stripes and WHITE hard hats. Each worker holds a real tool scaled to 2 cm (a drill about 1 cm long). Nobody stands frozen: constant natural movement (walking, bending, gesturing, checking work); idle workers pace or carry things.
+Follow the shot list literally; add nothing else.
 
-SHOT 1: Wide establishing shot: the stuck, tangled tennis ball on a grey metal workbench in a hopeless situation. Tiny workers rush in with flashing lights.
-SHOT 2: Rescue setup: mini crane, tow truck, ropes, flashing amber lights, work lights on tripods.
-SHOT 3: Teams pull ropes together in rhythm, the crane strains.
-SHOT 4: The tennis ball starts to come free, workers cheer and keep pulling.
-SHOT 5: Workers check the tennis ball carefully and fix the last small damage.
-SHOT 6: Final reveal: the tennis ball free and working, workers cheering at its base, camera slowly pulling back.
+[0-2s] Macro close-up: a cast iron pan covered in orange rust and burnt black food crust. A worker climbs in at the edge and scrapes a clean streak with a scraper to show the damage.
+[2-5s] Crew sets up around the pan: a worker with an angle grinder fitted with a wire cup brush strips the rust in a shower of sparks and orange dust while others hold safety screens.
+[5-8s] Workers scrub the bare grey metal with steel-wool pads while a bucket of soapy water is poured over it; a mini pressure washer rinses it clean.
+[8-10.5s] Two workers dry the pan with cloths and a heat gun until the iron is dull grey and bone dry.
+[10.5-12s] Workers spread a thin layer of cooking oil over the pan with brushes and wipe off the excess with cloths, the surface turning darker and shinier.
+[12-15s] pan deep black with a satin shine, no rust left. A worker lets a few water drops fall, they bead and sizzle, wisps of steam rise; workers cheer, camera pulls back.
 
-AUDIO: continuous workshop ASMR — grinders, drills, hammer taps, sanding, light upbeat background track, medium volume (~-20 dB). Original sound, no copyrighted music.
-NEGATIVE: no human hands, no fingers, no arms or tools entering the frame from outside, every tool is held only by the tiny workers, no full-size people, no giant workers, no object shrinking or growing, no text overlays, no logos, no watermark, no weapons, no gore, no deformed figures.
+SOUND: workshop ASMR, scraper rasp, angle grinder with wire brush, water splashing, heat gun hum, oil brushing, a final sizzle; quiet upbeat music, no copyrighted music.
+NEGATIVE: no human hands or fingers, nothing entering from outside the frame, no full-size people, no giant workers, no size changes, no text, letters or symbols on objects (blank keys, buttons, screens), no logos, watermark, weapons, gore, deformed or frozen figurine poses.

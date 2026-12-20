@@ -1,14 +1,14 @@
 {
   "numero": "024",
   "ordre": 24,
-  "objet": "Cassette Tape",
-  "categorie": "retro",
-  "mode": "rescue",
-  "legende": "📼 STUCK CASSETTE TAPE… TINY WORKERS SAVE THE DAY! 🚨\n#TinyWorkers #StuckCassetteTape #CassetteTapeRescue #MiniatureRepair #TinyRepairShop",
+  "objet": "Game Controller",
+  "categorie": "tech",
+  "mode": "repair",
+  "legende": "🎮 BROKEN GAME CONTROLLER… TINY WORKERS TO THE RESCUE! 🔧\n#TinyWorkers #BrokenGameController #GameControllerRepair #MiniatureRepair #TinyRepairShop",
   "hashtags": [
     "TinyWorkers",
-    "StuckCassetteTape",
-    "CassetteTapeRescue",
+    "BrokenGameController",
+    "GameControllerRepair",
     "MiniatureRepair",
     "TinyRepairShop"
   ],

@@ -45,78 +45,81 @@ def build_caption(idea, mode_cfg, cfg, rng):
     return title, title + "\n" + " ".join("#" + t for t in tags), tags
 
 
-# 15 s = une seule vidéo Kling 3.0 (max 15 s), 6 plans.
-SCENE_BEATS = {
-    "repair": [
-        'Wide establishing shot: the broken {obj} lies on a grey metal workbench, damage clearly visible (cracks, chips, loose parts). A crowd of tiny workers walks in and surrounds it, pointing up at the damage.',
-        'Tiny workers set up a jobsite around it: yellow mini crane, scaffolding against the {obj}, portable work lights on tripods, cable reels.',
-        'Demolition close-up: tiny workers with mini angle grinders (each grinder smaller than the worker holding it) throwing sparks, others clearing broken fragments with wheelbarrows.',
-        'The mini crane lifts a matching replacement part into place with chains.',
-        'Finishing: a tiny ride-on polishing machine driven by a worker glides over the repaired area, other workers wipe it, the surface becomes smooth and seamless.',
-        'Final reveal (last 3 seconds): the {obj} fully restored and pristine, the crack completely gone, no damage left anywhere, workers standing proudly at its base, camera slowly pulling back.',
-    ],
-    "cleaning": [
-        'Wide establishing shot: the filthy {obj} on a grey metal workbench, covered in grime and stains. Tiny workers walk in and look up at it.',
-        'Workers set up: mini pressure washers, buckets, foam cannons, hoses unrolled, work lights on tripods.',
-        'Close-up: foam cannons cover the {obj} in thick white foam.',
-        'Pressure-washer stripes reveal clean shiny surface through the grime.',
-        'Detail work: a tiny ride-on polishing machine driven by a worker shines the surface, others dry it with mini blowers on wheels.',
-        'Final reveal: the {obj} spotless and gleaming, workers lined up proudly at its base, camera slowly pulling back.',
-    ],
-    "build": [
-        'Wide establishing shot: raw materials piled on a grey metal workbench, tiny workers unroll a blueprint of a {obj}.',
-        'Jobsite setup: yellow mini crane, forklifts carrying materials, scaffolding, work lights on tripods.',
-        'The structure rises: the crane lifts big pieces into place, workers guide them with ropes.',
-        'Welding sparks, workers bolting the upper sections from the scaffolding.',
-        'Finishing: workers paint and decorate, scaffolding comes down.',
-        'Final reveal: the finished {obj}, workers celebrating at its base, camera slowly pulling back.',
-    ],
-    "rescue": [
-        'Wide establishing shot: the stuck, tangled {obj} on a grey metal workbench in a hopeless situation. Tiny workers rush in with flashing lights.',
-        'Rescue setup: mini crane, tow truck, ropes, flashing amber lights, work lights on tripods.',
-        'Teams pull ropes together in rhythm, the crane strains.',
-        'The {obj} starts to come free, workers cheer and keep pulling.',
-        'Workers check the {obj} carefully and fix the last small damage.',
-        'Final reveal: the {obj} free and working, workers cheering at its base, camera slowly pulling back.',
-    ],
-    "transformation": [
-        'Wide establishing shot: the old, faded {obj} on a grey metal workbench. Tiny workers walk in and look up at it.',
-        'Setup: mini sanding carts on wheels, spray guns, paint cans, masking tape rolls, work lights on tripods.',
-        'Workers mask areas with tape and prime the surface.',
-        'Workers spray bold new colours with spray guns.',
-        'Workers peel off the masking tape while a tiny ride-on polishing machine shines the new finish.',
-        'Final reveal: the {obj} transformed into a stunning custom piece, workers admiring it from its base, camera slowly pulling back.',
-    ],
-}
-SCALE = ("SCALE RULES (strict, every shot): each worker is a 2 cm miniature, about the height of a coin standing on edge. "
-         "The {obj} is its real everyday size, so it towers over the workers. Workers, tools and vehicles stay the same tiny "
-         "size in every shot; the {obj} never changes size.")
-STYLE = ("Photorealistic tilt-shift macro, shallow depth of field, soft cool workshop light. "
-         "Dozens of tiny realistic miniature workers wearing ORANGE coveralls with reflective stripes "
-         "and WHITE hard hats, on a grey brushed-metal workbench with screw holes. "
-         "Vertical 9:16, 1080x1920, quick cuts between shots, smooth slow camera moves.")
-AUDIO = "AUDIO: continuous workshop ASMR — grinders, drills, hammer taps, sanding, light upbeat background track, medium volume (~-20 dB). Original sound, no copyrighted music."
-NEGATIVE = ("NEGATIVE: no human hands, no fingers, no arms or tools entering the frame from outside, every tool is held only by the tiny workers, no full-size people, no giant workers, no object shrinking or growing, "
-            "no text overlays, no logos, no watermark, no weapons, no gore, no deformed figures.")
+FICHES = ROOT / "data" / "fiches.json"
+TEMPS = ["0-2s", "2-5s", "5-8s", "8-10.5s", "10.5-12s", "12-15s"]
+LIMITE = 2500  # caractères max d'un prompt Kling
+
+STYLE = ("Photorealistic tilt-shift macro video, vertical 9:16, 15 s in 6 quick-cut shots, slow smooth camera, shallow depth of field, "
+         "soft cool light, grey brushed-metal workbench. The real-size {obj} towers over tiny 2 cm workers (coin-on-edge height); "
+         "sizes never change.")
+EQUIPE = ("CREW: diverse mixed crew, half women, half men, varied ages, builds and skin tones (light, olive, brown, dark), varied hair. "
+          "All in ORANGE coveralls with reflective stripes and WHITE hard hats. Each worker holds a real tool scaled to 2 cm "
+          "(a drill about 1 cm long). Nobody stands frozen: constant natural movement (walking, bending, gesturing, checking work); "
+          "idle workers pace or carry things.")
+REGLE = "Follow the shot list literally; add nothing else."
+NEGATIF = ("NEGATIVE: no human hands or fingers, nothing entering from outside the frame, no full-size people, no giant workers, "
+           "no size changes, no text, letters or symbols on objects (blank keys, buttons, screens), no logos, watermark, weapons, "
+           "gore, deformed or frozen figurine poses.")
 
 
-def build_prompt(idea):
-    obj = idea["object"].lower()
-    lines = [f"SUBJECT: {idea['object']} — mode: {idea['mode']}", f"STYLE: {STYLE}", SCALE.format(obj=obj), ""]
-    for i, s in enumerate(SCENE_BEATS[idea["mode"]], 1):
-        t = s.format(obj=obj)
-        lines.append(f"SHOT {i}: {t[0].upper() + t[1:]}")
-    lines += ["", AUDIO, NEGATIVE]
-    return "\n".join(lines)
+def charger_fiches():
+    return load(FICHES)
+
+
+def build_prompt(fiche, objet):
+    """Prompt complet (~2 300 caractères) pour Kling 3.0, 15 s, depuis la fiche de l'objet."""
+    obj = objet.lower()
+    lines = [STYLE.format(obj=obj), EQUIPE, REGLE, ""]
+    for t, plan in zip(TEMPS, fiche["plans"]):
+        lines.append(f"[{t}] {plan}")
+    lines += ["", f"SOUND: workshop ASMR, {fiche['son']}; quiet upbeat music, no copyrighted music.", NEGATIF]
+    texte = "\n".join(lines)
+    if len(texte) > LIMITE:
+        print(f"⚠ {objet} : prompt trop long ({len(texte)} caractères, limite {LIMITE}) : raccourcis la fiche.")
+    return texte
+
+
+def refaire(args, cfg, ideas, fiches):
+    """--refaire 020="Desk Lamp" : remplace l'objet et le prompt d'un Reel qui n'a pas encore de vidéo."""
+    for a in args:
+        num, _, objet = a.partition("=")
+        folder = REELS / num
+        meta = load(folder / "meta.json")
+        if meta.get("video_url") or meta.get("video_github"):
+            print(f"✘ {num} a déjà une vidéo : on n'y touche pas.")
+            continue
+        if objet not in fiches:
+            print(f"✘ {objet} : pas de fiche dans data/fiches.json.")
+            continue
+        f = fiches[objet]
+        idea = next((i for i in ideas["ideas"] if i["object"] == objet), None)
+        if idea is None:
+            idea = {"object": objet, "category": f["category"], "mode": f["mode"], "tags": [], "emoji": f["emoji"]}
+            ideas["ideas"].append(idea)
+        idea.update(mode=f["mode"], emoji=f["emoji"], used=True)
+        title, caption, tags = build_caption(idea, ideas["modes"][f["mode"]], cfg, random.Random())
+        meta.update(objet=objet, categorie=f["category"], mode=f["mode"], legende=caption, hashtags=tags,
+                    couverture_ms=cfg["couverture_ms"])
+        for k in ("rate", "erreur"):
+            meta.pop(k, None)
+        save(folder / "meta.json", meta)
+        (folder / "prompt_video.txt").write_text(build_prompt(f, objet) + "\n", encoding="utf-8")
+        print(f"↺ {num} -> {title}")
+    save(IDEAS, ideas)
 
 
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--nombre", type=int, default=10)
+    ap.add_argument("--refaire", nargs="+", metavar="NNN=Objet", default=[],
+                    help="réécrit un Reel sans vidéo avec la fiche d'un objet, ex. 020=\"Desk Lamp\"")
     ap.add_argument("--si-moins-de", type=int, default=None,
                     help="ne prépare que s'il reste moins de N Reels pas encore programmés")
     args = ap.parse_args()
-    cfg, ideas = load(CONFIG), load(IDEAS)
+    cfg, ideas, fiches = load(CONFIG), load(IDEAS), charger_fiches()
+    if args.refaire:
+        refaire(args.refaire, cfg, ideas, fiches)
+        return
     if args.si_moins_de is not None:
         planning = load(ROOT / "planning.json") if (ROOT / "planning.json").exists() else {"reels": []}
         done = {r["numero"] for r in planning["reels"] if r["statut"] in ("programme", "publie")}
@@ -125,9 +128,11 @@ def main():
             print(f"File suffisante ({len(left)} Reels en attente), rien à préparer.")
             return
     rng = random.Random()
-    available = [i for i in ideas["ideas"] if not i.get("used")]
+    available = [i for i in ideas["ideas"] if not i.get("used") and i["object"] in fiches]
     if len(available) < args.nombre:
-        raise SystemExit(f"Plus assez d'idées ({len(available)}) : complète data/ideas.json")
+        print(f"Plus assez de fiches ({len(available)} objets prêts) : ajoute des fiches dans data/fiches.json "
+              "(un objet sans fiche n'est jamais préparé). Rien préparé.")
+        return
 
     REELS.mkdir(exist_ok=True)
     existing = sorted(int(p.name[:3]) for p in REELS.glob("[0-9][0-9][0-9]*"))
@@ -151,7 +156,7 @@ def main():
             "couverture_ms": cfg["couverture_ms"],
             "cree_le": dt.date.today().isoformat(),
         })
-        (folder / "prompt_video.txt").write_text(build_prompt(idea) + "\n", encoding="utf-8")
+        (folder / "prompt_video.txt").write_text(build_prompt(fiches[idea["object"]], idea["object"]) + "\n", encoding="utf-8")
         print(f"+ reels/{num:03d}  {title}")
     save(IDEAS, ideas)
 

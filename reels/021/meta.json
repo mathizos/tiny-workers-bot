@@ -1,14 +1,14 @@
 {
   "numero": "021",
   "ordre": 21,
-  "objet": "Kite",
-  "categorie": "toys",
-  "mode": "rescue",
-  "legende": "🪁 STUCK KITE… TINY WORKERS SAVE THE DAY! 🚨\n#TinyWorkers #StuckKite #KiteRescue #MiniatureRepair #TinyRepairShop",
+  "objet": "Headphones",
+  "categorie": "music",
+  "mode": "repair",
+  "legende": "🎧 BROKEN HEADPHONES… TINY WORKERS TO THE RESCUE! 🔧\n#TinyWorkers #BrokenHeadphones #HeadphonesRepair #MiniatureRepair #TinyRepairShop",
   "hashtags": [
     "TinyWorkers",
-    "StuckKite",
-    "KiteRescue",
+    "BrokenHeadphones",
+    "HeadphonesRepair",
     "MiniatureRepair",
     "TinyRepairShop"
   ],

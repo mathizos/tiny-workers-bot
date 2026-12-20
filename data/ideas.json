@@ -47,7 +47,8 @@
         "Toaster",
         "Kitchen"
       ],
-      "emoji": "🍞"
+      "emoji": "🍞",
+      "used": true
     },
     {
       "object": "Mug",
@@ -67,7 +68,8 @@
         "CastIron",
         "Cooking"
       ],
-      "emoji": "🍳"
+      "emoji": "🍳",
+      "used": true
     },
     {
       "object": "Blender",
@@ -201,7 +203,8 @@
         "Headphones",
         "Audio"
       ],
-      "emoji": "🎧"
+      "emoji": "🎧",
+      "used": true
     },
     {
       "object": "Game Boy",
@@ -315,7 +318,8 @@
         "Controller",
         "Gaming"
       ],
-      "emoji": "🎮"
+      "emoji": "🎮",
+      "used": true
     },
     {
       "object": "Drone",
@@ -449,7 +453,8 @@
         "DeskLamp",
         "Lighting"
       ],
-      "emoji": "💡"
+      "emoji": "💡",
+      "used": true
     },
     {
       "object": "Suitcase",
@@ -688,7 +693,7 @@
     {
       "object": "Ukulele",
       "category": "music",
-      "mode": "transformation",
+      "mode": "repair",
       "tags": [
         "Ukulele",
         "Music"

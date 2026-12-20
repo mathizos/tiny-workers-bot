@@ -1,14 +1,14 @@
 {
   "numero": "020",
   "ordre": 20,
-  "objet": "Jack-o'-Lantern",
-  "categorie": "seasonal",
-  "mode": "build",
-  "legende": "🎃 GIANT JACK-O'-LANTERN… TINY WORKERS BUILD IT FROM SCRATCH! 🏗️\n#TinyWorkers #GiantJackOLantern #JackOLanternBuild #MiniatureRepair #TinyRepairShop",
+  "objet": "Desk Lamp",
+  "categorie": "home",
+  "mode": "repair",
+  "legende": "💡 BROKEN DESK LAMP… TINY WORKERS TO THE RESCUE! 🔧\n#TinyWorkers #BrokenDeskLamp #DeskLampRepair #MiniatureRepair #TinyRepairShop",
   "hashtags": [
     "TinyWorkers",
-    "GiantJackOLantern",
-    "JackOLanternBuild",
+    "BrokenDeskLamp",
+    "DeskLampRepair",
     "MiniatureRepair",
     "TinyRepairShop"
   ],

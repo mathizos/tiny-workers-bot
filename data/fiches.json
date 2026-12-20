@@ -1,0 +1,99 @@
+{
+  "_note": "Une fiche par objet : le vrai métier, les vrais outils, les vraies étapes. preparer.py n'utilise QUE des objets qui ont une fiche (plus de scénario générique). Règles : le dégât se voit dès le plan 1 ; chaque plan = une étape réelle de réparation avec l'outil adapté au matériau ; fin = l'objet fonctionne (LED, lumière, mouvement). Texte en anglais (Kling comprend mieux), 200 caractères environ par plan.",
+  "Coffee Maker": {
+    "emoji": "☕", "category": "kitchen", "mode": "repair",
+    "plans": [
+      "Macro close-up: the clear water tank of the broken coffee maker with a long crack leaking drops, and the snapped lid hinge. Two workers hurry in at the frame edges, one points at the crack.",
+      "Crew sets up: a worker on a mini ladder unscrews the back panel with a cordless Phillips screwdriver, another checks the crack with a flashlight, a crane hook is clipped to the tank handle.",
+      "The mini crane lifts the cracked tank out while two workers steady it with ropes; a worker in a rubber apron sponges the spilled water.",
+      "The crane lowers a new clear tank into place; a worker runs a bead of silicone around the tank seat with a mini caulking gun, another smooths it with a plastic spatula.",
+      "A worker drives a new hinge pin through the lid hinge with a small hammer and a pin punch held by a colleague; the lid swings shut smoothly.",
+      "crack gone, tank full of water. A worker flips the power switch, the green LED lights up, hot coffee drips into the glass jug and steam curls up; workers cheer, camera pulls back."
+    ],
+    "son": "cordless screwdriver whirr, hammer taps on metal, silicone gun clicks, water gurgling then coffee dripping, a soft happy beep at the end"
+  },
+  "Toy Train": {
+    "emoji": "🚂", "category": "toys", "mode": "repair",
+    "plans": [
+      "Macro close-up: a red toy steam locomotive derailed beside its track, the front wheel bent off its axle, the coupling hook snapped, red paint chipped. A worker runs in and points at the wheel.",
+      "Crew arrives: two workers lever the locomotive up with a pry bar while a third slides a jack stand under the boiler; another loosens the axle nut with an adjustable wrench.",
+      "The mini crane lifts the bent axle out; a worker holds it next to a new straight axle to compare, then nods to the others.",
+      "A worker presses the new axle and wheel in with a small hammer and a brass drift; another tightens the axle nut with a socket wrench.",
+      "At the front, a worker files a new brass coupling hook to shape with a hand file, a second fixes it with two tiny screws using a screwdriver, a third dabs touch-up red paint with a fine brush.",
+      "locomotive back on the rails, wheel straight, paint perfect. The headlight turns on, white smoke puffs from the chimney and the train rolls forward along the track; workers wave and cheer, camera pulls back."
+    ],
+    "son": "metal clinks, wrench ratchet, file scraping, small hammer taps, a little toy-train whistle toot at the end"
+  },
+  "Desk Lamp": {
+    "emoji": "💡", "category": "home", "mode": "repair",
+    "plans": [
+      "Macro close-up: the head of a black articulated desk lamp drooping down, the bulb blackened and burnt, one arm spring snapped and dangling, frayed wire visible. A worker hurries in, pointing up.",
+      "Crew sets up: a ladder against the lamp arm, a worker loosens the pivot bolt with an open-end wrench while two others hold the drooping head up with a pole.",
+      "Two workers hook a new steel spring onto the arm pins with needle-nose pliers, pulling it with a lever bar; the arm rises and holds.",
+      "A worker strips the frayed wire with mini wire strippers, twists the copper ends together and slides on heat-shrink tubing; another shrinks it with a heat gun.",
+      "A worker at the top of the ladder unscrews the burnt bulb and screws in a new clean bulb; another wipes the lampshade with a cloth.",
+      "the lamp stands upright and steady. A worker flips the switch, the bulb glows warm gold and lights the whole workbench with long shadows of the workers; they cheer, camera pulls back."
+    ],
+    "son": "wrench clicks, spring twang, soft electrical hum, switch click, a warm bulb buzz at the end"
+  },
+  "Headphones": {
+    "emoji": "🎧", "category": "music", "mode": "repair",
+    "plans": [
+      "Macro close-up: black over-ear headphones with a cracked headband hinge, a torn ear pad leaking foam and a loose cable. A worker rushes in and points at the crack.",
+      "Crew sets up: a worker drills two pilot holes beside the crack with a hand drill while a colleague holds a small steel splint plate in place with a clamp.",
+      "Workers screw the splint plate on with four small screws using screwdrivers, then spread epoxy into the crack with a spatula.",
+      "Two workers peel the torn ear pad off with a plastic spatula; the crane lowers a new leather ear pad, a worker brushes contact glue around the rim and presses it on.",
+      "A worker solders the loose wire back onto the speaker terminal with a soldering iron and tin solder wire, a wisp of solder smoke rising; another slides heat-shrink over the joint.",
+      "headphones whole and pristine. A blue LED ring pulses on, a faint ripple of light spreads across the workbench; workers cheer and sway to the music, camera pulls back."
+    ],
+    "son": "hand drill whirr, screwdriver clicks, solder sizzle, soft rubbing of leather, a short warm bass note at the end"
+  },
+  "Ukulele": {
+    "emoji": "🎸", "category": "music", "mode": "repair",
+    "plans": [
+      "Macro close-up: the spruce top of a ukulele with a long crack running from the sound hole to the edge, the bridge lifted off the body at one end. A worker walks into frame and points at the crack.",
+      "Crew sets up: workers slide a thin spatula loaded with wood glue into the crack, press it closed and place small C-clamps with wooden cauls along it.",
+      "A worker wearing a headlamp climbs through the sound hole; inside, they glue a thin spruce patch across the crack with a brush while colleagues outside hold the top flat.",
+      "The bridge is re-glued: a worker spreads wood glue with a brush, two workers press the bridge down and fasten two C-clamps; excess glue is wiped off with a damp cloth.",
+      "Finishing: a worker scrapes the dried glue with a cabinet scraper and sands the area with a sanding block; another sprays clear lacquer with a small spray gun.",
+      "ukulele flawless and glossy, crack gone. A worker strums the strings with a plectrum, the body vibrates gently with a warm golden glow; workers cheer, camera pulls back."
+    ],
+    "son": "wood scraping, clamps tightening, spray gun hiss, then a warm ukulele chord at the end"
+  },
+  "Toaster": {
+    "emoji": "🍞", "category": "kitchen", "mode": "repair",
+    "plans": [
+      "Macro close-up: inside the slot of a chrome toaster, the heating element is blackened and snapped, the side panel dented, crumbs everywhere. A worker leans in with a flashlight.",
+      "Crew sets up: two workers unscrew the side cover with nut drivers; a third pulls out the stuck crumb tray and sweeps the crumbs with a small brush.",
+      "A worker taps the dent out from inside with a small body hammer while another braces the outside with a dolly block; two others pull the snapped element out with pliers.",
+      "The crane lowers a new heating element into the slot; workers slide it in and fasten it with two tiny screws using screwdrivers.",
+      "Workers polish the chrome side with polish paste and soft cloths, rubbing in circles until it mirrors the work lights.",
+      "toaster gleaming, dent gone. A worker pushes the lever down, the elements glow orange-red, two golden slices of toast pop up with a wisp of steam; workers cheer, camera pulls back."
+    ],
+    "son": "nut driver ratchet, small hammer taps on metal, cloth rubbing, the toaster lever clunk and a crisp pop at the end"
+  },
+  "Game Controller": {
+    "emoji": "🎮", "category": "tech", "mode": "repair",
+    "plans": [
+      "Macro close-up: a white game controller with a snapped thumbstick stump, a cracked shell and a missing button. A worker runs in and points at the stump.",
+      "Two workers unscrew the back shell with mini Phillips screwdrivers while another pries the shell open with a plastic spudger; the green circuit board appears.",
+      "On the board a worker melts the old thumbstick solder joints with a soldering iron while a colleague sucks the solder away with a desoldering pump; a small wisp of smoke rises.",
+      "The crane lowers a new thumbstick onto the board; a worker solders its pins with the iron and tin solder wire while another holds it steady with tweezers.",
+      "Workers press a new button in with their palms, fit the shell back on and tighten the screws; a worker wipes the shell with a cloth.",
+      "controller whole and pristine. A blue light bar glows and the controller gives a small vibration that makes the workers wobble and laugh; a worker pushes the thumbstick and cheers, camera pulls back."
+    ],
+    "son": "screwdriver clicks, plastic snap of the shell, solder sizzle, a short buzzing vibration and a happy start-up chime at the end"
+  },
+  "Cast Iron Pan": {
+    "emoji": "🍳", "category": "kitchen", "mode": "cleaning",
+    "plans": [
+      "Macro close-up: a cast iron pan covered in orange rust and burnt black food crust. A worker climbs in at the edge and scrapes a clean streak with a scraper to show the damage.",
+      "Crew sets up around the pan: a worker with an angle grinder fitted with a wire cup brush strips the rust in a shower of sparks and orange dust while others hold safety screens.",
+      "Workers scrub the bare grey metal with steel-wool pads while a bucket of soapy water is poured over it; a mini pressure washer rinses it clean.",
+      "Two workers dry the pan with cloths and a heat gun until the iron is dull grey and bone dry.",
+      "Workers spread a thin layer of cooking oil over the pan with brushes and wipe off the excess with cloths, the surface turning darker and shinier.",
+      "pan deep black with a satin shine, no rust left. A worker lets a few water drops fall, they bead and sizzle, wisps of steam rise; workers cheer, camera pulls back."
+    ],
+    "son": "scraper rasp, angle grinder with wire brush, water splashing, heat gun hum, oil brushing, a final sizzle"
+  }
+}
