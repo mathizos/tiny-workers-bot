@@ -2,7 +2,7 @@
 
 Fichier mis à jour automatiquement à partir des lignes `CREDITS`, `PRIX`, `RATE` et `NOTE` de liens_videos.txt. Claude y répond dans CONSIGNES_MUSE.md.
 
-- **Crédits restants** : 321 (ligne 35)
+- **Crédits restants** : 296 (ligne 44)
 - **Prix d'une vidéo** : 37 crédits (ligne 20)
 
 ## Reels ratés
@@ -21,9 +21,17 @@ Fichier mis à jour automatiquement à partir des lignes `CREDITS`, `PRIX`, `RAT
 - ligne 28 : COMMENTAIRES 2 réponses
 - ligne 33 : TEST prix image : 2 crédits ; nombre d'images générées : 2
 - ligne 34 : TEST version A ratée : objet central type télécommande à boutons, pas de lampe reconnaissable, shot list non suivie ; version B générée depuis l'image 2 choisie par Mathis
+- ligne 42 : TEST prix : images 2, clip 3 s 7,5 ; total 25 crédits (5 images dont 1 reprise référence, 2 clips)
+- ligne 43 : TEST image de fin Kling : oui (Start/End frame, utilisée plan 6) ; référence d'image acceptée (étape 2) ; durée minimale clip Kling 3 s ; référence équipe : 5 ouvriers au lieu de 6 aux 2 essais
 
 ## Tests (comparatif et plan par plan)
 
 - ligne 30 : vidéo prompt texte seul — [lien](https://d8j0ntlcm91z4.cloudfront.net/user_3N1jeb0gxm3KQ5jhHPEgBAXaAxU/hf_20261220_022524_cc37ba0d-7076-44b2-bde3-68730f5d255f.mp4)
 - ligne 31 : image de départ (Nano Banana) — [lien](https://d8j0ntlcm91z4.cloudfront.net/user_3N1jeb0gxm3KQ5jhHPEgBAXaAxU/hf_20261220_023312_1e5d2aa2-ef3f-4359-8e5a-5fc0e8a2a0a7.png)
 - ligne 32 : vidéo animée depuis l'image — [lien](https://d8j0ntlcm91z4.cloudfront.net/user_3N1jeb0gxm3KQ5jhHPEgBAXaAxU/hf_20261220_025303_cc285022-bda8-4ff0-a188-9fd44ed24838.mp4)
+- ligne 36 : image de référence de l'équipe — [lien](https://d8j0ntlcm91z4.cloudfront.net/user_3N1jeb0gxm3KQ5jhHPEgBAXaAxU/hf_20261220_041933_70a9617f-1558-45f2-9465-16353d2819eb.png)
+- ligne 37 : image de départ plan 1 (défaut visible) — [lien](https://d8j0ntlcm91z4.cloudfront.net/user_3N1jeb0gxm3KQ5jhHPEgBAXaAxU/hf_20261220_042108_af5787e7-44c9-46d6-8438-35127496ed8c.png)
+- ligne 38 : image lampe réparée éteinte — [lien](https://d8j0ntlcm91z4.cloudfront.net/user_3N1jeb0gxm3KQ5jhHPEgBAXaAxU/hf_20261220_042242_1f011f6f-0ce7-4240-b72e-cfd02a3c7db8.png)
+- ligne 39 : image lampe allumée — [lien](https://d8j0ntlcm91z4.cloudfront.net/user_3N1jeb0gxm3KQ5jhHPEgBAXaAxU/hf_20261220_042505_e50d9dbb-8470-4526-ae72-141747537ade.png)
+- ligne 40 : clip plan 1 (3 s) — [lien](https://d8j0ntlcm91z4.cloudfront.net/user_3N1jeb0gxm3KQ5jhHPEgBAXaAxU/hf_20261220_042724_2f2efadb-fd06-418a-b58b-89adb0e1a5e6.mp4)
+- ligne 41 : clip plan 6 (3 s) — [lien](https://d8j0ntlcm91z4.cloudfront.net/user_3N1jeb0gxm3KQ5jhHPEgBAXaAxU/hf_20261220_043125_5655f809-1f64-44e3-a55c-13636d97b7c4.mp4)
