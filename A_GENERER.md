@@ -27,6 +27,7 @@
 > 8. **Session n°2 limitée au test de la lampe (décision de Mathis, 20 déc.)** : génère **uniquement** la version A (Reel 020) et la version B du test, soit 2 vidéos + 2 images (~75 crédits + images). **Ne génère aucune autre vidéo** (018, 019, 021 à 025 attendent une autre session) ; garde les 3 générations restantes. Fais quand même les commentaires et le rapport.
 > 9. **Nouveau petit test (21 déc., remplace les consignes 7 et 8 pour cette session)** : ouvre `tests/lampe_plan_par_plan/LISEZ_MOI_MUSE.md` et suis-le à la lettre : 4 images + 2 clips de 3 s sur la lampe, plafond **40 crédits**, rapport `TEST REF / DEFAUT / REPARE / FIN / PLAN1 / PLAN6` dans `liens_videos.txt`. Aucune autre vidéo.
 > 10. **RÈGLE ABSOLUE (21 déc.) : aucune vidéo n'est générée à partir d'une image avant que Mathis ait validé cette image.** Génère d'abord les images, écris leurs liens dans `liens_videos.txt` (`TEST …` ou `IMAGE NNN …`), puis **ARRÊTE-TOI** et attends un message de Mathis disant « validé ». Les crédits de génération vidéo ne se dépensent jamais avant ce feu vert. En cas de doute : ne génère pas.
+> 11. **TEST DE CHAÎNE (21 déc.)** : suis `tests/casque_6_plans/LISEZ_MOI_MUSE.md` (6 images du casque audio, via ChatGPT « Analyse des écouteurs », enregistrées dans le dépôt). 0 crédit Higgsfield, aucune vidéo. La consigne 10 (jamais de vidéo avant validation de Mathis) reste en vigueur.
 
 Fichier mis à jour automatiquement. Réglages Higgsfield pour chaque vidéo : **Kling 3.0 · 9:16 · 15 s · 1080p · son activé**.
 

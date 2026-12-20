@@ -24,6 +24,7 @@ Fichier mis à jour automatiquement à partir des lignes `CREDITS`, `PRIX`, `RAT
 - ligne 42 : TEST prix : images 2, clip 3 s 7,5 ; total 25 crédits (5 images dont 1 reprise référence, 2 clips)
 - ligne 43 : TEST image de fin Kling : oui (Start/End frame, utilisée plan 6) ; référence d'image acceptée (étape 2) ; durée minimale clip Kling 3 s ; référence équipe : 5 ouvriers au lieu de 6 aux 2 essais
 - ligne 45 : TEST 6 plans lampe : pas d'accès ChatGPT (aucune session connectée, conversation « Analyse des écouteurs » invérifiable), aucune image générée, 0 crédit Higgsfield
+- ligne 46 : TEST CHAINE OK 6 images, environ 28 min de generation (00h58-01h20 puis reprise 02h50-02h56), blocage Cloudflare en boucle sur le navigateur cloud apres l'image 5 (telechargement interrompu, image 6 non generee), reprise depuis le telephone de Mathis a 02h50 pour telecharger l'image 5 et generer l'image 6 ; image 1 jointe via Modifier (fichier telecharge non re-envoyable en piece jointe) ; 0 credit Higgsfield, aucune video.
 
 ## Tests (comparatif et plan par plan)
 
