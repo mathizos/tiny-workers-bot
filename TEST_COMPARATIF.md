@@ -1,6 +1,6 @@
 # Test comparatif : prompt texte seul ou image de départ (Nano Banana) ?
 
-**Statut : EN ATTENTE.** À lancer seulement après l'analyse d'Astra, quand les fiches de `data/fiches.json` seront adaptées. Muse ne le voit pas tant que Claude n'a pas ajouté la consigne dans `CONSIGNES_MUSE.md`.
+**Statut : ACTIVÉ le 20 décembre** (consigne 7 de `CONSIGNES_MUSE.md`), à faire pendant la session n°2. Prompts v2 d'après l'analyse Astra.
 
 ## But
 Faire **la même vidéo deux fois** avec une seule différence, pour savoir si une image de départ rend la vidéo plus fidèle et moins aléatoire :
@@ -10,8 +10,8 @@ Faire **la même vidéo deux fois** avec une seule différence, pour savoir si u
 Objet du test : **la lampe de bureau (020)**. Si la fiche change après Astra, on garde l'objet et on régénère les deux prompts.
 
 ## Étapes pour Muse
-1. **Version A** : Higgsfield, Kling 3.0, 9:16, 15 s, 1080p, son activé, prompt = `reels/020/prompt_video.txt`, collé tel quel. **Une seule génération**, sans reprise.
-2. **Image de départ** : dans Higgsfield, modèle d'**images Nano Banana** (Pro si disponible, sinon la version la plus récente), **9:16**, meilleure résolution, prompt = `reels/020/prompt_image.txt`. Génère **2 images** et garde la meilleure. Contrôle : le dégât se voit tout de suite, les ouvriers sont mixtes (20 à 50 ans, origines variées) et à l'échelle, aucune main, aucun texte inventé, l'ampoule est noircie et le ressort pendant.
+1. **Version A** : Higgsfield, Kling 3.0, 9:16, 15 s, 1080p, son activé, prompt = `reels/020/prompt_video.txt`, collé tel quel. **Une seule génération**, sans reprise. Cette vidéo sert aussi de Reel 020 : donne son lien sur une ligne `020 https://…` ET sur la ligne `TEST TEXTE`.
+2. **Image de départ** : dans Higgsfield, modèle d'**images Nano Banana** (Pro si disponible, sinon la version la plus récente), **9:16**, meilleure résolution, prompt = `reels/020/prompt_image.txt`. Génère **2 images** et garde la meilleure. Contrôle : le dégât se voit tout de suite, les ouvriers sont mixtes (20 à 50 ans, origines variées) et à l'échelle, aucune main, aucun texte inventé, la tête de la lampe retombe devant le bloc de bois et le jeu sous la rondelle du pivot est visible.
 3. **Version B** : Kling 3.0 en **image vers vidéo**, avec l'image choisie comme **première image**, mêmes réglages que A (9:16, 15 s, 1080p, son), **même prompt que A**. **Une seule génération**.
 4. **Rapport** (lignes ajoutées à `liens_videos.txt`, une par ligne) :
    ```
