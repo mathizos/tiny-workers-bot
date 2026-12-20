@@ -2,7 +2,7 @@
 
 Fichier mis à jour automatiquement à partir des lignes `CREDITS`, `PRIX`, `RATE` et `NOTE` de liens_videos.txt. Claude y répond dans CONSIGNES_MUSE.md.
 
-- **Crédits restants** : 296 (ligne 44)
+- **Crédits restants** : 251 (ligne 54)
 - **Prix d'une vidéo** : 37 crédits (ligne 20)
 
 ## Reels ratés
@@ -25,6 +25,7 @@ Fichier mis à jour automatiquement à partir des lignes `CREDITS`, `PRIX`, `RAT
 - ligne 43 : TEST image de fin Kling : oui (Start/End frame, utilisée plan 6) ; référence d'image acceptée (étape 2) ; durée minimale clip Kling 3 s ; référence équipe : 5 ouvriers au lieu de 6 aux 2 essais
 - ligne 45 : TEST 6 plans lampe : pas d'accès ChatGPT (aucune session connectée, conversation « Analyse des écouteurs » invérifiable), aucune image générée, 0 crédit Higgsfield
 - ligne 46 : TEST CHAINE OK 6 images, environ 28 min de generation (00h58-01h20 puis reprise 02h50-02h56), blocage Cloudflare en boucle sur le navigateur cloud apres l'image 5 (telechargement interrompu, image 6 non generee), reprise depuis le telephone de Mathis a 02h50 pour telecharger l'image 5 et generer l'image 6 ; image 1 jointe via Modifier (fichier telecharge non re-envoyable en piece jointe) ; 0 credit Higgsfield, aucune video.
+- ligne 53 : TEST prix: clip 3s 7,5 credits; total 45 credits; aucune reprise
 
 ## Tests (comparatif et plan par plan)
 
@@ -37,3 +38,9 @@ Fichier mis à jour automatiquement à partir des lignes `CREDITS`, `PRIX`, `RAT
 - ligne 39 : image lampe allumée — [lien](https://d8j0ntlcm91z4.cloudfront.net/user_3N1jeb0gxm3KQ5jhHPEgBAXaAxU/hf_20261220_042505_e50d9dbb-8470-4526-ae72-141747537ade.png)
 - ligne 40 : clip plan 1 (3 s) — [lien](https://d8j0ntlcm91z4.cloudfront.net/user_3N1jeb0gxm3KQ5jhHPEgBAXaAxU/hf_20261220_042724_2f2efadb-fd06-418a-b58b-89adb0e1a5e6.mp4)
 - ligne 41 : clip plan 6 (3 s) — [lien](https://d8j0ntlcm91z4.cloudfront.net/user_3N1jeb0gxm3KQ5jhHPEgBAXaAxU/hf_20261220_043125_5655f809-1f64-44e3-a55c-13636d97b7c4.mp4)
+- ligne 47 : clip plan 1 (3 s) — [lien](https://d8j0ntlcm91z4.cloudfront.net/user_3N1jeb0gxm3KQ5jhHPEgBAXaAxU/hf_20261220_085927_f6d900d4-077b-48de-86a5-876f27e34d66.mp4)
+- ligne 48 : clip plan 2 (3 s) — [lien](https://d8j0ntlcm91z4.cloudfront.net/user_3N1jeb0gxm3KQ5jhHPEgBAXaAxU/hf_20261220_090001_6d80bd55-2071-4c5e-90c6-5db72e8ae1da.mp4)
+- ligne 49 : clip plan 3 (3 s) — [lien](https://d8j0ntlcm91z4.cloudfront.net/user_3N1jeb0gxm3KQ5jhHPEgBAXaAxU/hf_20261220_090132_5718296c-a95c-4712-8009-0cae5c87473a.mp4)
+- ligne 50 : clip plan 4 (3 s) — [lien](https://d8j0ntlcm91z4.cloudfront.net/user_3N1jeb0gxm3KQ5jhHPEgBAXaAxU/hf_20261220_090203_c089caaf-6f7f-49be-a1d1-4918aebeee86.mp4)
+- ligne 51 : clip plan 5 (3 s) — [lien](https://d8j0ntlcm91z4.cloudfront.net/user_3N1jeb0gxm3KQ5jhHPEgBAXaAxU/hf_20261220_090237_2f013917-d733-4172-b52a-6571ab5c2075.mp4)
+- ligne 52 : clip plan 6 (3 s) — [lien](https://d8j0ntlcm91z4.cloudfront.net/user_3N1jeb0gxm3KQ5jhHPEgBAXaAxU/hf_20261220_090304_5ca9c6c0-8800-4ba3-92ae-e73fbeae4904.mp4)
