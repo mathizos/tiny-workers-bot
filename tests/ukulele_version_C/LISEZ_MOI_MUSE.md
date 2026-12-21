@@ -8,6 +8,9 @@ Principe : on génère **uniquement la première image** avec ChatGPT, puis on l
 3. Enregistre l'image dans `tests/ukulele_version_C/resultats/1_image_depart.png`, commit et push.
 4. Écris `NOTE TEST VERSION C image prête` dans `liens_videos.txt`.
 
+## Étape 1 bis (21 déc., demande de Mathis) : corriger les cordes de l'image
+L'image `resultats/1_image_depart.png` a une corde mal générée : **la corde la plus à gauche commence au milieu de la table, sans partir du manche** (une 5e corde). Dans ChatGPT (même conversation), demande une **édition** de cette image : « Edit the image: keep everything identical (camera, ukulele, crack, ruler, workers, poses, lighting). Only fix the strings: the ukulele has exactly FOUR nylon strings, each running from the fretboard (nut) across the sound hole down to the bridge and ending in a knot on the bridge. Remove the extra short string that starts in the middle of the top. No other change. » Remplace le fichier par la version corrigée (même nom), commit, push, puis **STOP** : Mathis doit revoir l'image avant tout crédit.
+
 ## **STOP OBLIGATOIRE**
 **N'utilise AUCUN crédit Higgsfield avant que Mathis ait vu la première image et écrit « validé »** (consigne 10).
 
