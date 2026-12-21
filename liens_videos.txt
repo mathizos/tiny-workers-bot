@@ -52,3 +52,5 @@ TEST CLIP5 https://d8j0ntlcm91z4.cloudfront.net/user_3N1jeb0gxm3KQ5jhHPEgBAXaAxU
 TEST CLIP6 https://d8j0ntlcm91z4.cloudfront.net/user_3N1jeb0gxm3KQ5jhHPEgBAXaAxU/hf_20261220_090304_5ca9c6c0-8800-4ba3-92ae-e73fbeae4904.mp4
 NOTE TEST prix: clip 3s 7,5 credits; total 45 credits; aucune reprise
 CREDITS 251
+
+NOTE TEST VERSION C image prête
