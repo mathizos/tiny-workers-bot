@@ -205,14 +205,8 @@
     },
     {
       "numero": "020",
-      "statut": "programme",
-      "buffer_id": "6b276d1e8853afb10b0e1d76",
-      "date": "2026-12-27T09:30:00+01:00",
-      "tiktok": {
-        "statut": "programme",
-        "buffer_id": "6b276d20425e7504c4838e7e",
-        "date": "2026-12-27T09:30:00+01:00"
-      }
+      "statut": "attente_video",
+      "note": "version A ratée (télécommande), retirée de Buffer"
     },
     {
       "numero": "021",
