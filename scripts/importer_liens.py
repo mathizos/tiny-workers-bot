@@ -24,7 +24,7 @@ LINE = re.compile(r"^\s*(\d{1,3})([ABab]?)\s+(https://\S+)\s*$")
 RATE = re.compile(r"^\s*(\d{1,3})\s+RAT[EÉ]\b\s*(.*)$", re.I)
 KV = re.compile(r"^\s*(CREDITS|CRÉDITS|PRIX)\s+(\d+)\b\s*(.*)$", re.I)
 NOTE = re.compile(r"^\s*NOTE\s*:?\s*(.+)$", re.I)
-TEST = re.compile(r"^\s*TEST\s+(TEXTE|PHOTO|IMAGE|REF|DEFAUT|REPARE|FIN|PLAN1|PLAN6|CLIP[1-6])\s+(https://\S+)\s*(.*)$", re.I)
+TEST = re.compile(r"^\s*TEST\s+(TEXTE|PHOTO|IMAGE|REF|DEFAUT|REPARE|FIN|PLAN1|PLAN6|CLIP[1-6]|VERSIONC)\s+(https://\S+)\s*(.*)$", re.I)
 LOGO = re.compile(r"^\s*LOGO\s*(\d*)\s+(https://\S+)\s*(.*)$", re.I)
 SEUIL_CREDITS = 200
 
@@ -106,7 +106,7 @@ def main():
     if tests:
         noms = {"TEXTE": "vidéo prompt texte seul", "PHOTO": "image de départ (Nano Banana)", "IMAGE": "vidéo animée depuis l'image",
                 "REF": "image de référence de l'équipe", "DEFAUT": "image de départ plan 1 (défaut visible)", "REPARE": "image lampe réparée éteinte", "FIN": "image lampe allumée", "PLAN1": "clip plan 1 (3 s)", "PLAN6": "clip plan 6 (3 s)"}
-        noms.update({f"CLIP{i}": f"clip plan {i} (3 s)" for i in range(1, 7)})
+        noms.update({"VERSIONC": "version C ukulélé (image ChatGPT + vidéo 15 s)"}); noms.update({f"CLIP{i}": f"clip plan {i} (3 s)" for i in range(1, 7)})
         out += ["", "## Tests (comparatif et plan par plan)", ""]
         out += [f"- ligne {n} : {noms[k]} — [lien]({u})" + (f" — {c}" if c else "") for n, k, u, c in tests]
     if logos:
