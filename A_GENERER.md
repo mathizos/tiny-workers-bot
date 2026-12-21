@@ -28,6 +28,7 @@
 > 9. **Nouveau petit test (21 déc., remplace les consignes 7 et 8 pour cette session)** : ouvre `tests/lampe_plan_par_plan/LISEZ_MOI_MUSE.md` et suis-le à la lettre : 4 images + 2 clips de 3 s sur la lampe, plafond **40 crédits**, rapport `TEST REF / DEFAUT / REPARE / FIN / PLAN1 / PLAN6` dans `liens_videos.txt`. Aucune autre vidéo.
 > 10. **RÈGLE ABSOLUE (21 déc.) : aucune vidéo n'est générée à partir d'une image avant que Mathis ait validé cette image.** Génère d'abord les images, écris leurs liens dans `liens_videos.txt` (`TEST …` ou `IMAGE NNN …`), puis **ARRÊTE-TOI** et attends un message de Mathis disant « validé ». Les crédits de génération vidéo ne se dépensent jamais avant ce feu vert. En cas de doute : ne génère pas.
 > 11. **TEST DE CHAÎNE (21 déc.)** : suis `tests/casque_6_plans/LISEZ_MOI_MUSE.md` (6 images du casque audio, via ChatGPT « Analyse des écouteurs », enregistrées dans le dépôt). 0 crédit Higgsfield, aucune vidéo. La consigne 10 (jamais de vidéo avant validation de Mathis) reste en vigueur.
+> 12. **Version C, ukulélé 022 (21 déc.)** : suis `tests/ukulele_version_C/LISEZ_MOI_MUSE.md`. D'abord UNE image avec ChatGPT (0 crédit Higgsfield), puis STOP : la vidéo (37,5 crédits) ne se lance qu'après le « validé » de Mathis sur cette image.
 
 Fichier mis à jour automatiquement. Réglages Higgsfield pour chaque vidéo : **Kling 3.0 · 9:16 · 15 s · 1080p · son activé**.
 
@@ -69,21 +70,21 @@ SOUND: workshop ASMR, metal clinks, ratchet clicks, file scraping, small hammer 
 NEGATIVE: human hands, nothing entering from outside, full-size people, giant workers, size changes, invented or gibberish letters, symbols or buttons, overlay text, logos, watermark, weapons, gore, deformed or frozen figurines.
 ```
 
-## 021 — Headphones (repair)
+## 020 — Desk Lamp (repair)
 
 ```
-Photorealistic tilt-shift macro video, 9:16, 15 s, 6 fast cuts, dynamic camera with quick push-ins, shallow depth of field, cool light, grey metal workbench. The real-size headphones towers over tiny 2 cm workers, ALL of identical height, on the same plane as the headphones, none nearer the camera than it; sizes never change.
-CREW: in EVERY shot two active crews of workers aged 20-50, men and women, mixed origins (light, olive, brown, dark skin), each crew itself mixed; one acts, the other guides. ORANGE coveralls, WHITE hard hats. True-to-life scale tools (a drill or hammer about a forearm long); heavy parts move with hoists or carts. Fast, energetic pace: workers run, carry, react; nobody frozen.
-Follow the shot list literally, add nothing. Exactly one headphones in every shot, same orientation. Buttons and markings exactly like the real object, never invented. New part shown before fitting. Damage repaired by the end.
+Photorealistic tilt-shift macro video, 9:16, 15 s, 6 quick cuts, slow smooth camera, shallow depth of field, soft cool light, grey metal workbench. The real-size desk lamp towers over tiny 2 cm workers; sizes never change.
+CREW: in EVERY shot two active crews of workers aged 20-50, men and women, mixed origins (light, olive, brown, dark skin), EACH crew itself mixed (never one crew of one group), the two crews working side by side; one acts, the other guides or steadies. ORANGE coveralls, WHITE hard hats. Tools are true-to-life scale models (a drill or hammer about a forearm long); heavy parts move with hoists or carts. Nobody frozen, constant natural movement.
+Follow the shot list literally, add nothing. Exactly one desk lamp in every shot, same orientation. Keys, buttons, markings exactly like the real object, never invented. New part shown before fitting. Initial damage repaired by the end.
 
-[0-2s] Macro on black over-ear headphones lying on the bench: the left leatherette ear pad is torn open with grey foam spilling out, the right pad intact for reference. A worker lifts the flap, the second crew points at it.
-[2-5s] Two workers slide plastic spudgers under the rim of the torn pad and peel it off the cup in one piece while the second crew steadies the cup with straps. Soft peeling sound.
-[5-8s] From the right a crew wheels in a new matching leatherette ear pad on a padded cart and holds it beside the bare cup (same oval shape and size) while others brush old glue off the rim with a nylon brush.
-[8-10.5s] A worker brushes contact adhesive evenly around the bare rim with a small brush; the second crew lowers the new pad into line with guide ropes. Brush sound.
-[10.5-12s] Workers walk around the rim pressing the new pad down with small hand rollers; time cut for the glue to set, the pad sits flush with no gap. Soft squeak of leatherette.
-[12-15s] Same angle as shot 1: both pads match, the cup is whole. The small power LED on the cup lights blue and a short warm bass note plays; both crews sway to it, arms raised.
+[0-2s] Macro on a switched-off articulated black desk lamp: its head droops past a fixed wooden block. Rack focus to the gap behind the washer on the loose metal tilt pivot; a worker points at the gap. Creak.
+[2-5s] A crew raises a padded screw jack under the lamp shade until the head is level while the second crew guides the rim by hand. Thread squeak.
+[5-8s] Close side angle: a worker seats an open-end wrench on the left hex bolt head and holds it still while a guide aligns the washer on the opposite side. Metallic tick.
+[8-10.5s] From the nut side, a worker turns a six-point socket on a ratchet clockwise in short strokes while the wrench holds the bolt; the washer seats flat. Distinct clicks.
+[10.5-12s] Both tools are removed and the jack is lowered: daylight shows between the pad and the shade, which stays up on its own. Crews wheel the jack away.
+[12-15s] Same angle as shot 1: a worker clicks the original switch, the bulb lights; a worker tilts the shade slightly with a guide line and releases it, the head holds. A warm pool of light on the wood block, both crews wave in the beam.
 
-SOUND: workshop ASMR, spudger peeling, brushing, roller squeaks, then a short warm bass note at the end; upbeat music, no copyrighted music.
+SOUND: workshop ASMR, creaks, thread squeak, wrench ticks, ratchet clicks, switch click, soft warm bulb buzz at the end; quiet upbeat music, no copyrighted music.
 NEGATIVE: human hands, nothing entering from outside, full-size people, giant workers, size changes, invented or gibberish letters, symbols or buttons, overlay text, logos, watermark, weapons, gore, deformed or frozen figurines.
 ```
 
