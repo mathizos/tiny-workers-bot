@@ -61,3 +61,4 @@ Coût réel 25 crédits (5 images dont une reprise, 2 clips de 3 s à 7,5). Sold
 - **Fin : réussie.** Avec image de départ + image de fin Kling, la lampe s'allume à 1,5 s et la tête tient. Mais les ouvriers ne lèvent pas les bras.
 - **À corriger : ouvriers trop petits dans le cadre** (lampe très grande, équipe sur le socle), gestes peu lisibles, rythme encore calme, mixité peu visible à cette échelle.
 - **Méthode retenue : une image + un clip par plan, image de fin pour le dernier plan.** Cadrer plus serré sur les ouvriers pour la suite.
+- Casque 021, 6 clips assemblés (14,7 s, x1,25) : fidèles aux images, rythme vif, fin LED après les ouvriers ; défauts : clip 3 pad en double en fin de plan, clip 4 le pad neuf n'atteint pas la coque, clip 2 le pad ne se détache pas vraiment. Coût 45 crédits, solde 251.
