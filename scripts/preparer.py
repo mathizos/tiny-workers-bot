@@ -49,16 +49,17 @@ FICHES = ROOT / "data" / "fiches.json"
 TEMPS = ["0-2s", "2-5s", "5-8s", "8-10.5s", "10.5-12s", "12-15s"]
 LIMITE = 2500  # caractères max d'un prompt Kling
 
-STYLE = ("Photorealistic tilt-shift macro video, 9:16, 15 s, 6 fast cuts, dynamic camera with quick push-ins, shallow depth of field, "
-         "cool light, grey metal workbench. The real-size {obj} towers over tiny 2 cm workers, ALL of identical height, on the same plane "
-         "as the {obj}, none nearer the camera than it; sizes never change.")
-EQUIPE = ("CREW: in EVERY shot two active crews of workers aged 20-50, men and women, mixed origins (light, olive, brown, dark skin), "
-          "each crew itself mixed; one acts, the other guides. ORANGE coveralls, WHITE hard hats. True-to-life scale tools (a drill or "
-          "hammer about a forearm long); heavy parts move with hoists or carts. Fast, energetic pace: workers run, carry, react; nobody frozen.")
-REGLE = ("Follow the shot list literally, add nothing. Exactly one {obj} in every shot, same orientation. Buttons and markings exactly "
-         "like the real object, never invented. New part shown before fitting. Damage repaired by the end.")
-NEGATIF = ("NEGATIVE: human hands, nothing entering from outside, full-size people, giant workers, size changes, invented or gibberish "
-           "letters, symbols or buttons, overlay text, logos, watermark, weapons, gore, deformed or frozen figurines.")
+STYLE = ("Photorealistic tilt-shift macro video, 9:16, 15 s, 6 quick shots, smooth camera, soft cool workshop light, grey brushed-metal "
+         "workbench with screw holes. A real-size {obj} with its damage clearly visible from the first frame, and a crowd of tiny 2 cm workers, "
+         "all of identical height, working on it at true scale.")
+EQUIPE = ("CREW: 8 to 12 workers in every shot, on several levels (ladders, scaffolding, carts), men and women aged 20-50, mixed "
+          "origins, ORANGE coveralls with reflective stripes, WHITE hard hats; one group acts, another guides. Nobody frozen, constant "
+          "natural movement. Every shot is wide or medium: whole workers head to toe, each holding a small hand tool made for a 2 cm "
+          "worker (about a forearm long).")
+REGLE = ("Follow the shot list, add nothing. The {obj} keeps the same shape, size and orientation. Real buttons and markings only. "
+         "The new part is shown before it is fitted. By the end the damage is repaired and the {obj} works.")
+NEGATIF = ("NEGATIVE: no human hands or fingers, no full-size tools or objects entering the frame, no full-size people, no giant workers, "
+           "no size changes, no text overlays, no logos, no watermark, no weapons, no gore, no deformed figures.")
 
 
 def charger_fiches():
