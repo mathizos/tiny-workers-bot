@@ -54,3 +54,4 @@ NOTE TEST prix: clip 3s 7,5 credits; total 45 credits; aucune reprise
 CREDITS 251
 
 NOTE TEST VERSION C image prête
+NOTE TEST VERSION C image choisie par Mathis, en attente de validation
