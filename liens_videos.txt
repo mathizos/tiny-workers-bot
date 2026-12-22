@@ -55,3 +55,6 @@ CREDITS 251
 
 NOTE TEST VERSION C image prête
 NOTE TEST VERSION C image choisie par Mathis, en attente de validation
+TEST VERSIONC https://d8j0ntlcm91z4.cloudfront.net/user_3N1jeb0gxm3KQ5jhHPEgBAXaAxU/hf_20261222_072409_080af325-6d83-40da-88a1-b5b95b67473f.mp4
+NOTE TEST prix: 37,5 credits, 1 generation Kling 3.0 15 s 1080p, aucune reprise
+CREDITS 213
