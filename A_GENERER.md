@@ -70,24 +70,6 @@ SOUND: workshop ASMR, metal clinks, ratchet clicks, file scraping, small hammer 
 NEGATIVE: no human hands or fingers, no full-size tools or objects entering the frame, no full-size people, no giant workers, no size changes, no text overlays, no logos, no watermark, no weapons, no gore, no deformed figures.
 ```
 
-## 020 — Desk Lamp (repair)
-
-```
-Photorealistic tilt-shift macro video, 9:16, 15 s, 6 quick shots, smooth camera, soft cool workshop light, grey brushed-metal workbench with screw holes. A real-size desk lamp with its damage clearly visible from the first frame, and a crowd of tiny 2 cm workers, all of identical height, working on it at true scale.
-CREW: 8 to 12 workers in every shot, on several levels (ladders, scaffolding, carts), men and women aged 20-50, mixed origins, ORANGE coveralls with reflective stripes, WHITE hard hats; one group acts, another guides. Nobody frozen, constant natural movement. Every shot is wide or medium: whole workers head to toe, each holding a small hand tool made for a 2 cm worker (about a forearm long).
-Follow the shot list, add nothing. The desk lamp keeps the same shape, size and orientation. Real buttons and markings only. The new part is shown before it is fitted. By the end the damage is repaired and the desk lamp works.
-
-[0-2s] Wide shot of a switched-off black articulated desk lamp, base on the left: the shade has sagged down onto a wooden block and one of the two arm springs is snapped, its loose end dangling. Workers on a small platform point at the broken spring. Creak.
-[2-5s] A crew raises the shade with a padded screw jack under its rim while the second crew holds the arm steady with straps. Thread squeak.
-[5-8s] Two workers carry a new steel spring in from the right on a pole, shown clearly beside the snapped one; a worker hooks its lower end on the arm pin with needle-nose pliers. Metal ping.
-[8-10.5s] A worker pulls the spring's top end onto its pin with a lever bar, the spring stretches taut and the arm lifts; others brace the base. Spring twang.
-[10.5-12s] The jack is lowered and removed: the shade stays up by itself with daylight under it, both springs taut. Crews wheel the jack away.
-[12-15s] Same angle as shot 1: a worker clicks the original switch, the bulb lights; the shade is tilted slightly with a guide line and released, the arm holds. A warm pool of light on the wood block, both crews raise their arms.
-
-SOUND: workshop ASMR, creaks, thread squeak, metal ping, spring twang, switch click, soft warm bulb buzz at the end; upbeat music, no copyrighted music.
-NEGATIVE: no human hands or fingers, no full-size tools or objects entering the frame, no full-size people, no giant workers, no size changes, no text overlays, no logos, no watermark, no weapons, no gore, no deformed figures.
-```
-
 ## 023 — Toaster (repair)
 
 ```
