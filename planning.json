@@ -225,7 +225,14 @@
     },
     {
       "numero": "022",
-      "statut": "attente_video"
+      "statut": "programme",
+      "buffer_id": "6b2aa69a8c499d34d71230ff",
+      "date": "2026-12-28T09:30:00+01:00",
+      "tiktok": {
+        "statut": "programme",
+        "buffer_id": "6b2aa69e52f146597d7d83db",
+        "date": "2026-12-28T09:30:00+01:00"
+      }
     },
     {
       "numero": "023",

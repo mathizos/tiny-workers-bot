@@ -88,24 +88,6 @@ SOUND: workshop ASMR, creaks, thread squeak, metal ping, spring twang, switch cl
 NEGATIVE: no human hands or fingers, no full-size tools or objects entering the frame, no full-size people, no giant workers, no size changes, no text overlays, no logos, no watermark, no weapons, no gore, no deformed figures.
 ```
 
-## 022 — Ukulele (repair)
-
-```
-Photorealistic tilt-shift macro video, 9:16, 15 s, 6 fast cuts, dynamic camera with quick push-ins, shallow depth of field, cool light, grey metal workbench. The real-size ukulele towers over tiny 2 cm workers, ALL of identical height, on the same plane as the ukulele, none nearer the camera than it; sizes never change.
-CREW: in EVERY shot two active crews of workers aged 20-50, men and women, mixed origins (light, olive, brown, dark skin), each crew itself mixed; one acts, the other guides. ORANGE coveralls, WHITE hard hats. True-to-life scale tools (a drill or hammer about a forearm long); heavy parts move with hoists or carts. Fast, energetic pace: workers run, carry, react; nobody frozen.
-Follow the shot list literally, add nothing. Exactly one ukulele in every shot, same orientation. Buttons and markings exactly like the real object, never invented. New part shown before fitting. Damage repaired by the end.
-
-[0-2s] Macro on the spruce top of a ukulele: a long crack runs from the sound hole to the lower edge, the four nylon strings and the bridge untouched. A worker lays a ruler beside the crack, the second crew points.
-[2-5s] Workers slide a thin spatula loaded with yellow wood glue (carpenter's PVA) into the crack and press the edges together while the second crew holds the top flat.
-[5-8s] Wooden cauls go across the crack and padded small C-clamps are tightened on them, a thin bead of yellow wood glue squeezing out along the seam; a worker wipes it with a damp cloth.
-[8-10.5s] Time cut, same angle: clamps removed, glue dry. A worker scrapes the dried glue bead with a cabinet scraper, then sands the seam along the grain with a sanding block while others brush the dust away.
-[10.5-12s] The strings are masked with tape. A worker sprays clear lacquer over the seam with a small spray gun, a fine visible mist, the wood turning glossy while the second crew shields the edges. Spray hiss.
-[12-15s] Same angle as shot 1: the crack is gone, the top glossy. A worker strums the strings with a plectrum, the body vibrates with a warm chord; both crews sway, arms raised.
-
-SOUND: workshop ASMR, glue squelch, clamp clicks, scraper, sanding, spray gun hiss, a warm ukulele chord at the end; upbeat music, no copyrighted music.
-NEGATIVE: human hands, nothing entering from outside, full-size people, giant workers, size changes, invented or gibberish letters, symbols or buttons, overlay text, logos, watermark, weapons, gore, deformed or frozen figurines.
-```
-
 ## 023 — Toaster (repair)
 
 ```
