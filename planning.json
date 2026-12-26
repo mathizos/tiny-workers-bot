@@ -112,7 +112,7 @@
     },
     {
       "numero": "009",
-      "statut": "programme",
+      "statut": "publie",
       "tiktok": {
         "statut": "publie",
         "buffer_id": "6b19a6a12c04ccef91c3f1b4",
@@ -121,7 +121,9 @@
         "publie_le": "2026-12-17T08:33:02.615Z"
       },
       "buffer_id": "6b253a3a3a6a73f3108cd848",
-      "date": "2026-12-25T09:30:00+01:00"
+      "date": "2026-12-25T09:30:00+01:00",
+      "lien_instagram": "https://www.instagram.com/reel/DhXWvi3qHO0/",
+      "publie_le": "2026-12-25T08:32:36.777Z"
     },
     {
       "numero": "010",
