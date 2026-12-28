@@ -220,14 +220,18 @@
     },
     {
       "numero": "021",
-      "statut": "programme",
+      "statut": "publie",
       "buffer_id": "6b2998f6de49ca2bc5f73b88",
       "date": "2026-12-27T09:30:00+01:00",
       "tiktok": {
-        "statut": "programme",
+        "statut": "publie",
         "buffer_id": "6b2998f8ea0c81de37571861",
-        "date": "2026-12-27T09:30:00+01:00"
-      }
+        "date": "2026-12-27T09:30:00+01:00",
+        "lien": "https://tiktok.com/@tiny.repair.shop/video/7723898487691070728",
+        "publie_le": "2026-12-27T08:32:37.997Z"
+      },
+      "lien_instagram": "https://www.instagram.com/reel/DhcgTLrC4KQ/",
+      "publie_le": "2026-12-27T08:32:19.391Z"
     },
     {
       "numero": "022",
