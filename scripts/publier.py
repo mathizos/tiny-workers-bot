@@ -112,6 +112,17 @@ def list_posts(token, org_id, channel_id, statuses, since=None):
     return [e["node"] for e in (data["posts"]["edges"] or [])]
 
 
+def deja_programme(token, org_id, channel_id, caption, due_utc):
+    """Anti-doublon : si Buffer a DÉJÀ un post en attente avec la même légende au même instant sur ce canal
+    (cas d'une exécution précédente dont le planning n'a pas pu être enregistré), on le reprend au lieu d'en créer un second."""
+    cible = dt.datetime.fromisoformat(due_utc.replace("Z", "+00:00"))
+    for p in list_posts(token, org_id, channel_id, ["scheduled", "sending", "needs_approval"]):
+        if (p.get("text") or "").strip() == caption.strip() and p.get("dueAt") \
+                and dt.datetime.fromisoformat(p["dueAt"].replace("Z", "+00:00")) == cible:
+            return p
+    return None
+
+
 def upload_video(token, org_id, path):
     size = path.stat().st_size
     if size > 100 * 1024 * 1024:
@@ -370,8 +381,12 @@ def run():
                         errors.append(f"{r['numero']} : génération vidéo — {e}")
                         print(f"✘ {r['numero']} : {e}", file=sys.stderr)
                         break
-                asset_id = upload_video(token, org_id, video)
-                post = create_reel(token, channel["id"], caption, asset_id, due_utc, meta, cfg)
+                post = deja_programme(token, org_id, channel["id"], caption, due_utc)
+                if post:
+                    print(f"  {r['numero']} : déjà dans Buffer ({post['id']}), pas de second envoi.")
+                else:
+                    asset_id = upload_video(token, org_id, video)
+                    post = create_reel(token, channel["id"], caption, asset_id, due_utc, meta, cfg)
                 r.update(statut="programme", buffer_id=post["id"], date=slot.isoformat())
                 r.pop("erreur", None)
                 print(f"→ {r['numero']} programmé pour {slot.isoformat()} ({post['id']})")

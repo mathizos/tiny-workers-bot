@@ -19,7 +19,7 @@ import subprocess
 import sys
 from zoneinfo import ZoneInfo
 
-from publier import (CONFIG, PLANNING, REELS, BufferError, download, gql, load_json,  # noqa: E402
+from publier import (deja_programme, CONFIG, PLANNING, REELS, BufferError, download, gql, load_json,  # noqa: E402
                      upload_video)
 
 POST_Q = """query($id: PostId!) { post(input: {id: $id}) {
@@ -140,8 +140,12 @@ def run():
                     download(meta["video_url"], video)
                 if not video.exists():
                     raise BufferError("vidéo introuvable (ni dans GitHub ni par son lien)")
-                asset_id = upload_video(token, org_id, video)
-                post = create_tiktok(token, ch["id"], caption, asset_id, due_utc, meta, cfg)
+                post = deja_programme(token, org_id, ch["id"], caption, due_utc)
+                if post:
+                    print(f"  TikTok {r['numero']} : déjà dans Buffer ({post['id']}), pas de second envoi.")
+                else:
+                    asset_id = upload_video(token, org_id, video)
+                    post = create_tiktok(token, ch["id"], caption, asset_id, due_utc, meta, cfg)
                 r["tiktok"] = {"statut": "programme", "buffer_id": post["id"], "date": slot.isoformat()}
                 print(f"→ TikTok {r['numero']} programmé pour {slot.isoformat()} ({post['id']})")
             except BufferError as e:
