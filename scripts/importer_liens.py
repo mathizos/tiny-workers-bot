@@ -24,7 +24,7 @@ LINE = re.compile(r"^\s*(\d{1,3})([ABab]?)\s+(https://\S+)\s*$")
 RATE = re.compile(r"^\s*(\d{1,3})\s+RAT[EÉ]\b\s*(.*)$", re.I)
 KV = re.compile(r"^\s*(CREDITS|CRÉDITS|PRIX)\s+(\d+)\b\s*(.*)$", re.I)
 NOTE = re.compile(r"^\s*NOTE\s*:?\s*(.+)$", re.I)
-TEST = re.compile(r"^\s*TEST\s+(TEXTE|PHOTO|IMAGE|REF|DEFAUT|REPARE|FIN|PLAN1|PLAN6|CLIP[1-6]|VERSIONC)\s+(https://\S+)\s*(.*)$", re.I)
+TEST = re.compile(r"^\s*TEST\s+(TEXTE|PHOTO|IMAGE|REF|DEFAUT|REPARE|FIN|PLAN1|PLAN6|CLIP[1-6]|VERSIONC)(?:\s+[^\s/]+)?\s+(https://\S+)\s*(.*)$", re.I)
 LOGO = re.compile(r"^\s*LOGO\s*(\d*)\s+(https://\S+)\s*(.*)$", re.I)
 SEUIL_CREDITS = 200
 

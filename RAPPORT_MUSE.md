@@ -50,7 +50,4 @@ Fichier mis à jour automatiquement à partir des lignes `CREDITS`, `PRIX`, `RAT
 - ligne 51 : clip plan 5 (3 s) — [lien](https://d8j0ntlcm91z4.cloudfront.net/user_3N1jeb0gxm3KQ5jhHPEgBAXaAxU/hf_20261220_090237_2f013917-d733-4172-b52a-6571ab5c2075.mp4)
 - ligne 52 : clip plan 6 (3 s) — [lien](https://d8j0ntlcm91z4.cloudfront.net/user_3N1jeb0gxm3KQ5jhHPEgBAXaAxU/hf_20261220_090304_5ca9c6c0-8800-4ba3-92ae-e73fbeae4904.mp4)
 - ligne 58 : version C ukulélé (image ChatGPT + vidéo 15 s) — [lien](https://d8j0ntlcm91z4.cloudfront.net/user_3N1jeb0gxm3KQ5jhHPEgBAXaAxU/hf_20261222_072409_080af325-6d83-40da-88a1-b5b95b67473f.mp4)
-
-## Lignes à corriger
-
-- ligne 63 illisible : « TEST VERSIONC cafétière https://d8j0ntlcm91z4.cloudfront.net/user_3N1jeb0gxm3KQ5 » (format attendu : 011 https://…mp4)
+- ligne 63 : version C ukulélé (image ChatGPT + vidéo 15 s) — [lien](https://d8j0ntlcm91z4.cloudfront.net/user_3N1jeb0gxm3KQ5jhHPEgBAXaAxU/hf_20261229_202332_1637add0-1e56-454e-9a1f-e93ab28c8b2c.mp4)
