@@ -36,24 +36,6 @@ Fichier mis à jour automatiquement. Réglages Higgsfield pour chaque vidéo : *
 
 Une fois générée : ajouter une ligne `NNN lien-direct.mp4` à la fin de [liens_videos.txt](liens_videos.txt), puis *Commit changes*.
 
-## 018 — Coffee Maker (repair)
-
-```
-Photorealistic tilt-shift macro video, 9:16, 15 s, 6 quick shots, smooth camera, soft cool workshop light, grey brushed-metal workbench with screw holes. A real-size coffee maker with its damage clearly visible from the first frame, and a crowd of tiny 2 cm workers, all of identical height, working on it at true scale.
-CREW: 8 to 12 workers in every shot, on several levels (ladders, scaffolding, carts), men and women aged 20-50, mixed origins, ORANGE coveralls with reflective stripes, WHITE hard hats; one group acts, another guides. Nobody frozen, constant natural movement. Every shot is wide or medium: whole workers head to toe, each holding a small hand tool made for a 2 cm worker (about a forearm long).
-Follow the shot list, add nothing. The coffee maker keeps the same shape, size and orientation. Real buttons and markings only. The new part is shown before it is fitted. By the end the damage is repaired and the coffee maker works.
-
-[0-2s] Wide shot of an unplugged drip coffee maker: a branching crack under the spout of the cold empty glass carafe, black handle on the right. A worker sweeps an inspection light over the crack, the second crew points at it.
-[2-5s] Side view: a crew docks a padded lift cart flush with the cold warming plate and loops a strap around the carafe handle, sliding the whole cracked carafe onto the cart while the second crew steadies it.
-[5-8s] The cracked carafe rolls out to the left on its cart while a second cart enters from the right carrying an intact matching carafe with its black lid; both are clearly visible for a moment. Wheels rattle.
-[8-10.5s] Track the new carafe sliding onto the plate under the brew basket on the strap; its lid presses up the spring-loaded drip stop while guides watch the gap. Soft click.
-[10.5-12s] Cut to the same coffee maker, water and grounds already loaded, carts cleared: a worker pushes the existing rocker switch and the amber indicator lights up. Click.
-[12-15s] Time jump, same angle as shot 1: dark coffee drips through the lid into the clear carafe, the level rising, the plate dry. Both crews point and cheer, arms raised.
-
-SOUND: workshop ASMR, wheels rattling, strap scraping, soft click, switch click, then coffee dripping; upbeat music, no copyrighted music.
-NEGATIVE: no human hands or fingers, no full-size tools or objects entering the frame, no full-size people, no giant workers, no size changes, no text overlays, no logos, no watermark, no weapons, no gore, no deformed figures.
-```
-
 ## 019 — Toy Train (repair)
 
 ```

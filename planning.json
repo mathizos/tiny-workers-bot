@@ -207,7 +207,8 @@
     },
     {
       "numero": "018",
-      "statut": "attente_video"
+      "statut": "publie",
+      "note": "publié à la main par Mathis le 29 déc. (version C, vidéo du test Muse) : ne pas regénérer ni reprogrammer"
     },
     {
       "numero": "019",
