@@ -2,7 +2,7 @@
 
 Fichier mis à jour automatiquement à partir des lignes `CREDITS`, `PRIX`, `RATE` et `NOTE` de liens_videos.txt. Claude y répond dans CONSIGNES_MUSE.md.
 
-- **Crédits restants** : 213 (ligne 60)
+- **Crédits restants** : 176 (ligne 65) ⚠️ **moins de 200 : prévenir Mathis**
 - **Prix d'une vidéo** : 37 crédits (ligne 20)
 
 ## Reels ratés
@@ -30,6 +30,7 @@ Fichier mis à jour automatiquement à partir des lignes `CREDITS`, `PRIX`, `RAT
 - ligne 57 : TEST VERSION C image choisie par Mathis, en attente de validation
 - ligne 59 : TEST prix: 37,5 credits, 1 generation Kling 3.0 15 s 1080p, aucune reprise
 - ligne 62 : TEST VERSION C cafetière image prête
+- ligne 64 : TEST prix: 37,5 credits, 1 generation Kling 3.0 15 s 1080p, aucune reprise
 
 ## Tests (comparatif et plan par plan)
 
@@ -49,3 +50,7 @@ Fichier mis à jour automatiquement à partir des lignes `CREDITS`, `PRIX`, `RAT
 - ligne 51 : clip plan 5 (3 s) — [lien](https://d8j0ntlcm91z4.cloudfront.net/user_3N1jeb0gxm3KQ5jhHPEgBAXaAxU/hf_20261220_090237_2f013917-d733-4172-b52a-6571ab5c2075.mp4)
 - ligne 52 : clip plan 6 (3 s) — [lien](https://d8j0ntlcm91z4.cloudfront.net/user_3N1jeb0gxm3KQ5jhHPEgBAXaAxU/hf_20261220_090304_5ca9c6c0-8800-4ba3-92ae-e73fbeae4904.mp4)
 - ligne 58 : version C ukulélé (image ChatGPT + vidéo 15 s) — [lien](https://d8j0ntlcm91z4.cloudfront.net/user_3N1jeb0gxm3KQ5jhHPEgBAXaAxU/hf_20261222_072409_080af325-6d83-40da-88a1-b5b95b67473f.mp4)
+
+## Lignes à corriger
+
+- ligne 63 illisible : « TEST VERSIONC cafétière https://d8j0ntlcm91z4.cloudfront.net/user_3N1jeb0gxm3KQ5 » (format attendu : 011 https://…mp4)
