@@ -31,6 +31,7 @@ Fichier mis à jour automatiquement à partir des lignes `CREDITS`, `PRIX`, `RAT
 - ligne 59 : TEST prix: 37,5 credits, 1 generation Kling 3.0 15 s 1080p, aucune reprise
 - ligne 62 : TEST VERSION C cafetière image prête
 - ligne 64 : TEST prix: 37,5 credits, 1 generation Kling 3.0 15 s 1080p, aucune reprise
+- ligne 66 : TEST VERSION C train image prête
 
 ## Tests (comparatif et plan par plan)
 
