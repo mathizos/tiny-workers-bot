@@ -34,6 +34,7 @@ Fichier mis à jour automatiquement à partir des lignes `CREDITS`, `PRIX`, `RAT
 - ligne 66 : TEST VERSION C train image prête
 - ligne 67 : TEST VERSION C grille-pain image prête
 - ligne 68 : TEST VERSION C manette image prête
+- ligne 69 : TEST VERSION C poêle image prête
 
 ## Tests (comparatif et plan par plan)
 
