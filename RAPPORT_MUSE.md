@@ -2,7 +2,7 @@
 
 Fichier mis à jour automatiquement à partir des lignes `CREDITS`, `PRIX`, `RATE` et `NOTE` de liens_videos.txt. Claude y répond dans CONSIGNES_MUSE.md.
 
-- **Crédits restants** : 176 (ligne 65) ⚠️ **moins de 200 : prévenir Mathis**
+- **Crédits restants** : 63 (ligne 74) ⚠️ **moins de 200 : prévenir Mathis**
 - **Prix d'une vidéo** : 37 crédits (ligne 20)
 
 ## Reels ratés
@@ -35,6 +35,7 @@ Fichier mis à jour automatiquement à partir des lignes `CREDITS`, `PRIX`, `RAT
 - ligne 67 : TEST VERSION C grille-pain image prête
 - ligne 68 : TEST VERSION C manette image prête
 - ligne 69 : TEST VERSION C poêle image prête
+- ligne 73 : TEST prix: 37,5 credits x3, 1 generation Kling 3.0 15 s 1080p chacune, aucune reprise
 
 ## Tests (comparatif et plan par plan)
 
@@ -55,3 +56,6 @@ Fichier mis à jour automatiquement à partir des lignes `CREDITS`, `PRIX`, `RAT
 - ligne 52 : clip plan 6 (3 s) — [lien](https://d8j0ntlcm91z4.cloudfront.net/user_3N1jeb0gxm3KQ5jhHPEgBAXaAxU/hf_20261220_090304_5ca9c6c0-8800-4ba3-92ae-e73fbeae4904.mp4)
 - ligne 58 : version C ukulélé (image ChatGPT + vidéo 15 s) — [lien](https://d8j0ntlcm91z4.cloudfront.net/user_3N1jeb0gxm3KQ5jhHPEgBAXaAxU/hf_20261222_072409_080af325-6d83-40da-88a1-b5b95b67473f.mp4)
 - ligne 63 : version C ukulélé (image ChatGPT + vidéo 15 s) — [lien](https://d8j0ntlcm91z4.cloudfront.net/user_3N1jeb0gxm3KQ5jhHPEgBAXaAxU/hf_20261229_202332_1637add0-1e56-454e-9a1f-e93ab28c8b2c.mp4)
+- ligne 70 : version C ukulélé (image ChatGPT + vidéo 15 s) — [lien](https://d8j0ntlcm91z4.cloudfront.net/user_3N1jeb0gxm3KQ5jhHPEgBAXaAxU/hf_20261229_211209_dfe74bd4-caa8-4083-9884-87b830f08a26.mp4)
+- ligne 71 : version C ukulélé (image ChatGPT + vidéo 15 s) — [lien](https://d8j0ntlcm91z4.cloudfront.net/user_3N1jeb0gxm3KQ5jhHPEgBAXaAxU/hf_20261229_211932_7745af09-177a-436c-a879-2952e02d9019.mp4)
+- ligne 72 : version C ukulélé (image ChatGPT + vidéo 15 s) — [lien](https://d8j0ntlcm91z4.cloudfront.net/user_3N1jeb0gxm3KQ5jhHPEgBAXaAxU/hf_20261229_212729_b241c0f0-0129-4f05-aa84-e44915949da5.mp4)
