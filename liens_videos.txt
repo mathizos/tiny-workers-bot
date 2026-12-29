@@ -64,3 +64,4 @@ TEST VERSIONC cafétière https://d8j0ntlcm91z4.cloudfront.net/user_3N1jeb0gxm3K
 NOTE TEST prix: 37,5 credits, 1 generation Kling 3.0 15 s 1080p, aucune reprise
 CREDITS 176
 NOTE TEST VERSION C train image prête
+NOTE TEST VERSION C grille-pain image prête
