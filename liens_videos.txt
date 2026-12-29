@@ -67,3 +67,8 @@ NOTE TEST VERSION C train image prête
 NOTE TEST VERSION C grille-pain image prête
 NOTE TEST VERSION C manette image prête
 NOTE TEST VERSION C poêle image prête
+TEST VERSIONC train https://d8j0ntlcm91z4.cloudfront.net/user_3N1jeb0gxm3KQ5jhHPEgBAXaAxU/hf_20261229_211209_dfe74bd4-caa8-4083-9884-87b830f08a26.mp4
+TEST VERSIONC grille-pain https://d8j0ntlcm91z4.cloudfront.net/user_3N1jeb0gxm3KQ5jhHPEgBAXaAxU/hf_20261229_211932_7745af09-177a-436c-a879-2952e02d9019.mp4
+TEST VERSIONC manette https://d8j0ntlcm91z4.cloudfront.net/user_3N1jeb0gxm3KQ5jhHPEgBAXaAxU/hf_20261229_212729_b241c0f0-0129-4f05-aa84-e44915949da5.mp4
+NOTE TEST prix: 37,5 credits x3, 1 generation Kling 3.0 15 s 1080p chacune, aucune reprise
+CREDITS 63
