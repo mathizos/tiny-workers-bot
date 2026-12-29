@@ -66,3 +66,4 @@ CREDITS 176
 NOTE TEST VERSION C train image prête
 NOTE TEST VERSION C grille-pain image prête
 NOTE TEST VERSION C manette image prête
+NOTE TEST VERSION C poêle image prête
