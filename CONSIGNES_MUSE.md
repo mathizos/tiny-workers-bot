@@ -27,3 +27,5 @@ Consignes du 5 décembre 2026 (soir), complétées le 8 décembre — elles remp
 12. **Version C, ukulélé 022 (21 déc.)** : suis `tests/ukulele_version_C/LISEZ_MOI_MUSE.md`. D'abord UNE image avec ChatGPT (0 crédit Higgsfield), puis STOP : la vidéo (37,5 crédits) ne se lance qu'après le « validé » de Mathis sur cette image.
 
 14. **Version C, cafetière 018 (29 déc.)** : suis `tests/cafetiere_version_C/LISEZ_MOI_MUSE.md`. D'abord UNE image avec ChatGPT (0 crédit Higgsfield), puis STOP : la vidéo ne se lance qu'après le « validé » de Mathis sur cette image.
+
+15. **4 images version C (30 déc.)** : génère UNIQUEMENT les 4 images de départ avec ChatGPT (0 crédit Higgsfield), une par objet, dans cet ordre : `tests/train_version_C/`, `tests/grillepain_version_C/`, `tests/manette_version_C/`, `tests/poele_version_C/` (suis le `LISEZ_MOI_MUSE.md` de chacun, étape 1 seulement). Enregistre chaque image dans `resultats/1_image_depart.png`, commit et push à chaque image, écris `NOTE TEST VERSION C <objet> image prête` dans liens_videos.txt. Puis **STOP** : aucune vidéo, aucun crédit Higgsfield avant le « validé » de Mathis sur chaque image.
