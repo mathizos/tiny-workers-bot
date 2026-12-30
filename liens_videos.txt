@@ -77,3 +77,6 @@ CREDITS 63
 019 https://d8j0ntlcm91z4.cloudfront.net/user_3N1jeb0gxm3KQ5jhHPEgBAXaAxU/hf_20261229_211209_dfe74bd4-caa8-4083-9884-87b830f08a26.mp4
 023 https://d8j0ntlcm91z4.cloudfront.net/user_3N1jeb0gxm3KQ5jhHPEgBAXaAxU/hf_20261229_211932_7745af09-177a-436c-a879-2952e02d9019.mp4
 024 https://d8j0ntlcm91z4.cloudfront.net/user_3N1jeb0gxm3KQ5jhHPEgBAXaAxU/hf_20261229_212729_b241c0f0-0129-4f05-aa84-e44915949da5.mp4
+TEST VERSIONC poêle https://d8j0ntlcm91z4.cloudfront.net/user_3N1jeb0gxm3KQ5jhHPEgBAXaAxU/hf_20261230_044729_0cde3ea7-cad7-4c1f-9a6a-2a351ffcf6c1.mp4
+NOTE TEST prix: 37,5 credits, 1 generation Kling 3.0 15 s 1080p, aucune reprise
+CREDITS 26
