@@ -38,60 +38,6 @@ Fichier mis à jour automatiquement. Réglages Higgsfield pour chaque vidéo : *
 
 Une fois générée : ajouter une ligne `NNN lien-direct.mp4` à la fin de [liens_videos.txt](liens_videos.txt), puis *Commit changes*.
 
-## 019 — Toy Train (repair)
-
-```
-Photorealistic tilt-shift macro video, 9:16, 15 s, 6 quick shots, smooth camera, soft cool workshop light, grey brushed-metal workbench with screw holes. A real-size toy train with its damage clearly visible from the first frame, and a crowd of tiny 2 cm workers, all of identical height, working on it at true scale.
-CREW: 8 to 12 workers in every shot, on several levels (ladders, scaffolding, carts), men and women aged 20-50, mixed origins, ORANGE coveralls with reflective stripes, WHITE hard hats; one group acts, another guides. Nobody frozen, constant natural movement. Every shot is wide or medium: whole workers head to toe, each holding a small hand tool made for a 2 cm worker (about a forearm long).
-Follow the shot list, add nothing. The toy train keeps the same shape, size and orientation. Real buttons and markings only. The new part is shown before it is fitted. By the end the damage is repaired and the toy train works.
-
-[0-2s] Wide shot of a red toy steam locomotive derailed beside its track: the front wheel is bent outward on its axle and a coupling hook is snapped. A worker points at the wheel.
-[2-5s] Two workers lever the locomotive up on a pry bar while a worker on a mini ladder loosens the axle nut with an open-end wrench; the second crew steadies the body with straps. Metal clinks.
-[5-8s] A small crane lifts the bent axle out. From the right the second crew carries in a new straight axle with its wheel, held next to the old one for a clear comparison.
-[8-10.5s] Workers press the new axle into its bearing with a brass drift and a small hammer, then seat the washer and tighten the nut with a ratchet and socket while others hold the body. Ratchet clicks.
-[10.5-12s] A worker files a new brass coupling hook with a hand file, a second fixes it with two tiny screws using a screwdriver, a third dabs touch-up red paint with a fine brush.
-[12-15s] Same angle as shot 1: the locomotive stands on the rails, wheel straight. The headlight turns on, a small puff of white smoke leaves the chimney and the train rolls forward; both crews wave, arms raised. Toy whistle.
-
-SOUND: workshop ASMR, metal clinks, ratchet clicks, file scraping, small hammer taps, a toy-train whistle toot at the end; upbeat music, no copyrighted music.
-NEGATIVE: no human hands or fingers, no full-size tools or objects entering the frame, no full-size people, no giant workers, no size changes, no text overlays, no logos, no watermark, no weapons, no gore, no deformed figures.
-```
-
-## 023 — Toaster (repair)
-
-```
-Photorealistic tilt-shift macro video, 9:16, 15 s, 6 quick shots, smooth camera, soft cool workshop light, grey brushed-metal workbench with screw holes. A real-size toaster with its damage clearly visible from the first frame, and a crowd of tiny 2 cm workers, all of identical height, working on it at true scale.
-CREW: 8 to 12 workers in every shot, on several levels (ladders, scaffolding, carts), men and women aged 20-50, mixed origins, ORANGE coveralls with reflective stripes, WHITE hard hats; one group acts, another guides. Nobody frozen, constant natural movement. Every shot is wide or medium: whole workers head to toe, each holding a small hand tool made for a 2 cm worker (about a forearm long).
-Follow the shot list, add nothing. The toaster keeps the same shape, size and orientation. Real buttons and markings only. The new part is shown before it is fitted. By the end the damage is repaired and the toaster works.
-
-[0-2s] Wide shot of a cold unplugged two-slot toaster: the cracked black plastic lever grip slides outward on its flat metal tab under a gentle tug. The plug lies on the bench. Plastic rattle.
-[2-5s] A worker grips only the broken cap with padded pliers and pulls it horizontally toward the camera while the second crew steadies the toaster; the flat metal lever stays in its slot. Soft release.
-[5-8s] Workers brush the metal tab clean with a short nylon brush, chips falling into a tray. The tray leaves and a matching new grip arrives on a cart from the right. No tool enters the bread slots.
-[8-10.5s] Medium profile shot: a height-adjustable cradle aligns the rectangular recess of the new grip with the flat tab while guides check the fit; the metal stem stays motionless.
-[10.5-12s] Push the new grip straight onto the tab with a padded block until seated, then retract the block to show a flush fit. Small click.
-[12-15s] Cut to the powered toaster with two bread slices loaded: a small rig presses the lever down and clears. Time jump to the end of the cycle: two golden slices and the lever pop up together with a clunk; both crews cheer, arms raised.
-
-SOUND: workshop ASMR, plastic rattle, soft release, nylon brushing, small click, a lever clunk and a crisp pop at the end; upbeat music, no copyrighted music.
-NEGATIVE: no human hands or fingers, no full-size tools or objects entering the frame, no full-size people, no giant workers, no size changes, no text overlays, no logos, no watermark, no weapons, no gore, no deformed figures.
-```
-
-## 024 — Game Controller (repair)
-
-```
-Photorealistic tilt-shift macro video, 9:16, 15 s, 6 quick shots, smooth camera, soft cool workshop light, grey brushed-metal workbench with screw holes. A real-size game controller with its damage clearly visible from the first frame, and a crowd of tiny 2 cm workers, all of identical height, working on it at true scale.
-CREW: 8 to 12 workers in every shot, on several levels (ladders, scaffolding, carts), men and women aged 20-50, mixed origins, ORANGE coveralls with reflective stripes, WHITE hard hats; one group acts, another guides. Nobody frozen, constant natural movement. Every shot is wide or medium: whole workers head to toe, each holding a small hand tool made for a 2 cm worker (about a forearm long).
-Follow the shot list, add nothing. The game controller keeps the same shape, size and orientation. Real buttons and markings only. The new part is shown before it is fitted. By the end the damage is repaired and the game controller works.
-
-[0-2s] Overhead medium shot of a powered-off game controller: a magnifier reveals a torn rubber edge on the left thumbstick cap, the intact right stick beside it for comparison. D-pad and buttons keep their real layout and symbols.
-[2-5s] Workers loop a soft sling beneath the rigid rim of the torn cap and a tiny hoist lifts the whole removable cap straight up with a quiet pop; the metal post stays in its socket.
-[5-8s] Medium side shot: workers sweep loose rubber crumbs outward from the bare seat with a small ESD brush into a catch tray, the bare post clearly visible. Dry brushing sound.
-[8-10.5s] A matching new black cap is lowered on the sling, its underside framed right above the post; the second crew holds two guide lines to keep it centered.
-[10.5-12s] The magnet pulls the cap into place with a crisp snap and the slack loop is slipped off; low angle shows both sticks at the same height.
-[12-15s] Overhead again: a worker pulls the left stick sideways with a soft line and releases it twice, each time it springs back to center with the cap firmly attached. Both crews reel in the line and raise their arms. Two soft taps.
-
-SOUND: workshop ASMR, dry brushing, quiet pop, crisp magnetic snap, two soft taps at the end; upbeat music, no copyrighted music.
-NEGATIVE: no human hands or fingers, no full-size tools or objects entering the frame, no full-size people, no giant workers, no size changes, no text overlays, no logos, no watermark, no weapons, no gore, no deformed figures.
-```
-
 ## 025 — Cast Iron Pan (cleaning)
 
 ```
