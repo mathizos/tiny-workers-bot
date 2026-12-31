@@ -38,21 +38,4 @@ Fichier mis à jour automatiquement. Réglages Higgsfield pour chaque vidéo : *
 
 Une fois générée : ajouter une ligne `NNN lien-direct.mp4` à la fin de [liens_videos.txt](liens_videos.txt), puis *Commit changes*.
 
-## 025 — Cast Iron Pan (cleaning)
-
-```
-Photorealistic tilt-shift macro video, 9:16, 15 s, 6 quick shots, smooth camera, soft cool workshop light, grey brushed-metal workbench with screw holes. A real-size cast iron pan with its damage clearly visible from the first frame, and a crowd of tiny 2 cm workers, all of identical height, working on it at true scale.
-CREW: 8 to 12 workers in every shot, on several levels (ladders, scaffolding, carts), men and women aged 20-50, mixed origins, ORANGE coveralls with reflective stripes, WHITE hard hats; one group acts, another guides. Nobody frozen, constant natural movement. Every shot is wide or medium: whole workers head to toe, each holding a small hand tool made for a 2 cm worker (about a forearm long).
-Follow the shot list, add nothing. The cast iron pan keeps the same shape, size and orientation. Real buttons and markings only. The new part is shown before it is fitted. By the end the damage is repaired and the cast iron pan works.
-
-[0-2s] Wide shot of a cast iron pan, handle on the right, covered in orange rust patches and a burnt black crust; a worker scrapes a clean streak with a scraper while the second crew points at the damage. Scraping sound.
-[2-5s] A worker strips a section with an angle grinder fitted with a wire cup brush, a small shower of orange dust and metal sparks, a clear line between bare grey metal and rust; the second crew holds safety screens.
-[5-8s] Workers scrub the bare metal with steel-wool pads while others pour soapy water from a bucket and a mini pressure washer rinses the foam away. Water splashing.
-[8-10.5s] Same angle: two workers dry the pan with cloths and a heat gun until the iron is dull grey and bone dry, thin wisps of steam rising. Heat gun hum.
-[10.5-12s] Workers spread a thin layer of cooking oil over the pan with brushes and wipe off the excess with cloths, the surface turning darker and shinier. Soft brushing.
-[12-15s] Same angle as shot 1: the pan is deep black with a satin shine, no rust left. A few water drops fall and bead and sizzle, steam rising; both crews cheer, arms raised.
-
-SOUND: workshop ASMR, scraper rasp, angle grinder, water splashing, heat gun hum, oil brushing, a final sizzle; upbeat music, no copyrighted music.
-NEGATIVE: no human hands or fingers, no full-size tools or objects entering the frame, no full-size people, no giant workers, no size changes, no text overlays, no logos, no watermark, no weapons, no gore, no deformed figures.
-```
-
+✅ Rien à générer pour l'instant.
