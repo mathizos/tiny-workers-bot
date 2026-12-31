@@ -81,13 +81,12 @@
     {
       "depuis": "2027-01-04",
       "jours": [
-        0,
         1,
         3,
-        4,
+        5,
         6
       ],
-      "note": "5/semaine (lun, mar, jeu, ven, dim) : 1 200 crédits/mois à 37,5 par vidéo"
+      "note": "4/semaine (mar, jeu, sam, dim) : une vidéo tous les deux jours environ (demande de Mathis, 31 déc.)"
     }
   ]
 }
