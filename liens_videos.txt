@@ -80,3 +80,6 @@ CREDITS 63
 TEST VERSIONC poêle https://d8j0ntlcm91z4.cloudfront.net/user_3N1jeb0gxm3KQ5jhHPEgBAXaAxU/hf_20261230_044729_0cde3ea7-cad7-4c1f-9a6a-2a351ffcf6c1.mp4
 NOTE TEST prix: 37,5 credits, 1 generation Kling 3.0 15 s 1080p, aucune reprise
 CREDITS 26
+
+# Poêle validée par Mathis : à programmer
+025 https://d8j0ntlcm91z4.cloudfront.net/user_3N1jeb0gxm3KQ5jhHPEgBAXaAxU/hf_20261230_044729_0cde3ea7-cad7-4c1f-9a6a-2a351ffcf6c1.mp4
